@@ -12,7 +12,7 @@ Place your bootlogo.bmp file within the "BootLogo" folder. Run the app to change
 
 ***
 
-## **Emu Fresh**, see [Adding Games!](https://github.com/tenlevels/spruce/wiki/Adding-Games!)
+## **Emu Fresh**, see [Adding Games!](https://github.com/spruceUI/spruceOS/wiki/Adding-Games!)
 
 This scans your Roms folders for content and loads each system with games present into the Games menu.
 
