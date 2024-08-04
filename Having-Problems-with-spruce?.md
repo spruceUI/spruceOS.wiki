@@ -42,7 +42,7 @@ WE WILL ALWAYS RECOMMEND SAMSUNG EVO SELECT CARDS, THEY JUST WORK!
 
 ***
 
-[Arcade and MAME Explained!](https://github.com/spruceUI/spruceOS/wiki/Arcade-and-Mame-Explained!)
+**[Arcade and MAME Explained!](https://github.com/spruceUI/spruceOS/wiki/Arcade-and-Mame-Explained!)**
 
 ***
 
