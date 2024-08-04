@@ -149,7 +149,7 @@ The .config and .tmp_update folders are very important and without them spruce j
 
 ***
 
-[Arcade and MAME Explained!](https://github.com/spruceUI/spruceOS/wiki/Arcade-and-Mame-Explained!)
+**[Arcade and MAME Explained!](https://github.com/spruceUI/spruceOS/wiki/Arcade-and-Mame-Explained!)**
 
 ***
 
