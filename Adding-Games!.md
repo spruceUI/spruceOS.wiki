@@ -208,7 +208,7 @@ Wolfenstein3D, ECWolf **(WOLF)**
 
 ***
 
-[Arcade and MAME Explained!](https://github.com/spruceUI/spruceOS/wiki/Arcade-and-Mame-Explained!)
+**[Arcade and MAME Explained!](https://github.com/spruceUI/spruceOS/wiki/Arcade-and-Mame-Explained!)**
 
 ***
 
