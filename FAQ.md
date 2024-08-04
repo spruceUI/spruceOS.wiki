@@ -42,7 +42,7 @@ Try [this](https://www.sdcard.org/downloads/formatter/) Formatting tool on "Quic
 
 ***
 
-[Arcade and MAME Explained!](https://github.com/spruceUI/spruceOS/wiki/Arcade-and-Mame-Explained!)
+**[Arcade and MAME Explained!](https://github.com/spruceUI/spruceOS/wiki/Arcade-and-Mame-Explained!)**
 
 ***
 
