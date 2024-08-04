@@ -1,6 +1,4 @@
-There is an included .pdf install/update guide on spruce.zip. It lives within the "spruce" folder.
 
-This .pdf can also always be found on my [Archive page](https://archive.org/details/@sundownersport)
 
 **You will need:**
 
