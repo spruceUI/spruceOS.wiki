@@ -49,7 +49,7 @@ Mac and Linux have the .Config and .Temp_Update files hidden. **YOU MUST SHOW HI
 
 ***
 
-[Arcade and MAME Explained!](https://github.com/spruceUI/spruceOS/wiki/Arcade-and-Mame-Explained!)
+**[Arcade and MAME Explained!](https://github.com/spruceUI/spruceOS/wiki/Arcade-and-Mame-Explained!)**
 
 ***
 
