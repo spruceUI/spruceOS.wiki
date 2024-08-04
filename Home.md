@@ -51,7 +51,8 @@ Spruce is not an operating system (OS). It is a modified version of the stock Mi
 
 ***
 
-[Arcade and MAME Explained!](https://github.com/spruceUI/spruceOS/wiki/Arcade-and-Mame-Explained!)
+**[Arcade and MAME Explained!](https://github.com/spruceUI/spruceOS/wiki/Arcade-and-Mame-Explained!)**
+
 
 ***
 
