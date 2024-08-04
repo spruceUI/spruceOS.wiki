@@ -1,0 +1,83 @@
+
+
+![Update meme](https://github.com/user-attachments/assets/dd621a54-b836-4399-bb51-1df6b1a75f91)
+
+
+**Updating to the Latest Release:**
+
+This section will only cover Windows; this process will be very similar in other OS's. Updating will allow you to carry over any Save, ROM and BIOS files you have already written onto your microSD card vastly shortening the time required vs. a full fresh installation. This entire process will only take a few minutes.
+
+
+After an installation or update, power on the A30 and power it off and on again. 
+
+1. Download the latest spruce release.
+2. Extract the “spruce.vX.XX” file onto your computer, not onto your microSD card.
+3. Insert your microSD card into your computer.
+4. Open 2 File Explorer windows; one showing your microSD card, one showing the files within the latest release.
+5. In the spruce microSD card, press CTRL+A to select all, CTRL+left-click on the “Roms”, “BIOS” and “Saves” folders to deselect them. 
+6. Right-click the selected items and delete them.
+7. Drag and drop the entire contents of the latest spruce release onto the root of the microSD card.
+8. If prompted, allow the new files to replace the existing ones.
+9. After this has finished you can eject the microSD card from your computer an insert it into your device.
+
+**Important Note:**
+Mac and Linux have the .Config and .Temp_Update files hidden. **YOU MUST SHOW HIDDEN FILES**. This will mess with the update and spruce will not work as it should. This is bad, you will be sad.
+
+***
+
+
+**[Spruce Installation Instructions](https://github.com/tenlevels/spruce/wiki/Installation-Instructions)**
+
+
+***
+
+ 
+**[Updating to the Latest Release](https://github.com/tenlevels/spruce/wiki/Updating-to-the-Latest-Release)**
+
+
+***
+
+
+**[Adding BIOS!]( https://github.com/tenlevels/spruce/wiki/Adding-BIOS!)**
+
+
+***
+
+
+**[Adding Games!](https://github.com/tenlevels/spruce/wiki/Adding-Games!)**
+
+
+***
+
+
+**[Using Apps!](https://github.com/tenlevels/spruce/wiki/Using-Apps!)**
+
+
+***
+
+
+**[Having Problems with spruce?](https://github.com/tenlevels/spruce/wiki/Having-Problems-with-spruce%3F)**
+
+
+***
+
+
+**[Frequently Asked Questions](https://github.com/tenlevels/spruce/wiki/Frequently-Asked-Questions)**
+
+
+***
+
+
+**[Updating Firmware and Unbricking an A30](https://github.com/tenlevels/spruce/wiki/Updating-Firmware-and-Unbricking-an-A30)**
+
+
+***
+
+
+_**Need More Help?**_
+
+Find us on Reddit at [r/MiyooMini](https://www.reddit.com/r/MiyooMini/)
+
+or
+
+DM me at [u/SundownerSport](https://www.reddit.com/user/sundownersport/) I am happy to help one on one.
