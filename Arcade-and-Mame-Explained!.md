@@ -21,49 +21,53 @@ Tenlevels absolutely loves Arcade games and leaves us with these words
 ***
 
 
-**[Spruce Installation Instructions](https://github.com/tenlevels/spruce/wiki/Installation-Instructions)**
+**[Spruce Installation Instructions](https://github.com/spruceUI/spruceOS/wiki/Installation-Instructions)**
 
 
 ***
 
  
-**[Updating to the Latest Release](https://github.com/tenlevels/spruce/wiki/Updating-to-the-Latest-Release)**
+**[Updating to the Latest Release](https://github.com/spruceUI/spruceOS/wiki/Updating-to-the-Latest-Release)**
 
 
 ***
 
 
-**[Adding BIOS!]( https://github.com/tenlevels/spruce/wiki/Adding-BIOS!)**
+**[Adding BIOS!](https://github.com/spruceUI/spruceOS/wiki/Adding-BIOS!)**
 
 
 ***
 
 
-**[Adding Games!](https://github.com/tenlevels/spruce/wiki/Adding-Games!)**
+**[Adding Games!](https://github.com/spruceUI/spruceOS/wiki/Adding-Games!)**
+
+
+***
+
+[Arcade and MAME Explained!](https://github.com/spruceUI/spruceOS/wiki/Arcade-and-Mame-Explained!)
+
+***
+
+
+**[Using Apps!](https://github.com/spruceUI/spruceOS/wiki/Using-Apps!)**
 
 
 ***
 
 
-**[Using Apps!](https://github.com/tenlevels/spruce/wiki/Using-Apps!)**
+**[Having Problems with spruce?](https://github.com/spruceUI/spruceOS/wiki/Having-Problems-with-spruce%3F)**
 
 
 ***
 
 
-**[Having Problems with spruce?](https://github.com/tenlevels/spruce/wiki/Having-Problems-with-spruce%3F)**
+**[FAQ](https://github.com/spruceUI/spruceOS/wiki/FAQ)**
 
 
 ***
 
 
-**[Frequently Asked Questions](https://github.com/tenlevels/spruce/wiki/Frequently-Asked-Questions)**
-
-
-***
-
-
-**[Updating Firmware and Unbricking an A30](https://github.com/tenlevels/spruce/wiki/Updating-Firmware-and-Unbricking-an-A30)**
+**[Updating Firmware and Unbricking an A30](https://github.com/spruceUI/spruceOS/wiki/Updating-Firmware-and-Unbricking-an-A30)**
 
 
 ***
