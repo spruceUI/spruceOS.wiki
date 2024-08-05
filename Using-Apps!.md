@@ -4,11 +4,11 @@ Using this and changing your boot logo is at your own risk.
 
 The logos included have been tested and will not brick your A30. The app will also recognize a logo that is not the correct size and prohibit you from running the app and bricking your A30. 
 
-Please use with EXTREME CAUTION if you are using your own custom made logo.
-
 Place your bootlogo.bmp file within the "BootLogo" folder. Run the app to change your boot logo with the file you put in the Bootlogo App folder.
 
 **App>BootLogo>bootlogo.bmp**
+
+Please use with EXTREME CAUTION if you are using your own custom made logo.
 
 ***
 
