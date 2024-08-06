@@ -56,7 +56,7 @@ Learn from our suffering and **STOP NOW!**
 
 **6.** Go to: https://imageresizer.com/image-compressor/editor
 
-**7.** Upload your file and then download the compressed .PNG file.
+**7.** Upload your file using the default compression settings (40% Quality) and then download the compressed .PNG file.
 
 **NOTE: The compressed .PNG WILL NOT WORK IF IT IS LARGER THAN 40KB!**
 
@@ -64,7 +64,7 @@ Learn from our suffering and **STOP NOW!**
 
 **9.** Press CTRL+A, then CTRL+C to copy the image.
 
-**10.** Open the Stock Miyoo "bootlogo.bmp" in MS Paint.
+**10.** Open the Stock Miyoo "[bootlogo.bmp](https://archive.org/download/bootlogo_202408/bootlogo.bmp)" in MS Paint.
 
 **11.** Right-Click and Paste the copied image on top of the stock image.
 
