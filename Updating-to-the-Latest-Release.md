@@ -11,12 +11,12 @@ This section will only cover Windows; this process will be very similar in other
 After an installation or update, power on the A30 and power it off and on again. 
 
 1. Download the latest spruce release.
-2. Extract the “spruce.vX.XX” file onto your computer, not onto your microSD card.
-3. Insert your microSD card into your computer.
-4. Open 2 File Explorer windows; one showing your microSD card, one showing the files within the latest release.
-5. In the spruce microSD card, press CTRL+A to select all, CTRL+left-click on the “Roms”, “BIOS” and “Saves” folders to deselect them. 
-6. Right-click the selected items and delete them.
-7. Drag and drop the entire contents of the latest spruce release onto the root of the microSD card.
+2. Insert your microSD card into your computer.
+3. In the spruce microSD card, press CTRL+A to select all, CTRL+left-click on the “Roms”, “BIOS” and “Saves” folders to deselect them. 
+4. Right-click the selected items and delete them.
+5. Open File Explorer and navigate to the latest release .zip.
+6. Right-click it and select "extract all".
+7. Extract the .zip directly onto the microSD card.
 8. If prompted, allow the new files to replace the existing ones.
 9. After this has finished you can eject the microSD card from your computer an insert it into your device.
 
