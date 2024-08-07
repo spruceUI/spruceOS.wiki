@@ -9,8 +9,6 @@
 
 After an installation or update, power on the A30 and power it off and on again. 
 
-***
-
 
 ***
 
@@ -21,9 +19,7 @@ Try [this](https://www.sdcard.org/downloads/formatter/) Formatting tool on "Quic
 
 ***
 
-***
-
-## **Spruce Installation Instructions:**
+**Spruce Installation Instructions:**
 
 ## **Windows (10):**
 
