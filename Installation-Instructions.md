@@ -1,6 +1,6 @@
 
 
-**You will need:**
+## **You will need:**
 
 1. A new, branded microSD card, purchased from a reputable source (tenlevels recommends Samsung Evo Select).
 2. A high quality branded microSD card reader. **DO NOT TRY TO USE USB MASS STORAGE MODE**.
@@ -14,7 +14,7 @@ After an installation or update, power on the A30 and power it off and on again.
 
 ***
 
-**Having issues with your microSD card and cant figure it out? Here's how to fix it!**
+## **Having issues with your microSD card and cant figure it out? Here's how to fix it!**
 
 Try [this](https://www.sdcard.org/downloads/formatter/) Formatting tool on "Quick" mode, then format to FAT32 and install spruce normally with Rufus etc. It's working like MAGIC getting seemingly dead SD cards working again on the A30!
 
@@ -23,9 +23,9 @@ Try [this](https://www.sdcard.org/downloads/formatter/) Formatting tool on "Quic
 
 ***
 
-**Spruce Installation Instructions:**
+## **Spruce Installation Instructions:**
 
-**Windows (10):**
+## **Windows (10):**
 
 Formatting your microSD card: 
 1. Insert your microSD card into your computer.
@@ -46,7 +46,7 @@ Installation:
 ***
 
 	
-**Mac:**
+## **Mac:**
 
 Formatting your microSD card:
 1. Insert your microSD card into your Mac.
@@ -69,7 +69,7 @@ Installation:
 ***
 
 
-**Chrome:**
+## **Chrome:**
 
 Formatting your microSD card: 
 1. Insert your microSD card into your computer.
@@ -99,7 +99,7 @@ Installation:
 ***
 
 
-**Linux:**
+## **Linux:**
 
 There are just too many distros to get into a lot of detail with Linux.
 
@@ -115,7 +115,7 @@ Ubuntu, at least for me, has the .Config and .Temp_Update folders hidden, you ne
 
 ***
 ********
-**Common issue!**
+## **Common issue!**
 
 The .config and .tmp_update folders are very important and without them spruce just isn't going to work properly. If you are having issues, please check to see that these folders are present on your microSD card.
 
