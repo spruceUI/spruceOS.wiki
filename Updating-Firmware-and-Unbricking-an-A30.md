@@ -4,7 +4,7 @@
 
 ***
 
-## **Updating Firmware:**
+## **Updating Firmware**
 
 1. [Download](https://archive.org/download/miyoo282_fw_20240713/miyoo282_fw_20240713.zip) and Extract the Firmware.
 
