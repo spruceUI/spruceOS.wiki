@@ -4,7 +4,7 @@
 
 ***
 
-**Updating Firmware:**
+## **Updating Firmware:**
 
 1. [Download](https://archive.org/download/miyoo282_fw_20240713/miyoo282_fw_20240713.zip) and Extract the Firmware.
 
@@ -28,7 +28,7 @@
 
 
 
-**Unbricking an A30**
+## **Unbricking an A30**
 
 1. [Download](https://archive.org/download/a-30-unbric-sd-image-20240402.7z/A30%20unbric_sd_image_20240402.7z) and Extract the Unbricker Image.
 
@@ -43,9 +43,11 @@
 ***
 ***
 
-**Having issues with your microSD card and cant figure it out? Here's how to fix it!**
+## **Having issues with your microSD card?
 
-Try [this](https://www.sdcard.org/downloads/formatter/) Formatting tool on "Quick" mode, then format to FAT32 and install spruce normally with Rufus etc. It's working like MAGIC getting seemingly dead SD cards working again on the A30!
+Here's how to fix it!**
+
+Try [this](https://www.sdcard.org/downloads/formatter/) Formatting tool on "Quick" mode. Afterwards format to FAT32 as normal and install spruce. It's working like MAGIC getting seemingly dead SD cards working again on the A30!
 
 
 ***
