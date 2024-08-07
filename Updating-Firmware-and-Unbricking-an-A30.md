@@ -36,9 +36,9 @@
 
 ***
 
-## **Having issues with your microSD card?
+## **Having issues with your microSD card?**
 
-Here's how to fix it!**
+Here's how to fix it!
 
 Try [this](https://www.sdcard.org/downloads/formatter/) Formatting tool on "Quick" mode. Afterwards format to FAT32 as you would normally and install spruce. It's working like MAGIC getting seemingly dead SD cards working again on the A30!
 
