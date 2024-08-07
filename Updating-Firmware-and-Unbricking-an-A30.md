@@ -20,13 +20,7 @@
 
 7. Eject and set aside the Firmware card and reinsert your spruce card into your A30.
 
-
-
-
 ***
-
-
-
 
 ## **Unbricking an A30**
 
@@ -41,18 +35,16 @@
 5. Update Firmware.
 
 ***
-***
 
 ## **Having issues with your microSD card?
 
 Here's how to fix it!**
 
-Try [this](https://www.sdcard.org/downloads/formatter/) Formatting tool on "Quick" mode. Afterwards format to FAT32 as normal and install spruce. It's working like MAGIC getting seemingly dead SD cards working again on the A30!
+Try [this](https://www.sdcard.org/downloads/formatter/) Formatting tool on "Quick" mode. Afterwards format to FAT32 as you would normally and install spruce. It's working like MAGIC getting seemingly dead SD cards working again on the A30!
 
 
 ***
 
-***
 
 Thank you Shauninman and e1000 for all your help!
 
