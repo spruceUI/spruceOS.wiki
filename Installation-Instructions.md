@@ -12,10 +12,11 @@ After an installation or update, power on the A30 and power it off and on again.
 
 ***
 
-## **Having issues with your microSD card and cant figure it out? Here's how to fix it!**
+## **Having issues with your microSD card?**
+
+Here's how to fix it!
 
 Try [this](https://www.sdcard.org/downloads/formatter/) Formatting tool on "Quick" mode, then format to FAT32 and install spruce normally with Rufus etc. It's working like MAGIC getting seemingly dead SD cards working again on the A30!
-
 
 ***
 
