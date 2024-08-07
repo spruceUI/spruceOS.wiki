@@ -8,7 +8,7 @@ Game files (ROMs) and video files have a very specific place they must be put in
 
 ***
 
-**FAKE8**
+## **FAKE8**
 
 Unfortunately MainUI is causing issues to launch Pico-8 games using the png extension with Fake08.
   
@@ -23,7 +23,7 @@ Unfortunately MainUI is causing issues to launch Pico-8 games using the png exte
 ***
 
 
-**WHERE TO ADD ROM FILES**
+## **WHERE TO ADD ROM FILES**
 
 ROM files should be placed directly into their respective folders. For example N64 ROMS must be placed in the “N64” folder within the “Roms” folder. Below is a table with the names of systems and their folder name.
 
@@ -34,7 +34,7 @@ Video files go into the “FFPLAY” folder.
 
 ***
 
-**EMU FRESH**
+## **EMU FRESH**
 
 The automated feature called "Emu Fresh" scans your Roms folders for content and loads each system with games present into the Games menu. 
 
@@ -44,7 +44,7 @@ Emu Fresh also refreshes your roms list at the same time!
 
 ***
 
-**ROM FOLDER CHART:** 
+## **ROM FOLDER CHART:** 
 
 System **(Rom Folder)**
 
