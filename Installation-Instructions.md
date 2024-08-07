@@ -119,7 +119,7 @@ Ubuntu, at least for me, has the .Config and .Temp_Update folders hidden, you ne
 
 The .config and .tmp_update folders are very important and without them spruce just isn't going to work properly. If you are having issues, please check to see that these folders are present on your microSD card.
 
-**Your microSD card root should look like this after copying files onto it:**
+## **Your microSD card root should look like this after copying files onto it:**
 
 ![Screenshot 2024-07-09 160123](https://github.com/user-attachments/assets/f8d653b5-51a1-4512-a1d3-ba7eda8ca61f)
 
