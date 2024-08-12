@@ -1,3 +1,7 @@
+## **Syncthing**
+
+Retro Game Corps has made an awesome guide for Syncthing! Find it [here](https://retrogamecorps.com/2024/08/11/guide-using-syncthing-with-retro-handhelds/#spruceOS).
+
 ## **Boot Logo**
 
 Using this and changing your boot logo is at your own risk.
