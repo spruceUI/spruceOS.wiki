@@ -54,6 +54,8 @@ Amstrad CPC **(CPC)**
 
 Arcade **(ARCADE)**
 
+Arduboy **(ARDUBOY)**
+
 Atari 2600 **(ATARI)**
 
 Atari 800 **(EIGHTHUNDRED)**
