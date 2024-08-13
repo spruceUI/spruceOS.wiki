@@ -71,6 +71,34 @@ Learn from our suffering and **STOP NOW!**
 You now have a Custom Boot Logo! you can now add it to App>BootLogo> and run the app on your A30.
 
 ***
+
+## **Alternate Method from u/Ok-Oil601**
+
+**1.** Open GIMP Create 480 wide x 640 tall image.
+
+**2.** Depending on Image you need to be conservative with the amount of colors to use.
+
+   Less Colors == Less Memory
+
+**3.** Under Image, Change Your Mode to Indexed Color. Change to 24 Colors.
+
+**4.** Under Layer, Select Transparency And Add Alpha Channel.
+
+**5.** Change Image Mode back to RGB.
+
+**6.** Export Image As a BMP. Select Advanced Options On Export and Change to 32bit ARGB (not XRGB).
+
+**7.** Open PixelFormer.
+
+**8.** Import Image You Exported from GIMP.
+
+**9.** Export Image as BMP and select ARGB Again.
+
+**10.** Your final Gzip filesize for the BMP must be smaller than 64kb. If your boot logo fails to install because of size, reduce color count or complexity of image.
+
+***
+
+***
 ***
 
 **WARNING! WARNING! WARNING! WARNING! WARNING! WARNING! WARNING! WARNING! WARNING!** 
