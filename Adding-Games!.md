@@ -56,6 +56,8 @@ Arcade **(ARCADE)**
 
 Atari 2600 **(ATARI)**
 
+Atari 800 **(EIGHTHUNDRED)**
+
 Atari 5200 **(FIFTYTWOHUNDRED)**
 
 Atari 7800 **(SEVENTYEIGHTHUNDRED)**
