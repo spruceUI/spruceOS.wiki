@@ -72,7 +72,7 @@ You now have a Custom Boot Logo! you can now add it to App>BootLogo> and run the
 
 ***
 
-## **Alternate Method from u/Ok-Oil601**
+## **Alternate Method from u/dewbieZ**
 
 **1.** Open GIMP Create 480 wide x 640 tall image.
 
