@@ -12,7 +12,7 @@ Place your bootlogo.bmp file within the "BootLogo" folder. Run the app to change
 
 **App>BootLogo>bootlogo.bmp**
 
-Please use with EXTREME CAUTION if you are using your own custom made logo.
+Please use with EXTREME CAUTION if you are using [your own custom made boot logo.](https://github.com/spruceUI/spruceOS/wiki/Creating-a-Custom-Boot-Logo!)
 
 ## **Emu Fresh**, see [Adding Games!](https://github.com/spruceUI/spruceOS/wiki/Adding-Games!)
 
