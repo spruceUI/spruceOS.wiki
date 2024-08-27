@@ -2,6 +2,26 @@
 
 Retro Game Corps has made an awesome guide for Syncthing! Find it [here](https://retrogamecorps.com/2024/08/11/guide-using-syncthing-with-retro-handhelds/#spruceOS).
 
+## **Boxart Scraper**
+
+Release Version 2.1 has the ability to scrape boxart for your game library! The App is still in development but we wanted to get it out as soon as we could. Currently it is missing a few systems but we are adding them as fast as we can. The next release will have an updated Boxart Scraper App.
+
+## **WiFi File Transfer**
+
+This allows you to manage your files wirelessly. You can upload, download, move and delete files all using your internet browser.
+
+Setting it up is fairly straight forward, you need to connect to WiFi (update your firmware first!) and select WIFI FILE TRANSFER in the App menu.
+
+In your Settings menu the WiFi tab will show an IP address, you will need this connect.
+
+In your internet browser type your IP address followed by ":8080" and press Enter. It should look like this: XXX.XXX.X.X:8080 or XX.X.X.XXX:8080.
+
+**The Username is "spruce" and the password is "happygaming"**
+
+In your browser, you will see a screen like this:
+
+![Screenshot 2024-08-27 164017](https://github.com/user-attachments/assets/842b457a-daa5-45be-9824-c90014dc3e84)
+
 ## **Boot Logo**
 
 Using this and changing your boot logo is at your own risk.
