@@ -10,7 +10,7 @@ Release Version 2.1 has the ability to scrape boxart for your game library! The 
 
 This allows you to manage your files wirelessly. You can upload, download, move and delete files all using your internet browser.
 
-1. Connect to WiFi (update your firmware first!). 
+1. Connect to WiFi ([update your firmware first!](https://github.com/spruceUI/spruceOS/wiki/Updating-Firmware-and-Unbricking-an-A30)). 
 
 2. Select WIFI FILE TRANSFER in the App menu. It should now say "WIFI FILE TRANSFER - ON".
 
