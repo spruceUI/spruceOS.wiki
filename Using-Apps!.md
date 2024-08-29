@@ -10,11 +10,15 @@ Release Version 2.1 has the ability to scrape boxart for your game library! The 
 
 This allows you to manage your files wirelessly. You can upload, download, move and delete files all using your internet browser.
 
-Setting it up is fairly straight forward, you need to connect to WiFi (update your firmware first!) and select WIFI FILE TRANSFER in the App menu.
+1. Connect to WiFi (update your firmware first!). 
 
-In your Settings menu the WiFi tab will show an IP address, you will need this connect.
+2. Select WIFI FILE TRANSFER in the App menu. It should now say "WIFI FILE TRANSFER - ON".
 
-In your internet browser type your IP address followed by ":8080" and press Enter. It should look like this: XXX.XXX.X.X:8080 or XX.X.X.XXX:8080.
+3. Go to your Settings menu and look at the WiFi tab, it will show an IP address.
+
+4. In your internet browser type your IP address from step 4 followed by ":8080" and press Enter. 
+
+**It should look like this: XXX.XXX.X.X:8080 or XX.X.X.XXX:8080.**
 
 **The Username is "spruce" and the password is "happygaming"**
 
