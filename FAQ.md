@@ -16,6 +16,10 @@ tenlevels got his start as a Thememaker, we are always interested in people cont
 
 Try [this](https://www.sdcard.org/downloads/formatter/) Formatting tool on "Quick" mode, then format to FAT32 and install spruce normally. Its working like MAGIC getting seemingly dead SD cards working again on the A30.
 
+**5. PPSSPP Retro Achievements login not working! I can't get a virtual keyboard up to login with my info.**
+
+This seems to be a common issue with PPSSPP across multiple devices. [This Reddit post and comment talks about a workaround for it.](https://www.reddit.com/r/RetroAchievements/comments/16lil4u/comment/k6tnv7c/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button)
+
 ***
 
 
