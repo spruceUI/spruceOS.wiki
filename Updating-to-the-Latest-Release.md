@@ -5,15 +5,17 @@
 
 **Updating to the Latest Release:**
 
-This section will only cover Windows; this process will be very similar in other OS's. Updating will allow you to carry over any Save, ROM and BIOS files you have already written onto your microSD card vastly shortening the time required vs. a full fresh installation. This entire process will only take a few minutes.
+Updating will allow you to carry over any Save, ROM and BIOS files you have already written onto your microSD card vastly shortening the time required vs. a full fresh installation. This entire process will only take a few minutes.
 
 
 After an installation or update, power on the A30 and power it off and on again. 
 
+## Windows
+
 1. Download the latest spruce release.
 2. Insert your microSD card into your computer.
 
-2.5 (optional). Copy and save a backup of your "Syncthing"in the "App" folder and ".config"on the root of the SD.
+2.5 (optional). Copy and save a backup of "Syncthing"in the "App" folder, ".config"on the root of the SD and "NDS" in the Emu folder.
 
 3. On the spruce microSD card, press CTRL+A to select all, CTRL+left-click on the **"Roms", "BIOS" and "Saves"** folders to deselect them. 
 4. Right-click the selected items and delete them.
@@ -22,12 +24,38 @@ After an installation or update, power on the A30 and power it off and on again.
 7. Extract the .zip directly onto the microSD card.
 8. When prompted, allow the new files to replace the existing ones.
 
-8.5 (optional). Paste your backup of your "Syncthing" folder into the "App" folder and ".config" onto the root of the SD. Allow these to replace the existing ones. This wil preserve your Syncthing settings and PPSSPP saves.
+8.5 (optional). Paste your backup of your "Syncthing" folder into the "App" folder, ".config" onto the root of the SD and "NDS" into the Emu folder. Allow these to replace the existing ones. This wil preserve your Syncthing settings, PPSSPP saves and NDS saves.
 
 9. After this has finished you can eject the microSD card from your computer an insert it into your device.
 
-**Important Note:**
-Mac and Linux have the .Config and .Temp_Update files hidden. **YOU MUST SHOW HIDDEN FILES**. This will mess with the update and spruce will not work as it should. This is bad, you will be sad.
+## Mac
+
+1. Download the latest spruce release.
+
+2. Insert your microSD card into your computer.
+
+2.5 (optional). Copy and save a backup of "Syncthing"in the "App" folder, ".config"on the root of the SD and "NDS" in the Emu folder.
+
+3. On the spruce microSD card, delete all files **EXCEPT the "Roms", "BIOS" and "Saves"** folders. 
+
+4. Open Finder.
+
+5. SHOW HIDDEN FILES by pressing Command + Shift + . (Period).
+
+6. Navigate to the “spruce.vX.X.zip” and extract it onto your computer.
+
+7. Copy/Paste all files **EXCEPT the "Roms", "BIOS" and "Saves"** folders.
+
+7.5 (optional). Paste your backup of your "Syncthing" folder into the "App" folder, ".config" onto the root of the SD and "NDS" into the Emu folder. Allow these to replace the existing ones. This wil preserve your Syncthing settings, PPSSPP saves and NDS saves.
+
+8. Use an App like CleanEject (https://www.javawa.nl/cleaneject_en.html) to eject and clean the junk .dot files from your microSD card.
+
+
+
+
+## Important Note:
+
+The .Config and .Temp_Update files might be hidden. **YOU MUST SHOW HIDDEN FILES**. This will mess with the update and spruce will not work as it should. This is bad, you will be sad.
 
 ***
 
