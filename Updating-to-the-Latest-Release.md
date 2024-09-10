@@ -56,7 +56,9 @@ After an installation or update, power on the A30 and power it off and on again.
 
 8. Use an App like CleanEject (https://www.javawa.nl/cleaneject_en.html) to eject and clean the junk .dot files from your microSD card.
 
-Mac Note: It is possible that using these update instructions will leave you without some Roms folders if they were added after your current Release Version. Arduboy (ARDUBOY) and Atari800 (EIGHTHUNDRED) are examples of systems that were added since spruceV2.0. 
+Mac Notes: 
+1. You should copy/paste in the contents of the PORTS Roms folder, these contain the launch scripts for the included Ports located in the Emu folder.
+2. It is possible that using these update instructions will leave you without some Roms folders if they were added after your current Release Version. Arduboy (ARDUBOY) and Atari800 (EIGHTHUNDRED) are examples of systems that were added since spruceV2.0. 
 
 
 ## Important Note:
