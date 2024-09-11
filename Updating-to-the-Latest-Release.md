@@ -16,27 +16,21 @@ After an installation or update, power on the A30 and power it off and on again.
 
 2. Insert your microSD card into your computer.
 
-2.5 (optional). Copy and save a backup of "Syncthing"in the "App" folder, ".config"on the root of the SD and "NDS" in the Emu folder.
+2.5 (optional) Copy and save a backup of "Syncthing"in the "App" folder, ".config"on the root of the SD and "NDS" in the Emu folder.
 
-3. On the spruce microSD card, press CTRL+A to select all, CTRL+left-click on the **"Roms", "BIOS" and "Saves"** folders to deselect them. 
+3. Open File Explorer and navigate to the latest release .zip.
 
-4. Right-click the selected items and delete them.
+4. Right-click it and select "extract all".
 
-5. Open File Explorer and navigate to the latest release .zip.
+5. Extract the .zip directly onto the microSD card.
 
-6. Right-click it and select "extract all".
+6. When prompted, allow the new files to replace the existing ones.
 
-7. Extract the .zip directly onto the microSD card.
+6.5 (optional). Paste your backup of your "Syncthing" folder into the "App" folder, ".config" onto the root of the SD and "NDS" into the Emu folder. Allow these to replace the existing ones. This wil preserve your Syncthing settings, PPSSPP saves and NDS saves.
 
-8. When prompted, allow the new files to replace the existing ones.
-
-8.5 (optional). Paste your backup of your "Syncthing" folder into the "App" folder, ".config" onto the root of the SD and "NDS" into the Emu folder. Allow these to replace the existing ones. This wil preserve your Syncthing settings, PPSSPP saves and NDS saves.
-
-9. After this has finished you can eject the microSD card from your computer an insert it into your device.
+7. After this has finished you can eject the microSD card from your computer an insert it into your device.
 
 ## Mac
-
-**these instructions are not perfect, a fresh install is recommended currently while we dial in proper Mac procedures**
 
 1. Download the latest spruce release.
 
@@ -44,24 +38,19 @@ After an installation or update, power on the A30 and power it off and on again.
 
 2.5 (optional). Copy and save a backup of "Syncthing"in the "App" folder, ".config"on the root of the SD and "NDS" in the Emu folder.
 
-3. On the spruce microSD card, delete all files **EXCEPT the "Roms", "BIOS" and "Saves"** folders. 
-
 4. Open Finder.
 
 5. SHOW HIDDEN FILES by pressing Command + Shift + . (Period).
 
 6. Navigate to the “spruceVX.X.zip” and double-click it (it will extract it automatically).
 
-7. Copy/Paste all files **EXCEPT the "Roms", "BIOS" and "Saves"** folders.
+7. Copy and paste the ENTIRE CONTENTS of the extracted spruce release onto your microSD card. You will get a few prompts, always select "Merge"
 
 7.5 (optional). Paste your backup of your "Syncthing" folder into the "App" folder, ".config" onto the root of the SD and "NDS" into the Emu folder. Allow these to replace the existing ones. This wil preserve your Syncthing settings, PPSSPP saves and NDS saves.
 
 8. Use an App like CleanEject (https://www.javawa.nl/cleaneject_en.html) to eject and clean the junk .dot files from your microSD card.
 
-Mac Notes: 
-1. You should copy/paste in the contents of the PORTS Roms folder, these contain the launch scripts for the included Ports located in the Emu folder.
-2. It is possible that using these update instructions will leave you without some Roms folders if they were added after your current Release Version. Arduboy (ARDUBOY) and Atari800 (EIGHTHUNDRED) are examples of systems that were added since spruceV2.0. 
-
+<img width="418" alt="merge" src="https://github.com/user-attachments/assets/5f83bcd3-d2fe-4a1d-a944-58ce2db53bad">
 
 ## Important Note:
 
