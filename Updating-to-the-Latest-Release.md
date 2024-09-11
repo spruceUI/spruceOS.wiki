@@ -36,6 +36,8 @@ After an installation or update, power on the A30 and power it off and on again.
 
 ## Mac
 
+**these instructions are not perfect, a fresh install is recommended currently while we dial in proper Mac procedures**
+
 1. Download the latest spruce release.
 
 2. Insert your microSD card into your computer.
