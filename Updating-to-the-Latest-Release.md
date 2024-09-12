@@ -20,9 +20,9 @@ After an installation or update, power on the A30 and power it off and on again.
 
 1. Download the latest spruce release.
 
-1.5 (optional) Copy and save back ups of a few things, see below. *PUT IN A LINK!!!**
+1.5 (optional) Copy and save back ups of a few things, see [below.](https://github.com/spruceUI/spruceOS/wiki/Updating-to-the-Latest-Release/_edit#files-to-back-up-if-you-want)
 
-2. On your microSD card **DELETE EVERYTHING EXCEPT "Roms, Emu, Saves and BIOS.**
+2. On your microSD card **DELETE EVERYTHING EXCEPT "Roms, Emu, Saves and BIOS".**
 
 3. Open File Explorer and navigate to the latest release .zip.
 
@@ -44,9 +44,9 @@ After an installation or update, power on the A30 and power it off and on again.
 
 2. Insert your microSD card into your computer.
 
-2.5 (optional) Copy and save back ups of a few things, see below. *PUT IN A LINK!!!**
+2.5 (optional) Copy and save back ups of a few things, see [below.](https://github.com/spruceUI/spruceOS/wiki/Updating-to-the-Latest-Release/_edit#files-to-back-up-if-you-want)
 
-4. On your microSD card **DELETE EVERYTHING EXCEPT "Roms, Emu, Saves and BIOS.**
+4. On your microSD card **DELETE EVERYTHING EXCEPT "Roms, Emu, Saves and BIOS".**
 
 5. SHOW HIDDEN FILES by pressing Command + Shift + . (Period).
 
