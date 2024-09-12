@@ -7,6 +7,12 @@
 
 Updating will allow you to carry over any Save, ROM and BIOS files you have already written onto your microSD card vastly shortening the time required vs. a full fresh installation. This entire process will only take a few minutes.
 
+**This process is intended for average users that do not change a lot, or any, settings within Retroarch.**
+
+**There are too many possible configuration changes possible to have this process preserve custom settings for advanced users.**
+
+**Spruce is intended to be simple and accessible to beginners, advanced users with lots of changes should proceed with caution or just accept that you might need to redo your custom settings.** 
+
 
 After an installation or update, power on the A30 and power it off and on again. 
 
