@@ -36,6 +36,8 @@ After an installation or update, power on the A30 and power it off and on again.
 
 7. After this has finished you can eject the microSD card from your computer an insert it into your device.
 
+![replace](https://github.com/user-attachments/assets/58372377-12e6-4441-bda0-1aa1ffca2b41)
+
 ## Mac
 
 1. Download the latest spruce release.
