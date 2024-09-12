@@ -20,9 +20,9 @@ After an installation or update, power on the A30 and power it off and on again.
 
 1. Download the latest spruce release.
 
-2. Insert your microSD card into your computer and **DELETE ".tmp_update"**.
+1.5 (optional) Copy and save back ups of a few things, see below. *PUT IN A LINK!!!**
 
-2.5 (optional) Copy and save a backup of "Syncthing"in the "App" folder, ".config"on the root of the SD and "NDS" in the Emu folder.
+2. On your microSD card **DELETE EVERYTHING EXCEPT "Roms, Emu, Saves and BIOS.**
 
 3. Open File Explorer and navigate to the latest release .zip.
 
@@ -32,7 +32,7 @@ After an installation or update, power on the A30 and power it off and on again.
 
 6. When prompted, allow the new files to replace the existing ones.
 
-6.5 (optional). Paste your backup of your "Syncthing" folder into the "App" folder, ".config" onto the root of the SD and "NDS" into the Emu folder. Allow these to replace the existing ones. This wil preserve your Syncthing settings, PPSSPP saves and NDS saves.
+6.5 (optional). Paste your backup files back in.
 
 7. After this has finished you can eject the microSD card from your computer an insert it into your device.
 
@@ -44,17 +44,17 @@ After an installation or update, power on the A30 and power it off and on again.
 
 2. Insert your microSD card into your computer.
 
-2.5 (optional). Copy and save a backup of "Syncthing"in the "App" folder, ".config"on the root of the SD and "NDS" in the Emu folder.
+2.5 (optional) Copy and save back ups of a few things, see below. *PUT IN A LINK!!!**
 
-4. Open Finder.
+4. On your microSD card **DELETE EVERYTHING EXCEPT "Roms, Emu, Saves and BIOS.**
 
 5. SHOW HIDDEN FILES by pressing Command + Shift + . (Period).
 
 6. Navigate to the “spruceVX.X.zip” and double-click it (it will extract it automatically).
 
-7. On your microSD card **DELETE ".tmp_update"** then copy/paste the **ENTIRE CONTENTS** of the extracted spruce release onto your microSD card. You will get a few prompts, always select "Merge"
+7. Copy/paste the **ENTIRE CONTENTS** of the extracted spruce release onto your microSD card. You will get a few prompts, always select "Merge"
 
-7.5 (optional). Paste your backup of your "Syncthing" folder into the "App" folder, ".config" onto the root of the SD and "NDS" into the Emu folder. Allow these to replace the existing ones. This wil preserve your Syncthing settings, PPSSPP saves and NDS saves.
+7.5 (optional). Paste your backup files in.
 
 8. Use an App like CleanEject (https://www.javawa.nl/cleaneject_en.html) to eject and clean the junk .dot files from your microSD card.
 
@@ -62,7 +62,16 @@ After an installation or update, power on the A30 and power it off and on again.
 
 ## Important Note:
 
-The .Config and .Temp_Update files might be hidden. **YOU MUST SHOW HIDDEN FILES**. This will mess with the update and spruce will not work as it should. This is bad, you will be sad.
+The .Config and .Temp_Update files might be hidden. **YOU MUST SHOW HIDDEN FILES**.
+
+## Files to Back Up if you want
+
+.config/ppsspp/PSP/SAVEDATA
+
+App/Syncthing and you **MUST DELETE THE "launch.sh" FILE OR YOU WILL BREAK THE APP!!!**
+
+Emu/NDS
+
 
 ***
 
