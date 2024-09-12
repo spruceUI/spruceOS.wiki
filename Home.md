@@ -13,7 +13,7 @@ Spruce is not an operating system (OS). It is a modified version of the stock Mi
 
 **You will need:**
 
-1. A new, branded microSD card, purchased from a reputable source (we recommend Samsung Evo Select).
+1. A new, branded microSD card, purchased from a reputable source.
 2. A high quality branded microSD card reader.
 3. Download and install [Rufus](https://rufus.ie/en/) on Windows. Rufus is super simple, popular and effective.
 
