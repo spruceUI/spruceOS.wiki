@@ -58,6 +58,16 @@ To use the App, first change the theme (Settings>Themes) to the one that has the
 
 You can now change to any Theme and the new icons will still be applied.
 
+## **Random Game**
+
+There are actually two versions of this App on spruce. One is in the App menu and the other is in the X menu in the Game list. Their function is extremely simple.
+
+For the App version simply press A on it and it will boot a random game directly.
+
+For the X Menu version press X while you are in the Game List (like you are changing core or CPU speed) and select Random Game. This will bring you to a random spot in the list giving you the option to boot the game or not.
+
+
+
 
 ## **Miyoo Gamelist**
 
