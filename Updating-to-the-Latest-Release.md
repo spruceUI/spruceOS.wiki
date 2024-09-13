@@ -54,7 +54,7 @@ After an installation or update, power on the A30 and power it off and on again.
 
 7. Copy/paste the **ENTIRE CONTENTS** of the extracted spruce release onto your microSD card. You will get a few prompts, always select "Merge"
 
->(optional). Paste your backup files in.
+>(optional). Save a copy of the Syncthing launch.sh. Paste your backup files in. Paste in the new launch.sh.
 
 8. Use an App like CleanEject (https://www.javawa.nl/cleaneject_en.html) to eject and clean the junk .dot files from your microSD card.
 
