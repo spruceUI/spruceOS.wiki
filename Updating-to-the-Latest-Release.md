@@ -22,7 +22,7 @@ After an installation or update, power on the A30 and power it off and on again.
 
 >(optional) Copy and save back ups of a few things, see [below.](https://github.com/spruceUI/spruceOS/wiki/Updating-to-the-Latest-Release#files-to-back-up-if-you-want)
 
-2. On your microSD card **DELETE EVERYTHING EXCEPT "Roms, Emu, Saves and BIOS".**
+2. On your microSD card **DELETE EVERYTHING EXCEPT "`Roms`, `Emu`, `Saves`, and `BIOS`".**
 
 3. Open File Explorer and navigate to the latest release .zip.
 
@@ -46,15 +46,15 @@ After an installation or update, power on the A30 and power it off and on again.
 
 >(optional) Copy and save back ups of a few things, see [below.](https://github.com/spruceUI/spruceOS/wiki/Updating-to-the-Latest-Release#files-to-back-up-if-you-want)
 
-4. On your microSD card **DELETE EVERYTHING EXCEPT "Roms, Emu, Saves and BIOS".**
+4. On your microSD card **DELETE EVERYTHING EXCEPT `Roms`, `Emu`, `Saves`, and `BIOS`".**
 
 5. SHOW HIDDEN FILES by pressing Command + Shift + . (Period).
 
-6. Navigate to the “spruceVX.X.zip” and double-click it (it will extract it automatically).
+6. Navigate to the `spruceVX.X.zip` and double-click it (it will extract it automatically).
 
 7. Copy/paste the **ENTIRE CONTENTS** of the extracted spruce release onto your microSD card. You will get a few prompts, always select "Merge"
 
->(optional). Save a copy of the Syncthing launch.sh. Paste your backup files in. Paste in the new launch.sh.
+>(optional). Save a copy of the Syncthing `launch.sh`. Paste your backup files in. Paste in the new `launch.sh`.
 
 8. Use an App like CleanEject (https://www.javawa.nl/cleaneject_en.html) to eject and clean the junk .dot files from your microSD card.
 
@@ -66,11 +66,11 @@ The .Config and .Temp_Update files might be hidden. **YOU MUST SHOW HIDDEN FILES
 
 ## Files to Back Up if you want
 
-.config/ppsspp/PSP/SAVEDATA
+`.config/ppsspp/PSP/SAVEDATA`
 
-App/Syncthing and you **MUST DELETE THE "launch.sh" FILE OR YOU WILL BREAK THE APP!!!**
+`App/Syncthing` and you **MUST DELETE THE `launch.sh` FILE OR YOU WILL BREAK THE APP!!!**
 
-Emu/NDS
+`Emu/NDS`
 
 
 ***
