@@ -20,7 +20,7 @@ After an installation or update, power on the A30 and power it off and on again.
 
 1. Download the latest spruce release.
 
-1.5 (optional) Copy and save back ups of a few things, see [below.](https://github.com/spruceUI/spruceOS/wiki/Updating-to-the-Latest-Release#files-to-back-up-if-you-want)
+>(optional) Copy and save back ups of a few things, see [below.](https://github.com/spruceUI/spruceOS/wiki/Updating-to-the-Latest-Release#files-to-back-up-if-you-want)
 
 2. On your microSD card **DELETE EVERYTHING EXCEPT "Roms, Emu, Saves and BIOS".**
 
@@ -32,7 +32,7 @@ After an installation or update, power on the A30 and power it off and on again.
 
 6. When prompted, allow the new files to replace the existing ones.
 
-6.5 (optional). Paste your backup files back in.
+> (optional). Paste your backup files back in.
 
 7. After this has finished you can eject the microSD card from your computer an insert it into your device.
 
@@ -44,7 +44,7 @@ After an installation or update, power on the A30 and power it off and on again.
 
 2. Insert your microSD card into your computer.
 
-2.5 (optional) Copy and save back ups of a few things, see [below.](https://github.com/spruceUI/spruceOS/wiki/Updating-to-the-Latest-Release#files-to-back-up-if-you-want)
+>(optional) Copy and save back ups of a few things, see [below.](https://github.com/spruceUI/spruceOS/wiki/Updating-to-the-Latest-Release#files-to-back-up-if-you-want)
 
 4. On your microSD card **DELETE EVERYTHING EXCEPT "Roms, Emu, Saves and BIOS".**
 
@@ -54,7 +54,7 @@ After an installation or update, power on the A30 and power it off and on again.
 
 7. Copy/paste the **ENTIRE CONTENTS** of the extracted spruce release onto your microSD card. You will get a few prompts, always select "Merge"
 
-7.5 (optional). Paste your backup files in.
+>(optional). Paste your backup files in.
 
 8. Use an App like CleanEject (https://www.javawa.nl/cleaneject_en.html) to eject and clean the junk .dot files from your microSD card.
 
