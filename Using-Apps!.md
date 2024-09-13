@@ -104,6 +104,12 @@ Retroarch can be difficult to understand and use... don't just take my word for 
 
 RTC is supported on the A30! Using this App will let you set the date and time.
 
+## **LED Control**
+
+This App has three modes: LED - ON, LED - OFF and LED - ON IN MENU ONLY.
+
+This controls the behavior of the LED, spruce comes standard with LED - OFF.
+
 ***
 
 
