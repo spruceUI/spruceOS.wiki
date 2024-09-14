@@ -16,9 +16,9 @@
 
 5. Plug it into a charging brick, NOT A COMPUTER.
 
-6. Turn it on (there will be a little Rocket Ship and a loading bar) and wait for it to finish. It will turn off on its own.
+6. Turn it ON by holding the power button (there will be a little Rocket Ship and a loading bar) and wait for it to finish. It will turn OFF on its own.
 
-7. Eject and set aside the Firmware card and reinsert your spruce card into your A30.
+7. Eject and set aside the firmware microSD card and reinsert your spruce card into your A30.
 
 ***
 
