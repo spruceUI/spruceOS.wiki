@@ -68,7 +68,7 @@ The .Config and .Temp_Update files might be hidden. **YOU MUST SHOW HIDDEN FILES
 
 `.config/ppsspp/PSP/SAVEDATA`
 
-`App/Syncthing` and you **MUST DELETE THE `launch.sh` FILE OR YOU WILL BREAK THE APP!!!**
+Syncthing: Back-up a copy of your `config` folder in the App/Syncthing. (Only keep the `config` folder!)
 
 `Emu/NDS`
 
