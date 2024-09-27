@@ -4,7 +4,7 @@ Game files (ROMs) and video files have a very specific place they must be put in
 
 ***
 
-**Looking for information on Arcade Games?** Check out the [Arcade and MAME Explained!](https://github.com/tenlevels/spruce/wiki/Arcade-and-MAME-Explained!) page.
+**Looking for information on Arcade Games?** Check out the [Arcade and MAME Explained!](https://github.com/spruceUI/spruceOS/wiki/Arcade-and-Mame-Explained!) page.
 
 ***
 
