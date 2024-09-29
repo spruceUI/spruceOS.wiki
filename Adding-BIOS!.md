@@ -15,6 +15,7 @@ The BIOS folder is located on the root of the microSD card. It is called “BIOS
   - bios_CD_E.bin (req. for PAL games)
   - bios_CD_J.bin (req. for JP games)
   - bios_CD_U.bin (req. for US games)
+- PCECD: syscard3.pce (required)
 - PS: psxonpsp660.bin (required)
 - POKE: bios.min (optional)
 - SATELLA: BS-X.bin (optional?)
