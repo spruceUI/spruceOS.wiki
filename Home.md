@@ -26,12 +26,3 @@ Spruce is not an operating system (OS). It is a modified version of the stock Mi
 **ITS JUNK, THE GAMES ON IT ARE JUNK AND THE BIOS ARE JUNK!**
 
 ***
-
-
-_**Need More Help?**_
-
-Find us on Reddit at [r/MiyooMini](https://www.reddit.com/r/MiyooMini/)
-
-or
-
-DM me at [u/SundownerSport](https://www.reddit.com/user/sundownersport/) I am happy to help one on one.
