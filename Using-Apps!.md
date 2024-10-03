@@ -57,9 +57,9 @@ It cleans up game names removing ( )'s and [ ]'s from appearing.
 
 ## **PICO-8**
 
-Use this app to launch into **Splore**, the native Pico-8 games free games browser, downloader, and player!
+Use this app to launch into **Splore**, Pico-8's native browser, downloader, and launcher for free games!
 
-Please note that you must provide your own copy of Pico-8. Pico-8 games are all free, but you must first [purchase the license to download the fantasy console itself](https://www.lexaloffle.com/games.php?page=updates).  You will need to place the following two files from the most recent Raspberry Pi release of Pico-8 at `App/PICO/bin/pico8.dat` and `App/PICO/bin/pico8_dyn`
+**Please note that you must provide your own copy of Pico-8.** Pico-8 games are all free, but you must first [purchase the license to download the fantasy console itself](https://www.lexaloffle.com/games.php?page=updates).  You will need to place the following two files from the most recent Raspberry Pi release of Pico-8 at `App/PICO/bin/pico8.dat` and `App/PICO/bin/pico8_dyn`
 
 
 ## **Random Game**
@@ -82,18 +82,31 @@ This gives you access to Retroarch and lets you change settings etc. If you are 
 
 
 ## **Retroarch Expert Mode**
-This toggles On/Off Retroarch Expert Mode (REM), removing the in-game menu and making spruce be more Retroarch-centric.
+This toggles ON/OFF Retroarch Expert Mode (REM), removing Miyoo's in-game menu and making spruce more Retroarch-centric. It also adds additional default hotkeys.
 
-If you do not have a great understanding of how to set up hotkeys or adjust settings in Retroarch you do not want to use this mode.
+### NON-REM Hotkeys
+* **RA Menu toggle**: Menu
+* **Fast Forward toggle**: R2
 
-Retroarch can be difficult to understand and use... don't just take my word for it: 
+**That's it. Keep it simple, stupid!**
 
-**"It's very clunky and overwhelming."** *-Jim Gray*
-
+### REM Hotkeys (spruce v2.3.0 and later)
+* **Hotkey enable**: Menu button
+* **RA Menu toggle**: Menu+X
+* **Quit RA**: Hold Select 2 seconds (quick shutdown+resume)
+* **Quit RA**: Menu+Start
+* **Fast Forward toggle**: Menu+R2
+* **Slow Motion toggle**: Menu+L2
+* **Load State**: Menu+L1
+* **Save State**: Menu+R1
+* **Next State Slot**: Menu+Right
+* **Prev Save Slot**: Menu+Left
+* **Take Screenshot**: Menu+A
+* **Show FPS**: Menu+Y
 
 ## **Real-Time-Clock (RTC)**
 
-RTC is supported on the A30! Using this App will let you set the date and time.
+RTC is supported on the A30! Using this App will let you set the date and time. This is useful for certain games, including some versions of Pokemon.
 
 
 ## **SSH**
