@@ -66,15 +66,8 @@ After you add games or videos to your Miyoo A30 go to Apps and select Emu Fresh,
 
 ## **File Management**
 
-This program (AKA Dingus Commander) can be used to navigate, view, edit, move, copy and delete files directly using the A30.
+This program (AKA Dingux Commander) can be used to navigate, view, edit, move, copy and delete files directly using the A30.
 
-## **Icon Fresh**
-
-This sets the icons from the current theme as the default icons for any theme you choose. 
-
-To use the App, first change the theme (Settings>Themes) to the one that has the icons you want, then run Icon Fresh.
-
-You can now change to any Theme and the new icons will still be applied.
 
 ## **Random Game**
 
@@ -127,6 +120,18 @@ RTC is supported on the A30! Using this App will let you set the date and time.
 This App has three modes: LED - ON, LED - OFF and LED - ON IN MENU ONLY.
 
 This controls the behavior of the LED, spruce comes standard with LED - OFF.
+
+# **Deprecated Apps**
+
+If you’ve found yourself struggling with one of these apps: update your friggin’ spruce!
+
+## **Icon Fresh**
+
+This sets the icons from the current theme as the default icons for any theme you choose. 
+
+To use the App, first change the theme (Settings>Themes) to the one that has the icons you want, then run Icon Fresh.
+
+You can now change to any Theme and the new icons will still be applied.
 
 ***
 
