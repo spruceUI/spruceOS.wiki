@@ -26,6 +26,24 @@ In your browser, you will see a screen like this:
 
 ![Screenshot 2024-08-27 164017](https://github.com/user-attachments/assets/842b457a-daa5-45be-9824-c90014dc3e84)
 
+
+## **SSH**
+
+SSH (secure shell) gives a direct look into the Linux brain of your A30. This is mostly only useful for devs and tinkerers, but it’s there if you’d like to take advantage of it (thanks FragBait79!)
+
+Setup Instructions (Windows):
+
+1. Install putty on your computer: https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.81-installer.msi
+
+2. Connect your A30 to WiFi, and make note of its IP address. Then, run the SSH app on your A30 to enable the service.
+
+3. Launch putty. Type your A30’s IP address into the box, and make sure SSH is checked.
+
+4. (Optional) You can save your IP for next time to make it quicker: just type “Black A30” or whatever in the “Saved Sessions” box and click Save.
+
+5. Click Open. A command line pops up, and you log in using username `root` and password `tina`. *clackity hacker key noises* “I’m in!”
+
+
 ## **Boot Logo**
 
 Using this and changing your boot logo is at your own risk.
