@@ -1,8 +1,10 @@
-Here you will find all the apps that spruce currently contains, in alphabetical order. For apps that once appeared in spruce but have been retired, jump to [Deprecated Apps](#deprecated-apps).
+Here you will find all the apps that spruce currently contains, in alphabetical order. For apps that once appeared in spruce but have been retired, jump to [Obsolete Apps](#obsolete-apps).
 
 ## **Boxart Scraper**
 
 Scrape box art for your games! Please note that not every system is currently supported, but most are!
+
+You need to be connected to WiFi in order for this App to work. 
 
 **Currently supported ROM folders:** AMIGA, ATARI, ARCADE, ARDUBOY, CHAI, COLECO, COMMODORE, CPC, DC, DOOM, DOS, FAIRCHILD, FBNEO, FC, FDS, FIFTYTWOHUNDRED, GB, GBA, GBC, GG, INTELLIVISION, LYNX, MD, MS, MSU1, MSUMD, MSX, N64, NDS, NEOCD, NEOGEO, NGP, NGPC, ODYSSEY, PCE, PCECD, POKE, PS, PSP, QUAKE, SATELLAVIEW, SCUMMVM, SEGACD, SEGASGONE, SEVENTYEIGHTHUNDRED, SFC, SGB, SGFX, SUFAMI, SUPERVISION, THIRTYTWOX, TIC, VB, VECTREX, VIC20, VIDEOPAC, WOLF, WS, WSC, X68000, ZXS
 
@@ -39,14 +41,16 @@ This program (AKA Dingux Commander) can be used to navigate, view, edit, move, c
 
 ## **LED Control**
 
-This App has three modes: LED - ON, LED - OFF and LED - ON IN MENU ONLY.
+This App has three modes: LED - On, LED - Off and LED - On In Menu Only.
 
-This controls the behavior of the LED, spruce comes standard with LED - OFF. (thanks Cinethezs!)
+This controls the behavior of the LED, spruce comes standard with LED - OFF (thanks Cinethezs!).
 
 
 ## **Miyoo Gamelist**
 
 This will scan every console subfolder for the gamelist.xml file and will generate a miyoogamelist.xml.
+
+It cleans up and shortens game names. 
 
 It cleans up game names removing ( )'s and [ ]'s from appearing.
 
@@ -69,7 +73,7 @@ For the X Menu version press X while you are in the Game List (like you are chan
 
 ## **Recents**
 
-This is a switch that turns ON/OFF the Recents Tab on the main spruce menu.
+This is a switch that turns On/Off the Recents Tab on the main spruce menu.
 
 
 ## **Retroarch**
@@ -78,7 +82,7 @@ This gives you access to Retroarch and lets you change settings etc. If you are 
 
 
 ## **Retroarch Expert Mode**
-This toggles ON/OFF Retroarch Expert Mode (REM), removing the in-game menu and making spruce be more Retroarch-centric.
+This toggles On/Off Retroarch Expert Mode (REM), removing the in-game menu and making spruce be more Retroarch-centric.
 
 If you do not have a great understanding of how to set up hotkeys or adjust settings in Retroarch you do not want to use this mode.
 
@@ -94,7 +98,7 @@ RTC is supported on the A30! Using this App will let you set the date and time.
 
 ## **SSH**
 
-SSH (secure shell) gives a direct look into the Linux brain of your A30. This is mostly only useful for devs and tinkerers, but it’s there if you’d like to take advantage of it (thanks FragBait79!)
+SSH (secure shell) gives a direct look into the Linux brain of your A30. This is mostly only useful for devs and tinkerers, but it’s there if you’d like to take advantage of it (thanks FragBait79!).
 
 Setup Instructions (Windows):
 
@@ -136,12 +140,12 @@ In your browser, you will see a screen like this:
 
 (thanks Veckia and FragBait79!)
 
-# **Deprecated Apps**
+# **Obsolete Apps**
 
 If you’ve found yourself struggling with one of these apps: update your friggin’ spruce!
 
 ## **Icon Fresh** 
-**Deprecated as of v2.3.0.**
+**Obsolete as of v2.3.0.**
 
 This sets the icons from the current theme as the default icons for any theme you choose. To use the App, first change the theme (Settings>Themes) to the one that has the icons you want, then run Icon Fresh. You can now change to any Theme and the new icons will still be applied.
 
