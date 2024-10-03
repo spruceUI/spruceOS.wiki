@@ -104,6 +104,8 @@ This toggles ON/OFF Retroarch Expert Mode (REM), removing Miyoo's in-game menu a
 * **Take Screenshot**: Menu+A
 * **Show FPS**: Menu+Y
 
+Note: If you have wacky hotkeys that are not as listed above while using REM: **update your friggin’ spruce!**
+
 ## **Real-Time-Clock (RTC)**
 
 RTC is supported on the A30! Using this App will let you set the date and time. This is useful for certain games, including some versions of Pokemon.
@@ -155,7 +157,7 @@ In your browser, you will see a screen like this:
 
 # **Obsolete Apps**
 
-If you’ve found yourself struggling with one of these apps: update your friggin’ spruce!
+If you’ve found yourself struggling with one of these apps: **update your friggin’ spruce!**
 
 ## **Icon Fresh** 
 **Obsolete as of v2.3.0.**
