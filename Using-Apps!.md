@@ -4,19 +4,19 @@ Here you will find all the apps that spruce currently contains, in alphabetical 
 
 Scrape box art for your games! Please note that not every system is currently supported, but most are!
 
+**Currently supported ROM folders:** AMIGA, ATARI, ARCADE, ARDUBOY, CHAI, COLECO, COMMODORE, CPC, DC, DOOM, DOS, FAIRCHILD, FBNEO, FC, FDS, FIFTYTWOHUNDRED, GB, GBA, GBC, GG, INTELLIVISION, LYNX, MD, MS, MSU1, MSUMD, MSX, N64, NDS, NEOCD, NEOGEO, NGP, NGPC, ODYSSEY, PCE, PCECD, POKE, PS, PSP, QUAKE, SATELLAVIEW, SCUMMVM, SEGACD, SEGASGONE, SEVENTYEIGHTHUNDRED, SFC, SGB, SGFX, SUFAMI, SUPERVISION, THIRTYTWOX, TIC, VB, VECTREX, VIC20, VIDEOPAC, WOLF, WS, WSC, X68000, ZXS
 
 ## **Boot Logo**
 
-Using this and changing your boot logo is at your own risk.
+Place your selected bootlogo.bmp file into the "BootLogo" folder: `App/BootLogo/bootlogo.bmp`. Then, run this app to change your current boot logo to your newly selected one.
 
-The logos included have been tested and will not brick your A30. The app will also recognize a logo that is not the correct size and prohibit you from running the app and bricking your A30. 
+The logos included have been tested and will not brick your A30. The app will recognize a logo that does not meet the strict requirements needed to keep the A30 firmware happy, and prohibit you from running the app and bricking your A30. 
 
-Place your bootlogo.bmp file within the "BootLogo" folder. Run the app to change your boot logo with the file you put in the Bootlogo App folder.
+**NOTE:** Using this app with logos other than the ones provided _should_ be safe, but do so only at your own risk! 
 
-**App>BootLogo>bootlogo.bmp**
+Please use with **EXTREME CAUTION** if you are using [your own custom made boot logo.](https://github.com/spruceUI/spruceOS/wiki/Creating-a-Custom-Boot-Logo!)
 
-Please use with EXTREME CAUTION if you are using [your own custom made boot logo.](https://github.com/spruceUI/spruceOS/wiki/Creating-a-Custom-Boot-Logo!)
-
+Thanks Shaun Inman for providing this app!
 
 ## **Emu Fresh** (see [Adding Games!](https://github.com/spruceUI/spruceOS/wiki/Adding-Games!))
 
@@ -34,14 +34,14 @@ Shows or hides many of the more technically-oriented apps. Off by default.
 
 ## **File Management**
 
-This program (AKA Dingux Commander) can be used to navigate, view, edit, move, copy and delete files directly using the A30.
+This program (AKA Dingux Commander) can be used to navigate, view, edit, move, copy and delete files directly using the A30. (thanks Steward Fu!)
 
 
 ## **LED Control**
 
 This App has three modes: LED - ON, LED - OFF and LED - ON IN MENU ONLY.
 
-This controls the behavior of the LED, spruce comes standard with LED - OFF.
+This controls the behavior of the LED, spruce comes standard with LED - OFF. (thanks Cinethezs!)
 
 
 ## **Miyoo Gamelist**
@@ -53,9 +53,9 @@ It cleans up game names removing ( )'s and [ ]'s from appearing.
 
 ## **PICO-8**
 
-Pico8 Dat and Dyn (from RasberryPi version) files should be placed into the bin folder.
+Use this app to launch into **Splore**, the native Pico-8 games free games browser, downloader, and player!
 
-**App>PICO>bin**
+Please note that you must provide your own copy of Pico-8. Pico-8 games are all free, but you must first [purchase the license to download the fantasy console itself](https://www.lexaloffle.com/games.php?page=updates).  You will need to place the following two files from the most recent Raspberry Pi release of Pico-8 at `App/PICO/bin/pico8.dat` and `App/PICO/bin/pico8_dyn`
 
 
 ## **Random Game**
@@ -134,8 +134,7 @@ In your browser, you will see a screen like this:
 
 ![Screenshot 2024-08-27 164017](https://github.com/user-attachments/assets/842b457a-daa5-45be-9824-c90014dc3e84)
 
-
-
+(thanks Veckia and FragBait79!)
 
 # **Deprecated Apps**
 
