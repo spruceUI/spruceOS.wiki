@@ -126,6 +126,7 @@ Setup Instructions (Windows):
 4. (Optional) You can save your IP for next time to make it quicker: just type “Black A30” or whatever in the “Saved Sessions” box and click Save.
 
 5. Click Open. A command line pops up, and you log in using username `root` and password `tina`. *clackity hacker key noises* “I’m in!”
+![Screenshot 2024-10-03 101301](https://github.com/user-attachments/assets/2e06debb-13be-46ac-a633-4b0f03184542)
 
 
 ## **Syncthing**
