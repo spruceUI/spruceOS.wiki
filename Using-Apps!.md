@@ -133,28 +133,35 @@ Setup Instructions (Windows):
 
 Retro Game Corps has made an awesome guide for Syncthing! Find it [here](https://retrogamecorps.com/2024/08/11/guide-using-syncthing-with-retro-handhelds/#spruceOS).
 
+## **WiFi File Transfer **
 
-## **WiFi File Transfer**
+This allows you to manage your files wirelessly. You can upload, download, move and delete files all using your internet browser or FTP client.
 
-This allows you to manage your files wirelessly. You can upload, download, move and delete files all using your internet browser.
+**IMPORTANT**: For stable WiFi, [update your firmware first!](https://github.com/spruceUI/spruceOS/wiki/Updating-Firmware-and-Unbricking-an-A30)
 
-1. Connect to WiFi ([update your firmware first!](https://github.com/spruceUI/spruceOS/wiki/Updating-Firmware-and-Unbricking-an-A30)). 
+### Browser
 
-2. Select WIFI FILE TRANSFER in the App menu. It should now say "WIFI FILE TRANSFER - ON".
 
-3. Go to your Settings menu and look at the WiFi tab, it will show an IP address.
+1. Select WIFI FILE TRANSFER in the App menu. It should now say "WIFI FILE TRANSFER - ON".
 
-4. In your internet browser type your IP address from step 4 followed by ":8080" and press Enter. 
+2. Go to your Settings menu and look at the WiFi tab, it will show an IP address.
+
+3. In your internet browser type your IP address from step 4 followed by ":8080" and press Enter. 
 
 **It should look like this: XXX.XXX.X.X:8080 or XX.X.X.XXX:8080.**
 
-**The Username is "spruce" and the password is "happygaming"**
+**The username is "spruce" and the password is "happygaming"**
 
 In your browser, you will see a screen like this:
 
 ![Screenshot 2024-08-27 164017](https://github.com/user-attachments/assets/842b457a-daa5-45be-9824-c90014dc3e84)
 
-(thanks Veckia and FragBait79!)
+### FTP Client
+
+1. Download and install your favorite FTP client.  For example: [FileZilla](https://filezilla-project.org/)
+2. Connect to the IP address of your device on port 21.  The username name and password is the same for both Browser and FTP (see above).  
+
+(Thanks Veckia and FragBait79!)
 
 # **Obsolete Apps**
 
