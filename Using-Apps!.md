@@ -31,12 +31,12 @@ After you add games or videos to your Miyoo A30 go to Apps and select Emu Fresh,
 
 ## **Expert Apps Toggle**
 
-Shows or hides many of the more technically-oriented apps. Off by default.
+Shows or hides many of the more technically-oriented apps. It is offf by default.
 
 
 ## **File Management**
 
-This program (AKA Dingux Commander) can be used to navigate, view, edit, move, copy and delete files directly using the A30. (thanks Steward Fu!)
+This program (AKA Dingux Commander) can be used to navigate, view, edit, move, copy and delete files directly using the A30.
 
 
 ## **LED Control**
