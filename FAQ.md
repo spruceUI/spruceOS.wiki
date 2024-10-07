@@ -1,3 +1,18 @@
+**I try to help as many people as I can to get spruce working for them. I have seen a lot of the same problems again and again and I want to share these with you all.**
+
+***
+
+- Please make sure you have the latest spruce release installed. [Here](https://github.com/spruceUI/spruceOS/wiki/Updating-to-the-Latest-Release) is how to update.
+
+- There is a new firmware available that fixes WiFi! Please update your firmware!!!!!
+
+- Please make sure you have shown Hidden Files during the install, the ".config" and ".tmp_update" are essential for spruce to function. 
+
+- Try a different microSD card! This often fixes peoples problems. There are counterfeits and just generally bad cards out there. You can try the SD card fix on the [Unbricking/Firmware page](https://github.com/spruceUI/spruceOS/wiki/Updating-Firmware-and-Unbricking-an-A30) but if this doesn't solve it I cannot really help you.
+
+- After [adding games](https://github.com/spruceUI/spruceOS/wiki/Adding-Games!), go to Apps and run "Emu Fresh". Its a one stop shop and will auto populate your systems as well as refresh roms.
+
+
 **1. Why is my Games menu empty even though I already added games?**
 
 You need to run the App Emu Fresh, it will refresh your ROMs and auto populate your Games menu.
