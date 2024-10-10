@@ -6,7 +6,7 @@
 
 ## **Updating Firmware**
 
-1. [Download](https://archive.org/download/miyoo282_fw_20240713/miyoo282_fw_20240713.zip) and Extract the Firmware.
+1. [Download](https://drive.google.com/file/d/1XhVghHwIF2ZrBbyxnRRV1RXFu5Lf7xmi/view?usp=sharing) and Extract the Firmware.
 
 2. Format a spare microSD card to FAT32.
 
@@ -24,7 +24,7 @@
 
 ## **Unbricking an A30**
 
-1. [Download](https://archive.org/download/a-30-unbric-sd-image-20240402.7z/A30%20unbric_sd_image_20240402.7z) and Extract the Unbricker Image.
+1. [Download](https://drive.google.com/file/d/1ZF3Kf9ZZjJWpAGKJD1v1r7EyFMBv-_xk/view?usp=sharing) and Extract the Unbricker Image.
 
 2. Using Rufus, flash the Unbricker as a bootable image onto a fresh microSD card formatting it to FAT32.
 
