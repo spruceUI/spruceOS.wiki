@@ -24,7 +24,7 @@
 
 ## **Unbricking an A30**
 
-1. [Download](https://drive.google.com/file/d/1ZF3Kf9ZZjJWpAGKJD1v1r7EyFMBv-_xk/view?usp=sharing) and Extract the Unbricker Image.
+1. [Download](https://github.com/spruceUI/spruceOS/releases/download/UnbrickerImage/spi_burn_20240402.img) and Extract the Unbricker Image.
 
 2. Using Rufus, flash the Unbricker as a bootable image onto a fresh microSD card formatting it to FAT32.
 
