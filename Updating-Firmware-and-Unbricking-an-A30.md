@@ -6,7 +6,7 @@
 
 ## **Updating Firmware**
 
-1. [Download](https://github.com/spruceUI/spruceOS/releases/download/MiyooFWfixesWiFi/miyoo282_fw.img) and Extract the Firmware.
+1. [Download](https://github.com/spruceUI/spruceOS/releases/download/MiyooFWfixesWiFi/miyoo282_fw.img) the Firmware.
 
 2. Format a spare microSD card to FAT32.
 
