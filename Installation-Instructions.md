@@ -51,7 +51,7 @@ Formatting your microSD card:
 3. Select your microSD card. 
 4. At the top of the window, click Erase.
 5. Name the card. 
-6. Under Format select MS-DOS (FAT).
+6. Under Format select MS-DOS (FAT32).
 7. Click Erase. 
 8. When finished, click Done
 
