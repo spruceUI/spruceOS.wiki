@@ -26,7 +26,7 @@ For more detailed information, error explanations, and FAQs you can check the re
 
 # Manual Update Instructions
 
-**This process is intended for average users that do not change a lot, or any, settings within Retroarch.**
+If you wish to manually update or something went horrifically wrong with your auto update process these steps can be followed to manually update.
 
 **There are too many possible configuration changes possible to have this process preserve custom settings for advanced users.**
 
@@ -93,3 +93,5 @@ NDS Saves:
 `Emu/NDS/backup`
 `Emu/NDS/savestates`
 
+RetroArch config:
+`RetroArch/retroarch.cfg`
