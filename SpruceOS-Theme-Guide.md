@@ -2,9 +2,14 @@ Making themes for SpruceOS is simplier than you think, this guide will help you 
 
 ## Setup
 Spruce themes are just folders. They're located in `/SDCARD/themes/`.
-1. Go there and start by making a folder for your theme, name it however you like.
-2. Inside your theme folder, create a `config.json` file, this will stores some metadata and information to customize your theme. 
-### config.json
+
+Go there and start by making a folder for your theme, name it however you like.
+
+> If you need a template, you can use the default miyoo theme files, or the Avocado one. But it's not recommended. The default miyoo theme has too many files which are never shown in Spruce, this is something we're currently working on and a spruce template may be coming soon!
+
+Inside your theme folder, create a `config.json` file, this will store some metadata and information to customize your theme. 
+
+### `config.json` Configuration file
 The first part is the general theme information (metadata), name, author and description
 ```json
 {
@@ -12,7 +17,7 @@ The first part is the general theme information (metadata), name, author and des
     "author": "Your Name",
     "description": "Theme Description",
 ```
-The next part is for the battery percentage text at the top right of the screen (next to the battery icon, you need to enable it in advanced settings). You can define color, font and size:
+The next part is for the battery percentage text at the top right of the screen (next to the battery icon, you need to enable it in advanced settings). You can define color, size and font (we'll see this later):
 ```json
     "batteryPercentage": {
         "color": "#HEXCOL",
@@ -68,3 +73,100 @@ This part is for the text on the bottom-right of the screen (the text that count
     }
 }
 ```
+### Fonts and theme directory
+In the root folder of your theme, you can have multiple fonts you link to in the previous json we've seen.
+```
+-> config.json
+-> font1.ttf
+-> font2.ttf
+-> font3.ttf
+-> skin
+-> skin_640_480
+-> icons
+```
+## Styling and customization
+
+### `/skin/` folder
+Now it's time to change spruce's skin. The `/skin/` folder is the one that has the most impact on how the UI looks. If you get creative you can really do a lot here. I'll do my best to explain what all the files do:
+
+### GENERAL UI files:
+- `background.png` is the background you see everywhere. MainUI, GamesUI, SettingsUI and AppsUI. If you don't see this in apps/settings it's beacuse you have a background for unselected list elements!
+- `bg-list-l.png` is the background you see on selected list items with a bigger height, like in the apps list. `bg-list-s.png` is the one you see on items with a smaller height, like in settings, pop-ups, or in the games list.
+- from `bg-pop-menu-1.png` to `bg-pop-menu-4.png` are the background of the pop-up you get when you click the home button in the menu. The number in the file name represents the number of elements in the pop-up list. You can see `bg-pop-menu-2.png` on the pop-up in main menu, and `bg-pop-menu-4.png` when you click the home button in a game list. Spruce does not use number 1 and 3 of these files.
+- `div-line-h.png` is the line shown at the top of each list element. in apps, game lists, settings etc.
+- `Empty.png` this icon is shown when a list is empty, like in `favorites`.
+
+### TOP BAR / STATUS BAR and HINT BAR:
+- `bg-title.png` is the background of the top bar
+- `headphone-icon.png` is the icon shown in the status bar when you connect headphones
+- from `ic-power-charge-0%.png` to `ic-power-charge-100%.png` are the icons that get shown when you're charging the device. If you see duplicates with `-backup` at the end of the file name it's just something spruce does to add the percentage.
+- from `power-0%-icon.png` to `power-100%-icon.png` are the battery icons. duplicates with -backup are normal.
+- `icon-A-54.png` and `icon-B-54.png` are the help icons shown in the bottom bar of the screen (`A open` and `B back`)
+- from `icon-volume-00.png` to `icon-volume-20.png` are the volume level icons
+- from `icon-wifi-signal-01.png` to `icon-wifi-signal-04.png` are the wifi signal
+- `miyoo-topbar.png` logo in the top left
+- `tips-bar-bg.png` is the background of the bottom bar
+
+### MAIN MENU GRID (mainUI)
+- `dot-a.png` and `dot-n.png` are the bullet icons that represent which main menu element is selected. `dot-a` for selected, `dot-b` for unselected.
+- `ic-app-f.png`, `ic-favorite-f.png`, `ic-game-f.png`, `ic-setting-f.png` and i`c-recent-f.png` are the 4/5 icons shown in main menu for a selected element.
+- `ic-app-n.png`, `ic-favorite-n.png`, `ic-game-n.png`, `ic-setting-n.png` and i`c-recent-n.png` , same as above but for unselected elements.
+
+### GAMES GRID MENU
+- `bg-game-item-f.png` is the background of a selected game, `bg-game-item-n.png` is for unselected games
+- `ic-favorite-mark.png` is the icon you see next to a game added to your favorites
+- `num-bg.png` is the list number of the game when you change view
+- `preview-bg.png` is the background you see in boxarts
+- `thumb-default.png` is the default boxart you see when a game doesn't have one
+
+### LOADING ANIMATION
+These 6 files are for the loading animation when you run a game:
+- files from `app_loading_01.png` to `app_loading_05.png` are for the icon animation.
+- file `app_loading_bg` is for the background beneath the icon.
+- `progress-dot.png` in progress loading, when indexing all the game files, 3 dots will show up.
+
+### IN-GAME MENU
+to-do - `skin_640x480` folder
+
+### KEYBOARD / USER INPUT (wifi, search...)
+- `bg-btn-01-f` is for selected keyboard keys, `bg-btn-01-n` for unselected ones
+- `bg-btn-02-f` and `bg-btn-02-n` same as above but for the 5 keys at the bottom row of the keyboard. Here, `icon-delete.png` is the DEL icon, `icon-space.png` is the TAB icon, `icon-abc.png` and `icon-character.png` are the symbols/letters icons,  `icon-OK.png` and `icon-START.png` are in the OK/start button, `icon-shift.png` and `icon-shift-active.png` are for the SHIFT icon.
+- `icon-L2.png` for the L2 icon and `icon-R2.png` for R2
+- `icon-x.png` and `icon-y.png` are the X and Y buttons
+- `input.png` is the space where you see the input
+
+### SETTINGS ICONS:
+- `bg-io-testing.png` is the image of the a30 you see in `hardware test`
+- `bg-keysetting.png` image of the a30 you see in `Button Remap`
+- `bg-keysetting-f.png` BG you get on a selected key in `Button Remap`
+- `ic-MENU.png` menu button icon you see at the bottom in `button remap`
+- `ic-MENU+A.png` help icon you can see at the bottom in `Hardware test`
+- `color.png` icon for the `display` option
+- `fixit.png` icon for the `fixes` option
+- `icon-brightness-48.png` for the `brightness` option
+- `icon-device-info-48.png` for the `device info` and `hardware test` options
+- `icon-factory-reset-48.png` for the `factory reset` option
+- `icon-joystick-calibrate.png` for the `calibrate joystick` option
+- `icon-joystick-test.png` for the `joystick test` option
+- `icon-key-setting-48.png` for the `button remap` option
+- `icon-language-48.png` for the `change language` option
+- `icon-left-arrow-24.png` and `icon-right-arrow-24.png` are the arrows you see in `brightness`, `volume` etc.
+- `icon-setting-wifi.png` for the `Wi-Fi` option
+- `icon-Shutdown.png` for the `shutdown` otpion
+- `icon-theme.png` for the `themes` option
+- `icon-usb-storage.png` spruce disabled usb support but this could come back
+- `icon-wifi-locked.png` in the wifi options, next to wifis. `icon-wifi-connected.png` doesn't seem to work but maybe in the future?
+- `joystick-test-bg.png` and `joystick-test-dot.png` you see these in `joystick test`
+- all files starting with `mask-` are shown in `hardware test` (apart from mask-add.png, mask-LR.png and mask-minus.png which are not shown!)
+- `pop-bg.png` is the background of the pop-up you see when you click `shutdown`
+- `sound-icon.png` is the icon for `volume` and `bgm volume`
+
+### `/icons/` folder
+This is pretty easy, in this folder you have a list of all consoles supported by Spruce, these files represent unselected icons in the `games` menu. Here you can also find 2 additional folders:
+1. `/icons/sel/` where you have the same list of consoles, but this time they represent selected icons.
+2. `/icons/app/` where you have a list of icons of all the apps in spruce (you can find them in the apps menu)
+
+### `/sound/` folder
+In this folder you only have 2 files:
+1. `change.wav` - the short sound you hear when you move around the UI
+2. `bgm.mp3` - music that plays in the background, currently not working in spruce. Best practice at this point is to include a blank bgm file for when we fix it, or have it in already so you won't need to update in the future.
