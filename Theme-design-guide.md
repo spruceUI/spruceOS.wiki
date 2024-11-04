@@ -163,14 +163,10 @@ to-do - `skin_640x480` folder
 
 ### `/icons/` folder
 This is pretty easy, in this folder you have a list of all consoles supported by Spruce, these files represent unselected icons in the `games` menu. Here you can also find 2 additional folders:
-#### `/icons/sel/`
 - in `/icons/sel/` you have the same list of consoles, but this time they represent selected icons.
-#### `/icons/app/`
 - in `/icons/app/` you have a list of icons of all the apps in spruce (you can find them in the apps menu)
 
 ### `/sound/` folder
 In this folder you only have 2 files:
-#### `change.wav`
 - `change.wav` is the short sound you hear when you move around the UI
-#### `bgm.mp3`
 - `bgm.mp3` is music that plays in the background, currently not working in spruce. Best practice at this point is to include a blank bgm file for when we fix it, or have it in already so you won't need to update in the future.
