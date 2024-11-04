@@ -89,14 +89,14 @@ In the root folder of your theme, you can have multiple fonts you link to in the
 ### `/skin/` folder
 Now it's time to change spruce's skin. The `/skin/` folder is the one that has the most impact on how the UI looks. If you get creative you can really do a lot here. I'll do my best to explain what all the files do:
 
-#### GENERAL UI files:
+#### GENERAL UI files
 - `background.png` is the background you see everywhere. MainUI, GamesUI, SettingsUI and AppsUI. If you don't see this in apps/settings it's beacuse you have a background for unselected list elements!
 - `bg-list-l.png` is the background you see on selected list items with a bigger height, like in the apps list. `bg-list-s.png` is the one you see on items with a smaller height, like in settings, pop-ups, or in the games list.
 - from `bg-pop-menu-1.png` to `bg-pop-menu-4.png` are the background of the pop-up you get when you click the home button in the menu. The number in the file name represents the number of elements in the pop-up list. You can see `bg-pop-menu-2.png` on the pop-up in main menu, and `bg-pop-menu-4.png` when you click the home button in a game list. Spruce does not use number 1 and 3 of these files.
 - `div-line-h.png` is the line shown at the top of each list element. in apps, game lists, settings etc.
 - `Empty.png` this icon is shown when a list is empty, like in `favorites`.
 
-#### TOP BAR / STATUS BAR and HINT BAR:
+#### TOP BAR / STATUS BAR and HINT BAR
 - `bg-title.png` is the background of the top bar
 - `headphone-icon.png` is the icon shown in the status bar when you connect headphones
 - from `ic-power-charge-0%.png` to `ic-power-charge-100%.png` are the icons that get shown when you're charging the device. If you see duplicates with `-backup` at the end of the file name it's just something spruce does to add the percentage.
@@ -135,7 +135,7 @@ to-do - `skin_640x480` folder
 - `icon-x.png` and `icon-y.png` are the X and Y buttons
 - `input.png` is the space where you see the input
 
-#### SETTINGS ICONS:
+#### SETTINGS ICONS
 - `bg-io-testing.png` is the image of the a30 you see in `hardware test`
 - `bg-keysetting.png` image of the a30 you see in `Button Remap`
 - `bg-keysetting-f.png` BG you get on a selected key in `Button Remap`
