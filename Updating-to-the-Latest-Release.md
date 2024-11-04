@@ -6,8 +6,6 @@
 
 Updating will allow you to carry over any Save, ROM and BIOS files you have already written onto your microSD card vastly shortening the time required versus a full fresh installation. This entire process will only take a few minutes.
 
-After an installation or update, power on the A30 and power it off and on again. 
-
 # Auto Update v3.0.0 and above
 
 Grab the latest auto updater compatible 7z file from the [latest release](https://github.com/spruceUI/spruceOS/releases). Place this on the root of your SDCard, do not extract the file.
