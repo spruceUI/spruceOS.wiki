@@ -73,6 +73,9 @@ This part is for the text on the bottom-right of the screen (the text that count
     }
 }
 ```
+
+***
+
 ### Fonts and theme directory
 In the root folder of your theme, you can have multiple fonts you link to in the previous json we've seen.
 ```
@@ -89,12 +92,16 @@ In the root folder of your theme, you can have multiple fonts you link to in the
 ### `/skin/` folder
 Now it's time to change spruce's skin. The `/skin/` folder is the one that has the most impact on how the UI looks. If you get creative you can really do a lot here. I'll do my best to explain what all the files do:
 
+***
+
 #### GENERAL UI files
 - `background.png` is the background you see everywhere. MainUI, GamesUI, SettingsUI and AppsUI. If you don't see this in apps/settings it's beacuse you have a background for unselected list elements!
 - `bg-list-l.png` is the background you see on selected list items with a bigger height, like in the apps list. `bg-list-s.png` is the one you see on items with a smaller height, like in settings, pop-ups, or in the games list.
 - from `bg-pop-menu-1.png` to `bg-pop-menu-4.png` are the background of the pop-up you get when you click the home button in the menu. The number in the file name represents the number of elements in the pop-up list. You can see `bg-pop-menu-2.png` on the pop-up in main menu, and `bg-pop-menu-4.png` when you click the home button in a game list. Spruce does not use number 1 and 3 of these files.
 - `div-line-h.png` is the line shown at the top of each list element. in apps, game lists, settings etc.
 - `Empty.png` this icon is shown when a list is empty, like in `favorites`.
+
+***
 
 #### TOP BAR / STATUS BAR and HINT BAR
 - `bg-title.png` is the background of the top bar
@@ -107,10 +114,14 @@ Now it's time to change spruce's skin. The `/skin/` folder is the one that has t
 - `miyoo-topbar.png` logo in the top left
 - `tips-bar-bg.png` is the background of the bottom bar
 
+***
+
 #### MAIN MENU GRID (mainUI)
 - `dot-a.png` and `dot-n.png` are the bullet icons that represent which main menu element is selected. `dot-a` for selected, `dot-b` for unselected.
 - `ic-app-f.png`, `ic-favorite-f.png`, `ic-game-f.png`, `ic-setting-f.png` and i`c-recent-f.png` are the 4/5 icons shown in main menu for a selected element.
 - `ic-app-n.png`, `ic-favorite-n.png`, `ic-game-n.png`, `ic-setting-n.png` and i`c-recent-n.png` , same as above but for unselected elements.
+
+***
 
 #### GAMES GRID MENU
 - `bg-game-item-f.png` is the background of a selected game, `bg-game-item-n.png` is for unselected games
@@ -119,14 +130,20 @@ Now it's time to change spruce's skin. The `/skin/` folder is the one that has t
 - `preview-bg.png` is the background you see in boxarts
 - `thumb-default.png` is the default boxart you see when a game doesn't have one
 
+***
+
 #### LOADING ANIMATION
 These 6 files are for the loading animation when you run a game:
 - files from `app_loading_01.png` to `app_loading_05.png` are for the icon animation.
 - file `app_loading_bg` is for the background beneath the icon.
 - `progress-dot.png` in progress loading, when indexing all the game files, 3 dots will show up.
 
+***
+
 #### IN-GAME MENU
 to-do - `skin_640x480` folder
+
+***
 
 #### KEYBOARD / USER INPUT (wifi, search...)
 - `bg-btn-01-f` is for selected keyboard keys, `bg-btn-01-n` for unselected ones
@@ -134,6 +151,8 @@ to-do - `skin_640x480` folder
 - `icon-L2.png` for the L2 icon and `icon-R2.png` for R2
 - `icon-x.png` and `icon-y.png` are the X and Y buttons
 - `input.png` is the space where you see the input
+
+***
 
 #### SETTINGS ICONS
 - `bg-io-testing.png` is the image of the a30 you see in `hardware test`
@@ -161,10 +180,14 @@ to-do - `skin_640x480` folder
 - `pop-bg.png` is the background of the pop-up you see when you click `shutdown`
 - `sound-icon.png` is the icon for `volume` and `bgm volume`
 
+***
+
 ### `/icons/` folder
 This is pretty easy, in this folder you have a list of all consoles supported by Spruce, these files represent unselected icons in the `games` menu. Here you can also find 2 additional folders:
 - in `/icons/sel/` you have the same list of consoles, but this time they represent selected icons.
 - in `/icons/app/` you have a list of icons of all the apps in spruce (you can find them in the apps menu)
+
+***
 
 ### `/sound/` folder
 In this folder you only have 2 files:
