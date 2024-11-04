@@ -16,6 +16,8 @@ Updating will allow you to carry over any Save, ROM and BIOS files you have alre
 
 After an installation or update, power on the A30 and power it off and on again. 
 
+# Manual Update Instructions
+
 ## Windows
 
 1. Download the latest spruce release.
@@ -66,9 +68,14 @@ The .Config and .Temp_Update files might be hidden. **YOU MUST SHOW HIDDEN FILES
 
 ## Files to Back Up if you want
 
+PPSSPP Saves and configs:
 `.config/ppsspp/PSP/SAVEDATA`
+`.config/ppsspp/PSP/SYSTEM`
 
-Syncthing: Back-up a copy of your `config` folder in the App/Syncthing. (Only keep the `config` folder!)
+Syncthing configuration:
+`App/Syncthing/confg`
 
-`Emu/NDS`
+NDS Saves:
+`Emu/NDS/backup`
+`Emu/NDS/savestates`
 
