@@ -1,7 +1,9 @@
 Making themes for SpruceOS is simplier than you think, this guide will help you go through the theme making process in a step by step approach.
 
 ## Setup
-Spruce themes are just folders. They're located in `/SDCARD/themes/`.
+Spruce themes are just folders.
+
+They're located in `/SDCARD/themes/`.
 
 Go there and start by making a folder for your theme, name it however you like.
 
@@ -103,7 +105,7 @@ Now it's time to change spruce's skin. The `/skin/` folder is the one that has t
 
 ***
 
-#### TOP BAR / STATUS BAR and HINT BAR
+#### TOP BAR and HINT BAR
 - `bg-title.png` is the background of the top bar
 - `headphone-icon.png` is the icon shown in the status bar when you connect headphones
 - from `ic-power-charge-0%.png` to `ic-power-charge-100%.png` are the icons that get shown when you're charging the device. If you see duplicates with `-backup` at the end of the file name it's just something spruce does to add the percentage.
