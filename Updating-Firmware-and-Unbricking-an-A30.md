@@ -20,6 +20,12 @@
 
 7. Eject and set aside the firmware microSD card and reinsert your spruce card into your A30.
 
+## **Firmware Updater App (Spruce v3.0.0 & Above)**
+
+Starting with spruce v3.0.0 we are now including a firmware updater app that will detect if you aren't on the latest firmware. You'll know this is you if in the app section you see `A Firmware Update Available` alongside your other apps.
+
+Running this will setup the firmware so it's available for the A30 to use on next boot and should give you instructions to prepare for the firmware update. One of the most important being your device needs to be plugged in for the Miyoo A30 to run the firmware update.
+
 ***
 
 ## **Unbricking an A30**
