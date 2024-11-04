@@ -2,17 +2,9 @@
 
 ![Update meme](https://github.com/user-attachments/assets/dd621a54-b836-4399-bb51-1df6b1a75f91)
 
+## Updating to the Latest Release:
 
-**Updating to the Latest Release:**
-
-Updating will allow you to carry over any Save, ROM and BIOS files you have already written onto your microSD card vastly shortening the time required vs. a full fresh installation. This entire process will only take a few minutes.
-
-**This process is intended for average users that do not change a lot, or any, settings within Retroarch.**
-
-**There are too many possible configuration changes possible to have this process preserve custom settings for advanced users.**
-
-**Spruce is intended to be simple and accessible to beginners, advanced users with lots of changes should proceed with caution or just accept that you might need to redo your custom settings.** 
-
+Updating will allow you to carry over any Save, ROM and BIOS files you have already written onto your microSD card vastly shortening the time required versus a full fresh installation. This entire process will only take a few minutes.
 
 After an installation or update, power on the A30 and power it off and on again. 
 
@@ -33,6 +25,12 @@ After that start up your A30 and go to the `Apps` section and find the `spruce U
 For more detailed information, error explanations, and FAQs you can check the readme on the [AutoUpdater repository](https://github.com/spruceUI/AutoUpdater).
 
 # Manual Update Instructions
+
+**This process is intended for average users that do not change a lot, or any, settings within Retroarch.**
+
+**There are too many possible configuration changes possible to have this process preserve custom settings for advanced users.**
+
+**Spruce is intended to be simple and accessible to beginners, advanced users with lots of changes should proceed with caution or just accept that you might need to redo your custom settings.** 
 
 ## Windows
 
