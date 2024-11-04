@@ -80,16 +80,25 @@ The .Config and .Temp_Update files might be hidden. **YOU MUST SHOW HIDDEN FILES
 
 ## Files to Back Up if you want
 
-PPSSPP Saves and configs:
+#### PPSSPP Saves and configs:
+
 `.config/ppsspp/PSP/SAVEDATA`
+
 `.config/ppsspp/PSP/SYSTEM`
 
-Syncthing configuration:
+
+#### Syncthing configuration:
+
 `App/Syncthing/confg`
 
-NDS Saves:
+
+#### NDS Saves:
+
 `Emu/NDS/backup`
+
 `Emu/NDS/savestates`
 
-RetroArch config:
+
+#### RetroArch config:
+
 `RetroArch/retroarch.cfg`
