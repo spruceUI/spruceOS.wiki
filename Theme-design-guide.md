@@ -193,3 +193,14 @@ This is pretty easy, in this folder you have a list of all consoles supported by
 In this folder you only have 2 files:
 - `change.wav` is the short sound you hear when you move around the UI
 - `bgm.mp3` is music that plays in the background, currently not working in spruce. Best practice at this point is to include a blank bgm file for when we fix it, or have it in already so you won't need to update in the future.
+
+## Releasing your theme
+When it comes to releasing your themes to users you can release it as a contained zip/7z/rar as you would like and direct them to extract it into their themes folder.
+
+### Theme Packer/Unpacker
+
+Starting with Spruce v3.0.0 spruce now includes a theme unpacker/packer utility so users don't need to extract them themselves and gives better self contained packages with faster transfers to SDCards.
+
+If you want to release your theme as a version that compatible with Theme Unpacker, place the theme in the `/Themes/` folder as you would if you were going to use it. Go to your `/App/` folder on your SDCard and find the `ThemePacker` app. Open and edit the ThemePacker's `config.json` you should see `"@label"` within the config. Remove the `@` symbol. This will allow the A30 to see the app. Place your SDcard back into your A30 and start up. Navigate to the ThemePacker app and run it. This will pack all the themes on your device except the `SPRUCE` theme into a ThemeUnpacker compatible 7z file. After it finishes check your `/Theme/` directory for the 7z. Get that file off your A30 however you wish, and use this for your release.
+
+Just direct users to put the 7z file in their `/Themes/` directory and Spruce will handle the rest on next boot!
