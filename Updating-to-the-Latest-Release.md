@@ -16,6 +16,16 @@ Updating will allow you to carry over any Save, ROM and BIOS files you have alre
 
 After an installation or update, power on the A30 and power it off and on again. 
 
+# Auto Updater V2.3.0 and below
+
+We now have an auto updater package available with the 3.0.0 release. This will update you to the latest version and keep all your user data.
+
+Updating is as simple as extracting the AutoUpdater.zip and placing it's contents directly onto your SDCard's root.
+
+After that start up your A30 and go to the `Apps` section and find the `spruce Updater` app and run it. It will go through the update process automatically. After it runs and a successful update it will shutdown your device, turn it back on and you're on the latest version of Spruce!
+
+For more detailed information, error explanations, and FAQs you can check the readme on the [AutoUpdater repository](https://github.com/spruceUI/AutoUpdater).
+
 # Manual Update Instructions
 
 ## Windows
