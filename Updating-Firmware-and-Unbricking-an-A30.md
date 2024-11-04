@@ -21,7 +21,7 @@
 7. Eject and set aside the firmware microSD card and reinsert your spruce card into your A30.
 
 ## **Firmware Updater App**
-### Spruce v3.0.0 & Above
+### Requires Spruce v3.0.0 & Above
 
 Starting with spruce v3.0.0 we are now including a firmware updater app that will detect if you aren't on the latest firmware. You'll know this is you if in the app section you see `A Firmware Update Available` alongside your other apps.
 
