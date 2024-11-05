@@ -184,9 +184,10 @@ These 6 files are for the loading animation when you run a game:
 
 ***
 ### `/skin_640_480/` folder
-The `/skin_640_480/` folder is where you'll need to put the files that modify the in-game UI.
+The `/skin_640_480/` folder is where you'll need to put the files that modify the in-game menu UI.
 
 #### IN-GAME MENU
+- `empty.png` is the icon the icon or text that shows when a game has no saves.
 - `icon-A-27.png` and `icon-b-27.png` are the A and B icons that show at the bottom of the screen.
 - to do: continue
 ***
