@@ -142,7 +142,7 @@ Now it's time to change spruce's skin. The `/skin/` folder is the one that has t
 #### LOADING ANIMATION
 These 6 files are for the loading animation when you run a game:
 - files from `app_loading_01.png` to `app_loading_05.png` are for the icon animation.
-- file `app_loading_bg` is for the background beneath the icon. You need to update to update icons show changes in this! Just select another theme, go back to menu to change icons, then select your theme again.
+- file `app_loading_bg` is for the background beneath the icon. You need to update icons show changes in this! Just select another theme, go back to menu to change icons, then select your theme again.
 - `progress-dot.png` in progress loading, when indexing all the game files, 3 dots will show up.
 
 ***
