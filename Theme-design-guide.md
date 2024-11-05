@@ -147,11 +147,6 @@ These 6 files are for the loading animation when you run a game:
 
 ***
 
-#### IN-GAME MENU
-to-do - `skin_640x480` folder
-
-***
-
 #### KEYBOARD / USER INPUT (wifi, search...)
 - `bg-btn-01-f` is for selected keyboard keys, `bg-btn-01-n` for unselected ones
 - `bg-btn-02-f` and `bg-btn-02-n` same as above but for the 5 keys at the bottom row of the keyboard. Here, `icon-delete.png` is the DEL icon, `icon-space.png` is the TAB icon, `icon-abc.png` and `icon-character.png` are the symbols/letters icons,  `icon-OK.png` and `icon-START.png` are in the OK/start button, `icon-shift.png` and `icon-shift-active.png` are for the SHIFT icon.
@@ -187,6 +182,13 @@ to-do - `skin_640x480` folder
 - `pop-bg.png` is the background of the pop-up you see when you click `shutdown`
 - `sound-icon.png` is the icon for `volume` and `bgm volume`
 
+***
+### `/skin_640_480/` folder
+The `/skin_640_480/` folder is where you'll need to put the files that modify the in-game UI.
+
+#### IN-GAME MENU
+- `icon-A-27.png` and `icon-b-27.png` are the A and B icons that show at the bottom of the screen.
+- to do: continue
 ***
 
 ### `/icons/` folder
