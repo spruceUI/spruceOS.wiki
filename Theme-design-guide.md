@@ -103,7 +103,7 @@ Now it's time to change spruce's skin. The `/skin/` folder is the one that has t
 #### GENERAL UI files
 - `background.png` is the background you see everywhere. MainUI, GamesUI, SettingsUI and AppsUI. If you don't see this in apps/settings it's beacuse you have a background for unselected list elements!
 - `bg-list-l.png` is the background you see on selected list items with a bigger height, like in the apps list. `bg-list-s.png` is the one you see on items with a smaller height, like in settings, pop-ups, or in the games list.
-- from `bg-pop-menu-1.png` to `bg-pop-menu-4.png` are the background of the pop-up you get when you click the home button in the menu. The number in the file name represents the number of elements in the pop-up list. You can see `bg-pop-menu-2.png` on the pop-up in main menu, and `bg-pop-menu-4.png` when you click the home button in a game list. Spruce does not use number 1 and 3 of these files.
+- from `bg-pop-menu-1.png` to `bg-pop-menu-4.png` are the background of the pop-up you get when you click the home button in the menu. The number in the file name represents the number of elements in the pop-up list. You can see `bg-pop-menu-2.png` on the pop-up in main menu, `bg-pop-menu-4.png` when you click the home button in a game list and `bg-pop-menu-3.png` when you do it in the favorites list. Spruce does not use number 1 these files.
 - `div-line-h.png` is the line shown at the top of each list element. in apps, game lists, settings etc.
 - `Empty.png` this icon is shown when a list is empty, like in `favorites`.
 
@@ -143,7 +143,7 @@ Now it's time to change spruce's skin. The `/skin/` folder is the one that has t
 These 6 files are for the loading animation when you run a game:
 - files from `app_loading_01.png` to `app_loading_05.png` are for the icon animation.
 - file `app_loading_bg` is for the background beneath the icon. You need to update icons show changes in this! Just select another theme, go back to menu to change icons, then select your theme again.
-- `progress-dot.png` in progress loading, when indexing all the game files, 3 dots will show up.
+- `progress-dot.png` in progress loading, when indexing all the game files (clicking refresh roms in main menu), these 3 dots will show up.
 
 ***
 
