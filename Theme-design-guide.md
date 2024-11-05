@@ -187,9 +187,13 @@ These 6 files are for the loading animation when you run a game:
 The `/skin_640_480/` folder is where you'll need to put the files that modify the in-game menu UI.
 
 #### IN-GAME MENU
-- `empty.png` is the icon the icon or text that shows when a game has no saves.
+- `empty.png` is the icon or text that shows when a save slot is empty.
 - `icon-A-27.png` and `icon-b-27.png` are the A and B icons that show at the bottom of the screen.
-- to do: continue
+- `icon-left-arrow-24.png` and `icon-right-arrow-24.png` are the arrow icons.
+- `icon-menu-right-arrow-24.png` is the icon that shows on the menu list, on "save" and "load", when selected.
+- `list-item-select-bg-short.png` is the background of selected menu list items.
+- `menu-bg-7.png` and `menu-sub-bg.png` are the backgrounds of the menu.
+- `statbg.png` is the bottom bar (where you see A and B buttons)
 ***
 
 ### `/icons/` folder
