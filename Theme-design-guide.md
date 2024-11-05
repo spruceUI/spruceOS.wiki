@@ -13,6 +13,7 @@ Go there and start by making a folder for your theme, name it however you like.
 
 ### `config.json` Configuration file
 Inside your theme folder, create a `config.json` file.
+
 This file will store some metadata and information to customize your theme. 
 
 The first part is the general theme information (metadata), name, author and description
