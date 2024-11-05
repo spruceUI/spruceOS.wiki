@@ -193,6 +193,7 @@ The `/skin_640_480/` folder is where you'll need to put the files that modify th
 - `icon-menu-right-arrow-24.png` is the icon that shows on the menu list, on "save" and "load", when selected.
 - `list-item-select-bg-short.png` is the background of selected menu list items.
 - `menu-bg-7.png` and `menu-sub-bg.png` are the backgrounds of the menu.
+- `menu-sub-title-bg.png` is the background of the topbar you see on the save or load sub menu.
 - `statbg.png` is the bottom bar (where you see A and B buttons)
 ***
 
