@@ -1,4 +1,5 @@
 Making themes for SpruceOS is simplier than you think! 
+
 This guide will help you go through the theme making process in a step by step approach.
 
 ## Setup
