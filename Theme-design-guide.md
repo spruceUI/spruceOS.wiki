@@ -11,9 +11,10 @@ Go there and start by making a folder for your theme, name it however you like.
 
 > If you need a template, you can use the default miyoo theme files, or the Avocado one. But it's not recommended. The default miyoo theme has too many files which are never shown in Spruce, this is something we're currently working on and a spruce template may be coming soon!
 
-Inside your theme folder, create a `config.json` file, this will store some metadata and information to customize your theme. 
-
 ### `config.json` Configuration file
+Inside your theme folder, create a `config.json` file.
+This file will store some metadata and information to customize your theme. 
+
 The first part is the general theme information (metadata), name, author and description
 ```json
 {
