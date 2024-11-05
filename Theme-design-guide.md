@@ -129,6 +129,7 @@ Now it's time to change spruce's skin. The `/skin/` folder is the one that has t
 - `bg-game-item-f.png` is the background of a selected game, `bg-game-item-n.png` is for unselected games
 - `ic-favorite-mark.png` is the icon you see next to a game added to your favorites
 - `num-bg.png` is the list number of the game when you change view
+- `list-num.png` is the text of the numbers you see when you change view
 - `preview-bg.png` is the background you see in boxarts
 - `thumb-default.png` is the default boxart you see when a game doesn't have one
 
