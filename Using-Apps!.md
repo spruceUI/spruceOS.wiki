@@ -55,13 +55,6 @@ It cleans up and shortens game names.
 It cleans up game names removing ( )'s and [ ]'s from appearing.
 
 
-## **PICO-8**
-
-Use this app to launch into **Splore**, Pico-8's native browser, downloader, and launcher for free games!
-
-**Please note that you must provide your own copy of Pico-8.** Pico-8 games are all free, but you must first [purchase the license to download the fantasy console itself](https://www.lexaloffle.com/games.php?page=updates).  You will need to place the following two files from the most recent Raspberry Pi release of Pico-8 at `App/PICO/bin/pico8.dat` and `App/PICO/bin/pico8_dyn`
-
-
 ## **Random Game**
 
 There are actually two versions of this App on spruce. One is in the App menu and the other is in the X menu in the Game list. Their function is extremely simple.
@@ -80,31 +73,6 @@ This is a switch that turns On/Off the Recents Tab on the main spruce menu.
 
 This gives you access to Retroarch and lets you change settings etc. If you are not familiar with Retroarch you should not use this at all.
 
-
-## **Retroarch Expert Mode**
-This toggles ON/OFF Retroarch Expert Mode (REM), removing Miyoo's in-game menu and making spruce more Retroarch-centric. It also adds additional default hotkeys.
-
-### NON-REM Hotkeys
-* **RA Menu toggle**: Menu
-* **Fast Forward toggle**: R2
-
-**That's it. Keep it simple, stupid!**
-
-### REM Hotkeys (spruce v2.3.0 and later)
-* **Hotkey enable**: Menu button
-* **RA Menu toggle**: Menu+X
-* **Quit RA**: Hold Select 2 seconds (quick shutdown+resume)
-* **Quit RA**: Menu+Start
-* **Fast Forward toggle**: Menu+R2
-* **Slow Motion toggle**: Menu+L2
-* **Load State**: Menu+L1
-* **Save State**: Menu+R1
-* **Next State Slot**: Menu+Right
-* **Prev Save Slot**: Menu+Left
-* **Take Screenshot**: Menu+A
-* **Show FPS**: Menu+Y
-
-Note: If you have wacky hotkeys that are not as listed above while using REM: **update your friggin’ spruce!**
 
 ## **Real-Time-Clock (RTC)**
 
@@ -188,3 +156,37 @@ Shows or hides many of the more technically-oriented apps. It is off by default.
 **Obsolete as of v2.3.0.**
 
 This sets the icons from the current theme as the default icons for any theme you choose. To use the App, first change the theme (Settings>Themes) to the one that has the icons you want, then run Icon Fresh. You can now change to any Theme and the new icons will still be applied.
+
+## **PICO-8**
+**Obsolete as of v3.0.0**
+
+Use this app to launch into **Splore**, Pico-8's native browser, downloader, and launcher for free games!
+
+**Please note that you must provide your own copy of Pico-8.** Pico-8 games are all free, but you must first [purchase the license to download the fantasy console itself](https://www.lexaloffle.com/games.php?page=updates).  You will need to place the following two files from the most recent Raspberry Pi release of Pico-8 at `App/PICO/bin/pico8.dat` and `App/PICO/bin/pico8_dyn`
+
+## **Retroarch Expert Mode**
+**Obsolete as of v3.0.0**
+
+This toggles ON/OFF Retroarch Expert Mode (REM), removing Miyoo's in-game menu and making spruce more Retroarch-centric. It also adds additional default hotkeys.
+
+### NON-REM Hotkeys
+* **RA Menu toggle**: Menu
+* **Fast Forward toggle**: R2
+
+**That's it. Keep it simple, stupid!**
+
+### REM Hotkeys (spruce v2.3.0 and later)
+* **Hotkey enable**: Menu button
+* **RA Menu toggle**: Menu+X
+* **Quit RA**: Hold Select 2 seconds (quick shutdown+resume)
+* **Quit RA**: Menu+Start
+* **Fast Forward toggle**: Menu+R2
+* **Slow Motion toggle**: Menu+L2
+* **Load State**: Menu+L1
+* **Save State**: Menu+R1
+* **Next State Slot**: Menu+Right
+* **Prev Save Slot**: Menu+Left
+* **Take Screenshot**: Menu+A
+* **Show FPS**: Menu+Y
+
+Note: If you have wacky hotkeys that are not as listed above while using REM: **update your friggin’ spruce!**
