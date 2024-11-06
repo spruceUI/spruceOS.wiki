@@ -4,6 +4,10 @@ Here you will find all the apps that spruce currently contains, in alphabetical 
 
 This App allows you to change how spruce is configured, what Apps are visible and toggle on/off Network services such as Syncthing, Wifi File Transfer and SSH.
 
+There are four tabs: **System, Network, Game Switcher, and Visible Apps.**
+
+Each contains options and toggles. Many of our old Apps now live only within the Advanced Settings App (Syncthing, WiFi File Transfer, Recents Switch etc).
+ 
 This section will be updated more over the coming days.
 
 ## **Boxart Scraper**
@@ -30,13 +34,15 @@ Please use with **EXTREME CAUTION** if you are using [your own custom made boot 
 
 Thanks Shaun Inman for providing this app!
 
-
-
 ## **File Management**
 
 Toggle this Apps visibility in the App menu using **Advanced Settings**.
 
 This program (AKA Dingux Commander) can be used to navigate, view, edit, move, copy and delete files directly using the A30.
+
+## **Firmware Updater**
+
+This App will automatically appear in your Apps section if your A30 is using an old Firmware version. It will walk you though the process step by step and you will be off to the races! The Firmware version it installs fixes the WiFi functionality and is very important. Please update your Firmware!
 
 ## **GameSwitcher**
 
