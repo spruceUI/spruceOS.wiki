@@ -23,7 +23,7 @@ If entering your password via the wifi menu, you can simply put a backslash \ be
 ### Adding Multiple Networks via File
 Multiple networks can be imported to your device by updating ```multipass.cfg``` found on the root of the SD card.
 
-This is an optional way to preload up to 5 different WiFi networks on your A30.  Once updated with your networks, the A30 will the WiFi configuration and delete this file (for security purposes). Because you must enter your passwords in clear text in this file, it is imperative that you boot your A30 immediately after completing.
+This is an optional way to preload up to 5 different WiFi networks on your A30.  Once updated with your networks, the A30 will the WiFi configuration and delete this file (for security purposes). Because you must enter your passwords in clear text in this file, it is imperative that you boot your A30 immediately after completing.  All passwords containing special characters MUST be properly escaped using ```\``` before each special character.
 
 ## WiFi Roaming
 When at the main menu, and moving between physical locations, networks that you have previously saved that are available in your present location will auto-connect. 
