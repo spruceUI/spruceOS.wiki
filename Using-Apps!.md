@@ -1,5 +1,11 @@
 Here you will find all the apps that spruce currently contains, in alphabetical order. For apps that once appeared in spruce but have been retired, jump to [Obsolete Apps](#obsolete-apps).
 
+## **Advanced Settings**
+
+This App allows you to change how spruce is configured, what Apps are visible and toggle on/off Network services such as Syncthing, Wifi File Transfer and SSH.
+
+This section will be updated more over the coming days.
+
 ## **Boxart Scraper**
 
 Scrape box art for your games! Please note that not every system is currently supported, but most are!
@@ -31,12 +37,18 @@ After you add games or videos to your Miyoo A30 go to Apps and select Emu Fresh,
 
 ## **Expert Apps Toggle**
 
-Shows or hides many of the more technically-oriented apps. It is offf by default.
+Shows or hides many of the more technically-oriented apps. It is off by default.
 
 
 ## **File Management**
 
 This program (AKA Dingux Commander) can be used to navigate, view, edit, move, copy and delete files directly using the A30.
+
+## **GameSwitcher**
+
+This feature allows you to switch between games quickly and easily! Simply press and hold the Home button while in a game to open GameSwitcher. It is possible to switch this control in Advanced Settings so that tapping Home brings up GameSwitcher and holding Home brings up the In-Game Menu.
+
+This section will be updated more over the coming days.
 
 
 ## **LED Control**
