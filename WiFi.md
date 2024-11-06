@@ -16,6 +16,10 @@ As of Spruce v3.0.0, support has been added for multiple WiFi networks from the 
 3.  If the WiFi network has changed reconnecting to it will save it.
 4.  "Forget all WiFi networks" is available under the Network tab in Advanced Settings. This will remove all saved networks and reset WiFi.
 
+### Adding WiFi networks with special characters in password
+
+If entering your password via the wifi menu, you can simply put a backslash \ before your special characters - for example, if the password is ```PassWord123!``` enter ```PassWord123\!```
+
 ### Adding Multiple Networks via File
 Multiple networks can be imported to your device by updating ```multipass.cfg``` found on the root of the SD card.
 
