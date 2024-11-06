@@ -9,6 +9,8 @@ This Wiki will walk you through your first steps. It will get you up and running
 
 Most importantly, I am writing this as somebody that is new to retro-handhelds, for people that are new to them as well. I want you to succeed in getting spruce working no matter how skilled you are with computers. Please feel free to reach out to me directly for help!
 
+-SundownerSport
+
 Spruce is not an operating system (OS). It is a modified version of the stock Miyoo OS that cleans up bloat, optimizes performance, focuses on aesthetics and ease of use. It is intended to be sleek, intuitive and efficient. 
 
 **You will need:**
