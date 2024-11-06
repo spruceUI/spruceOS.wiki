@@ -26,18 +26,6 @@ Please use with **EXTREME CAUTION** if you are using [your own custom made boot 
 
 Thanks Shaun Inman for providing this app!
 
-## **Emu Fresh** (see [Adding Games!](https://github.com/spruceUI/spruceOS/wiki/Adding-Games!))
-
-This scans your Roms folders for content and loads each system with games present into the Games menu.
-
-Emu Fresh also refreshes your roms list at the same time!
-
-After you add games or videos to your Miyoo A30 go to Apps and select Emu Fresh, that's it! Your games will now show, easy right?
-
-
-## **Expert Apps Toggle**
-
-Shows or hides many of the more technically-oriented apps. It is off by default.
 
 
 ## **File Management**
@@ -179,6 +167,22 @@ In your browser, you will see a screen like this:
 # **Obsolete Apps**
 
 If you’ve found yourself struggling with one of these apps: **update your friggin’ spruce!**
+
+
+## **Emu Fresh**
+**Obsolete as of v3.0.0**
+
+This scans your Roms folders for content and loads each system with games present into the Games menu.
+
+Emu Fresh also refreshes your roms list at the same time!
+
+After you add games or videos to your Miyoo A30 go to Apps and select Emu Fresh, that's it! Your games will now show, easy right?
+
+
+## **Expert Apps Toggle**
+**Obsolete as of v3.0.0**
+
+Shows or hides many of the more technically-oriented apps. It is off by default.
 
 ## **Icon Fresh** 
 **Obsolete as of v2.3.0.**
