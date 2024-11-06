@@ -2,6 +2,8 @@ Here you will find all the apps that spruce currently contains, in alphabetical 
 
 ## **Advanced Settings**
 
+![SpruceAdvancedSettings](https://github.com/user-attachments/assets/bad7d8b4-c603-470f-8068-2679ba347026)
+
 This App allows you to change how spruce is configured, what Apps are visible and toggle on/off Network services such as Syncthing, Wifi File Transfer and SSH.
 
 There are four tabs: **System, Network, Game Switcher, and Visible Apps.**
