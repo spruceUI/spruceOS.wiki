@@ -34,16 +34,6 @@ Video files go into the “FFPLAY” folder.
 
 ***
 
-## **EMU FRESH**
-
-The automated feature called "Emu Fresh" scans your Roms folders for content and loads each system with games present into the Games menu. 
-
-Emu Fresh also refreshes your roms list at the same time!
-
-**After you add games or videos to your Miyoo A30 go to Apps and select Emu Fresh, that's it! Your games will now show, easy right?**
-
-***
-
 ## **ROM FOLDER CHART:** 
 
 System **(Rom Folder)**
