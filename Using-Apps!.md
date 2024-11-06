@@ -48,6 +48,8 @@ This App will automatically appear in your Apps section if your A30 is using an 
 
 This feature allows you to switch between games quickly and easily! Simply press and hold the Home button while in a game to open GameSwitcher. It is possible to switch this control in Advanced Settings so that tapping Home brings up GameSwitcher and holding Home brings up the In-Game Menu.
 
+![SpruceGameSwitcher](https://github.com/user-attachments/assets/af93e903-14ee-4205-a433-af57d8570aac)
+
 This section will be updated more over the coming days.
 
 
