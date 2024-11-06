@@ -8,6 +8,8 @@ This section will be updated more over the coming days.
 
 ## **Boxart Scraper**
 
+Toggle this Apps visibility in the App menu using **Advanced Settings**.
+
 Scrape box art for your games! Please note that not every system is currently supported, but most are!
 
 You need to be connected to WiFi in order for this App to work. 
@@ -15,6 +17,8 @@ You need to be connected to WiFi in order for this App to work.
 **Currently supported ROM folders:** AMIGA, ATARI, ARCADE, ARDUBOY, CHAI, COLECO, COMMODORE, CPC, DC, DOOM, DOS, FAIRCHILD, FBNEO, FC, FDS, FIFTYTWOHUNDRED, GB, GBA, GBC, GG, INTELLIVISION, LYNX, MD, MS, MSU1, MSUMD, MSX, N64, NDS, NEOCD, NEOGEO, NGP, NGPC, ODYSSEY, PCE, PCECD, POKE, PS, PSP, QUAKE, SATELLAVIEW, SCUMMVM, SEGACD, SEGASGONE, SEVENTYEIGHTHUNDRED, SFC, SGB, SGFX, SUFAMI, SUPERVISION, THIRTYTWOX, TIC, VB, VECTREX, VIC20, VIDEOPAC, WOLF, WS, WSC, X68000, ZXS
 
 ## **Boot Logo**
+
+Toggle this Apps visibility in the App menu using **Advanced Settings**.
 
 Place your selected bootlogo.bmp file into the "BootLogo" folder: `App/BootLogo/bootlogo.bmp`. Then, run this app to change your current boot logo to your newly selected one.
 
@@ -30,6 +34,8 @@ Thanks Shaun Inman for providing this app!
 
 ## **File Management**
 
+Toggle this Apps visibility in the App menu using **Advanced Settings**.
+
 This program (AKA Dingux Commander) can be used to navigate, view, edit, move, copy and delete files directly using the A30.
 
 ## **GameSwitcher**
@@ -41,12 +47,16 @@ This section will be updated more over the coming days.
 
 ## **LED Control**
 
+Toggle this functionality using **Advanced Settings**.
+
 This App has three modes: LED - On, LED - Off and LED - On In Menu Only.
 
 This controls the behavior of the LED, spruce comes standard with LED - OFF (thanks Cinethezs!).
 
 
 ## **Miyoo Gamelist**
+
+Toggle this Apps visibility in the App menu using **Advanced Settings**.
 
 This will scan every console subfolder for the gamelist.xml file and will generate a miyoogamelist.xml.
 
@@ -57,6 +67,8 @@ It cleans up game names removing ( )'s and [ ]'s from appearing.
 
 ## **Random Game**
 
+Toggle this Apps visibility in the App menu using **Advanced Settings**.
+
 There are actually two versions of this App on spruce. One is in the App menu and the other is in the X menu in the Game list. Their function is extremely simple.
 
 For the App version simply press A on it and it will boot a random game directly.
@@ -66,20 +78,28 @@ For the X Menu version press X while you are in the Game List (like you are chan
 
 ## **Recents**
 
+Toggle this functionality using **Advanced Settings**.
+
 This is a switch that turns On/Off the Recents Tab on the main spruce menu.
 
 
 ## **Retroarch**
+
+Toggle this Apps visibility in the App menu using **Advanced Settings**.
 
 This gives you access to Retroarch and lets you change settings etc. If you are not familiar with Retroarch you should not use this at all.
 
 
 ## **Real-Time-Clock (RTC)**
 
+Toggle this Apps visibility in the App menu using **Advanced Settings**.
+
 RTC is supported on the A30! Using this App will let you set the date and time. This is useful for certain games, including some versions of Pokemon.
 
 
 ## **SSH**
+
+Toggle this functionality using **Advanced Settings**.
 
 SSH (secure shell) gives a direct look into the Linux brain of your A30. This is mostly only useful for devs and tinkerers, but it’s there if you’d like to take advantage of it (thanks FragBait79!).
 
@@ -100,9 +120,13 @@ Setup Instructions (Windows):
 
 ## **Syncthing**
 
+Toggle this functionality using **Advanced Settings**.
+
 Retro Game Corps has made an awesome guide for Syncthing! Find it [here](https://retrogamecorps.com/2024/08/11/guide-using-syncthing-with-retro-handhelds/#spruceOS).
 
 ## **WiFi File Transfer **
+
+Toggle this functionality using **Advanced Settings**.
 
 This allows you to manage your files wirelessly. You can upload, download, move and delete files all using your internet browser or FTP client.
 
@@ -160,9 +184,11 @@ This sets the icons from the current theme as the default icons for any theme yo
 ## **PICO-8**
 **Obsolete as of v3.0.0**
 
+**PICO8 HAS BEEN MOVED TO THE ``Emu`` FOLDER. PLACE DAT/DYN FILES IN ``Emu/PICO8/bin/``**
+
 Use this app to launch into **Splore**, Pico-8's native browser, downloader, and launcher for free games!
 
-**Please note that you must provide your own copy of Pico-8.** Pico-8 games are all free, but you must first [purchase the license to download the fantasy console itself](https://www.lexaloffle.com/games.php?page=updates).  You will need to place the following two files from the most recent Raspberry Pi release of Pico-8 at `App/PICO/bin/pico8.dat` and `App/PICO/bin/pico8_dyn`
+**Please note that you must provide your own copy of Pico-8.** Pico-8 games are all free, but you must first [purchase the license to download the fantasy console itself](https://www.lexaloffle.com/games.php?page=updates).
 
 ## **Retroarch Expert Mode**
 **Obsolete as of v3.0.0**
