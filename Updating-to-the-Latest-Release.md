@@ -12,18 +12,18 @@ We now have an auto updater package available with the 3.0.0 release. This will 
 
 1. Download the "EZ.Updater.spruceVx.x.x.zip" from the [Latest Release](https://github.com/spruceUI/spruceOS/releases).
 2. Extract this file directly onto your microSD card.
-3. Turn on your A30
+3. Turn on your A30.
 4. Go to the `"Apps" section and find the "spruce Updater" app and click on it.
 
 It will go through the update process automatically! After it runs and a successful backup of your data it will update and shutdown your device. All you need to do is turn it back on and you're on the latest version of Spruce. It is as EZ as that!
 
-For more detailed information, error explanations, and FAQs you can check the readme on the [AutoUpdater repository](https://github.com/spruceUI/AutoUpdater).
+For more detailed information, error explanations, and FAQs you can check the `readme.txt` on the [AutoUpdater repository](https://github.com/spruceUI/AutoUpdater).
 
 # EZ Updater for spruce vversions 3.0.0 and above
 
 1. Download the "spruceVx.x.x.7z" from the [Latest Release](https://github.com/spruceUI/spruceOS/releases).
 2. Copy/paste this file directly onto your microSD card. **DO NOT EXTRACT THIS FILE**
-3. Turn on your A30
+3. Turn on your A30.
 4. Go to the "Apps" section and find the "spruce Updater" app and click on it.
 
 It will go through the update process automatically! After it runs and a successful backup of your data it will update and shutdown your device. All you need to do is turn it back on and you're on the latest version of Spruce. It is as EZ as that!
