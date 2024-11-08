@@ -6,21 +6,27 @@
 
 Updating will allow you to carry over any Save, ROM and BIOS files you have already written onto your microSD card vastly shortening the time required versus a full fresh installation. This entire process will only take a few minutes.
 
-# Auto Update v3.0.0 and above
-
-Grab the latest auto updater compatible 7z file from the [latest release](https://github.com/spruceUI/spruceOS/releases). Place this on the root of your SDCard, do not extract the file.
-
-Once on your SDCard insert it back into your A30 and boot/restart your device. If you placed it in the correct location you should now have the `spruce Updater` app available in your apps section. Run this to update to the latest version of spruce.
-
-# Auto Update V2.3.0 and below
+# EZ Updater for spruce  versions 2.3.0 and below
 
 We now have an auto updater package available with the 3.0.0 release. This will update you to the latest version and keep all your user data.
 
-Updating is as simple as extracting the AutoUpdater.zip and placing it's contents directly onto your SDCard's root.
+1. Download the "EZ.Updater.spruceVx.x.x.zip" from the [Latest Release](https://github.com/spruceUI/spruceOS/releases).
+2. Extract this file directly onto your microSD card.
+3. Turn on your A30
+4. Go to the `"Apps" section and find the "spruce Updater" app and click on it.
 
-After that start up your A30 and go to the `Apps` section and find the `spruce Updater` app and run it. It will go through the update process automatically. After it runs and a successful update it will shutdown your device, turn it back on and you're on the latest version of Spruce!
+It will go through the update process automatically! After it runs and a successful backup of your data it will update and shutdown your device. All you need to do is turn it back on and you're on the latest version of Spruce. It is as EZ as that!
 
 For more detailed information, error explanations, and FAQs you can check the readme on the [AutoUpdater repository](https://github.com/spruceUI/AutoUpdater).
+
+# EZ Updater for spruce vversions 3.0.0 and above
+
+1. Download the "spruceVx.x.x.7z" from the [Latest Release](https://github.com/spruceUI/spruceOS/releases).
+2. Copy/paste this file directly onto your microSD card. **DO NOT EXTRACT THIS FILE**
+3. Turn on your A30
+4. Go to the "Apps" section and find the "spruce Updater" app and click on it.
+
+It will go through the update process automatically! After it runs and a successful backup of your data it will update and shutdown your device. All you need to do is turn it back on and you're on the latest version of Spruce. It is as EZ as that!
 
 # Manual Update Instructions
 
@@ -36,7 +42,7 @@ If you wish to manually update or something went horrifically wrong with your au
 
 >(optional) Copy and save back ups of a few things, see [below.](https://github.com/spruceUI/spruceOS/wiki/Updating-to-the-Latest-Release#files-to-back-up-if-you-want)
 
-2. On your microSD card **DELETE EVERYTHING EXCEPT "`Roms`, `Emu`, `Saves`, and `BIOS`".**
+2. On your microSD card **DELETE EVERYTHING EXCEPT** "`Roms`, `Saves`, and `BIOS`".
 
 3. Open File Explorer and navigate to the latest release .zip.
 
@@ -60,7 +66,7 @@ If you wish to manually update or something went horrifically wrong with your au
 
 >(optional) Copy and save back ups of a few things, see [below.](https://github.com/spruceUI/spruceOS/wiki/Updating-to-the-Latest-Release#files-to-back-up-if-you-want)
 
-4. On your microSD card **DELETE EVERYTHING EXCEPT `Roms`, `Emu`, `Saves`, and `BIOS`".**
+4. On your microSD card **DELETE EVERYTHING EXCEPT** `Roms`, `Saves`, and `BIOS`".
 
 5. SHOW HIDDEN FILES by pressing Command + Shift + . (Period).
 
@@ -76,7 +82,7 @@ If you wish to manually update or something went horrifically wrong with your au
 
 ## Important Note:
 
-The .Config and .Temp_Update files might be hidden. **YOU MUST SHOW HIDDEN FILES**.
+The .config and .temp_Update files might be hidden. **YOU MUST SHOW HIDDEN FILES**.
 
 ## Files to Back Up if you want
 
