@@ -1,6 +1,14 @@
 ## DIY 3D Printables
 
-[Snap Cover STL file](https://archive.org/download/spruce-logo-a-30-pocket-cover-with-holes-by-andrewe-1/spruce%20logo%20A30%20Pocket%20Cover%20With%20Holes%20by%20%20Andrewe1.stl)
+[Snap Cover STL file, no logo](https://archive.org/download/a-30-cover-with-spruce-logo-by-andrewe-1/A30%20cover%20without%20logo%20%28by%20Andrewe1%29.stl)
+
+[Snap Cover STL file, spruce logo](https://archive.org/download/a-30-cover-with-spruce-logo-by-andrewe-1/A30%20cover%20with%20spruce%20logo%20%28by%20Andrewe1%29.stl)
+
+[Snap Cover STL file, cute turtle logo](https://archive.org/download/a-30-cover-with-spruce-logo-by-andrewe-1/A30%20cover%20with%20turtle%20%28by%20Andrewe1%29.stl)
+
+[Snap Cover STL file, large MinUI logo](https://archive.org/download/a-30-cover-with-spruce-logo-by-andrewe-1/A30%20cover%20with%20MinUI%20logo%20%28by%20Andrewe1%29.stl)
+
+[Snap Cover STL file, small MinUI logo](https://archive.org/download/a-30-cover-with-spruce-logo-by-andrewe-1/A30%20cover%20with%20small%20MinUI%20logo%20%28by%20Andrewe1%29.stl)
 
 [Grip STL file](https://archive.org/download/spruce-logo-a-30-pocket-cover-with-holes-by-andrewe-1/Miyoo%2Ba30%2BGrip_stls.zip)
 
