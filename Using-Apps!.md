@@ -119,6 +119,16 @@ Toggle this functionality using **Advanced Settings**
 6. A login window may pop up; log in with name `root` and password `tina`. You can check a box to have your computer remember these credentials so you don’t have to log in next time.
 7. Now a window should appear that allows you to access your SD card contents.
 
+### Mac:
+Here's the Mac equivalent:
+1. Connect your A30 to WiFi.
+2. In the network tab of the **Advanced Settings** App, turn on Samba, then press B to save your changes.
+3. On your Mac, click the Finder icon in your Dock.
+4. Press Cmd + K or go to the menu bar and select Go > Connect to Server.
+5. Type in `smb://ip.add.re.ss` (replacing it with your A30's IP address you found on the WiFi line of main settings or on the advanced settings network tab) and click Connect.
+6. A login window will pop up; log in with name `root` and password `tina`. You can check "Remember this password in my keychain" to avoid logging in next time.
+7. Now a Finder window should appear that allows you to access your SD card contents.
+
 ## **SSH**
 
 Toggle this functionality using **Advanced Settings**.
