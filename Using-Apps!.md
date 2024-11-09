@@ -110,6 +110,8 @@ RTC is supported on the A30! Using this App will let you set the date and time. 
 
 Toggle this functionality using **Advanced Settings**
 
+**You will want to turn off the "Shutdown when idle..." options.**
+
 #### Windows:
 1. Connect your A30 to WiFi.
 2. In the network tab of the **Advanced Settings** App, turn on Samba, then press B to save your changes.
@@ -132,6 +134,8 @@ Here's the Mac equivalent:
 ## **SSH**
 
 Toggle this functionality using **Advanced Settings**.
+
+**You will want to turn off the "Shutdown when idle..." options.**
 
 SSH (secure shell) gives a direct look into the Linux brain of your A30. This is mostly only useful for devs and tinkerers, but it’s there if you’d like to take advantage of it (thanks FragBait79!).
 
@@ -159,6 +163,8 @@ Retro Game Corps has made an awesome guide for Syncthing! Find it [here](https:/
 ## WiFi File Transfer
 
 Toggle this functionality using **Advanced Settings**.
+
+**You will want to turn off the "Shutdown when idle..." options.**
 
 This allows you to manage your files wirelessly. You can upload, download, move and delete files all using your internet browser or FTP client.
 
