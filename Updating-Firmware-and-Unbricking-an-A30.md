@@ -6,6 +6,12 @@
 
 ## **Updating Firmware**
 
+*NOTE FOR 3.0.0 AND HIGHER*
+
+There is an automatic App for updating your firmware. If you see this in your App list it means you need to update it. Follow the prompts and you will be done before you know it!
+
+## Manual Firmware Updating
+
 1. [Download](https://github.com/spruceUI/spruceOS/releases/download/MiyooFWfixesWiFi/miyoo282_fw.img) the Firmware.
 
 2. Format a spare microSD card to FAT32.
