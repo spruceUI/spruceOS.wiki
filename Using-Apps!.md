@@ -106,6 +106,11 @@ Toggle this Apps visibility in the App menu using **Advanced Settings**.
 
 RTC is supported on the A30! Using this App will let you set the date and time. This is useful for certain games, including some versions of Pokemon.
 
+## **Samba**
+
+Toggle this functionality using **Advanced Settings**
+
+This section will be updated soon.
 
 ## **SSH**
 
