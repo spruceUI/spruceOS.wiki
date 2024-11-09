@@ -139,7 +139,7 @@ Toggle this functionality using **Advanced Settings**.
 
 Retro Game Corps has made an awesome guide for Syncthing! Find it [here](https://retrogamecorps.com/2024/08/11/guide-using-syncthing-with-retro-handhelds/#spruceOS).
 
-## **WiFi File Transfer **
+## WiFi File Transfer
 
 Toggle this functionality using **Advanced Settings**.
 
