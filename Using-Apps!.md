@@ -110,7 +110,7 @@ RTC is supported on the A30! Using this App will let you set the date and time. 
 
 Toggle this functionality using **Advanced Settings**
 
-Windows:
+### Windows:
 1. Connect your A30 to WiFi.
 2. In the network tab of the **Advanced Settings** App, turn on Samba, then press B to save your changes.
 3. On your computer, click on the search bar by your menu icon (usually bottom of your screen). 
