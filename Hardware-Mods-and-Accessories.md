@@ -14,7 +14,9 @@
 
 [A30 reference model STL file](https://archive.org/download/spruce-logo-a-30-pocket-cover-with-holes-by-andrewe-1/Miyoo%2Ba30%2BGrip_stls.zip)
 
-[Faceplate and Button STL file](https://makerworld.com/en/models/585622)
+[Faceplate and Button STL files](https://makerworld.com/en/models/585622)
+
+[Faceplate STL files wtih button logos](https://makerworld.com/en/models/587519#profileId-508725)
 
 ## Hardware Modifications
 
