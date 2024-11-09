@@ -20,11 +20,11 @@
 
 ## Hardware Modifications
 
-A nifty trick i have found for reassembling the front of the A30 (Dpad, ABXY) is to lay the membranes down on the board itself being careful to align them properly and put the Dpad on top of its membrane. 
+A nifty trick I have found for reassembling the front of the A30 (Dpad, ABXY) is to lay the membranes down on the board itself being careful to align them properly and put the Dpad on top of its membrane. 
 
 Take the ABXY buttons and put them in their holes in the face, use a piece of tape to hold them there.
 
-Careful to wiggle the joystick through its hole, put the face ontop and snap it carefully into place making sure the alignment pegs for the membranes go though their little holes in the membranes. 
+Careful to wiggle the joystick through its hole, put the face on top and snap it carefully into place making sure the alignment pegs for the membranes go though their little holes in the membranes. 
 
 [A30 Disassembly Video by Dildesigns3D (Etsy)](https://www.youtube.com/watch?v=wnoMBmogU8k)
 
