@@ -118,7 +118,7 @@ Toggle this functionality using **Advanced Settings**
 3. On your computer, click on the search bar by your menu icon (usually bottom of your screen). 
 4. Type in `run` and hit enter. A box will pop up.
 5. Type in `\\ip.add.re.ss` (replacing it with your A30’s IP address you found on the WiFi line of main settings or on the advanced settings network tab) and press enter. 
-6. A login window may pop up; log in with name `root` and password `tina`. You can check a box to have your computer remember these credentials so you don’t have to log in next time.
+6. A login window may pop up; type in `user: root` and `password: tina`. You can check a box to have your computer remember these credentials so you don’t have to log in next time.
 7. Now a window should appear that allows you to access your SD card contents.
 
 #### Mac:
@@ -128,7 +128,7 @@ Here's the Mac equivalent:
 3. On your Mac, click the Finder icon in your Dock.
 4. Press Cmd + K or go to the menu bar and select Go > Connect to Server.
 5. Type in `smb://ip.add.re.ss` (replacing it with your A30's IP address you found on the WiFi line of main settings or on the advanced settings network tab) and click Connect.
-6. A login window will pop up; log in with name `root` and password `tina`. You can check "Remember this password in my keychain" to avoid logging in next time.
+6. A login window will pop up; type in `user: root` and `password: tina`. You can check "Remember this password in my keychain" to avoid logging in next time.
 7. Now a Finder window should appear that allows you to access your SD card contents.
 
 #### Linux:
@@ -137,7 +137,7 @@ Here's the Mac equivalent:
 2. In the network tab of the **Advanced Settings** App, turn on samba, then press B to save your changes.
 3. On your computer, open your File Manager (thunar, dolphin, nautilus, etc).
 4. In the address space type in `smb://your_device_ip` (replacing it with your A30’s IP address you found on the WiFi line of main settings or on the advanced settings network tab) and hit enter.
-5. If asked for user and password type in `user: root` and `password: tina`
+5. A login window may pop up; type in `user: root` and `password: tina`.
 6. You can check a box to have your computer remember these credentials so you don’t have to log in next time.
 7. Now a window should appear that allows you to access your SD card contents.
 
