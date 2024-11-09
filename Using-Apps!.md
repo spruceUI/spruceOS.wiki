@@ -110,7 +110,14 @@ RTC is supported on the A30! Using this App will let you set the date and time. 
 
 Toggle this functionality using **Advanced Settings**
 
-This section will be updated soon.
+Windows:
+1. Connect your A30 to WiFi.
+2. In the network tab of the **Advanced Settings** App, turn on Samba, then press B to save your changes.
+3. On your computer, click on the search bar by your menu icon (usually bottom of your screen). 
+4. Type in `run` and hit enter. A box will pop up.
+5. Type in `\\ip.add.re.ss` (replacing it with your A30’s IP address you found on the WiFi line of main settings or on the advanced settings network tab) and press enter. 
+6. A login window may pop up; log in with name `root` and password `tina`. You can check a box to have your computer remember these credentials so you don’t have to log in next time.
+7. Now a window should appear that allows you to access your SD card contents.
 
 ## **SSH**
 
