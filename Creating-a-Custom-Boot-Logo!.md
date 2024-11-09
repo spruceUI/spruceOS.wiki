@@ -9,6 +9,8 @@
 
 **WARNING! WARNING! WARNING! WARNING! WARNING! WARNING! WARNING! WARNING! WARNING!** 
 
+![icons8-stop-256](https://github.com/user-attachments/assets/4e0c0b84-1cbe-42b2-9854-6b297566fc0a)
+
 ***
 ***
 
