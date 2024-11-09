@@ -14,7 +14,7 @@
 
 [A30 reference model STL file](https://archive.org/download/spruce-logo-a-30-pocket-cover-with-holes-by-andrewe-1/Miyoo%2Ba30%2BGrip_stls.zip)
 
-[Dildesigns3D Faceplate STL (not free)](https://www.printables.com/model/959122-miyoo-a30-front-plate-mod/files)
+[Faceplate and Button STL file](https://makerworld.com/en/models/585622)
 
 ## Hardware Modifications
 
