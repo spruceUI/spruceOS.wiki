@@ -4,7 +4,7 @@
 
 - Please make sure you have the latest spruce release installed. [Here](https://github.com/spruceUI/spruceOS/wiki/Updating-to-the-Latest-Release) is how to update.
 
-- There is a new firmware available that fixes WiFi! Please update your firmware!!!!!
+- There is a new firmware available that fixes WiFi! [Please update your firmware!](https://github.com/spruceUI/spruceOS/wiki/Updating-Firmware-and-Unbricking-an-A30)
 
 - Please make sure you have shown Hidden Files during the install, the ".config" and ".tmp_update" are essential for spruce to function. 
 
