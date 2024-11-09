@@ -12,7 +12,7 @@
 
 [Grip STL file](https://archive.org/download/spruce-logo-a-30-pocket-cover-with-holes-by-andrewe-1/Miyoo%2Ba30%2BGrip_stls.zip)
 
-[A30 reference model STL file](https://archive.org/download/spruce-logo-a-30-pocket-cover-with-holes-by-andrewe-1/Miyoo%2Ba30%2BGrip_stls.zip)
+[A30 reference model STL file]-broken link, sorry will update soon
 
 [Faceplate and Button STL files](https://makerworld.com/en/models/585622)
 
