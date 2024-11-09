@@ -131,7 +131,7 @@ Here's the Mac equivalent:
 6. A login window will pop up; log in with name `root` and password `tina`. You can check "Remember this password in my keychain" to avoid logging in next time.
 7. Now a Finder window should appear that allows you to access your SD card contents.
 
-#### Linux (most common file managers have smb support):
+#### Linux:
 
 1. Connect your A30 to WiFi.
 
