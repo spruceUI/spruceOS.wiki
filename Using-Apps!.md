@@ -249,13 +249,13 @@ Use this app to launch into **Splore**, Pico-8's native browser, downloader, and
 
 This toggles ON/OFF Retroarch Expert Mode (REM), removing Miyoo's in-game menu and making spruce more Retroarch-centric. It also adds additional default hotkeys.
 
-### NON-REM Hotkeys
+#### NON-REM Hotkeys
 * **RA Menu toggle**: Menu
 * **Fast Forward toggle**: R2
 
 **That's it. Keep it simple, stupid!**
 
-### REM Hotkeys (spruce v2.3.0 and later)
+#### REM Hotkeys (spruce v2.3.0 and later)
 * **Hotkey enable**: Menu button
 * **RA Menu toggle**: Menu+X
 * **Quit RA**: Hold Select 2 seconds (quick shutdown+resume)
