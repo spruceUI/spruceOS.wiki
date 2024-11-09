@@ -23,7 +23,7 @@ In each theme folder there is a "sound" folder, select your and replace the "bgm
 
 **3. How do I add new themes?**
 
-You can easily copy+paste in themes from the stock MiyooOS or Onion into the "Themes" folder on the root of the microSD card.
+You can easily copy+paste in themes from the stock MiyooOS or Onion into the "Themes" folder on the root of the microSD card. Onion themes are not 100% compatible with spruce.
 
 tenlevels got his start as a Thememaker, we are always interested in people contributing with new themes!
 
