@@ -1,6 +1,6 @@
 Here you will find all the apps that spruce currently contains, in alphabetical order. For apps that once appeared in spruce but have been retired, jump to [Obsolete Apps](#obsolete-apps).
 
-## **Advanced Settings**
+## ![menuswitch](https://github.com/user-attachments/assets/debcf972-2257-4aa8-acc5-0ba50565629e)**Advanced Settings** 
 
 ![SpruceAdvancedSettings](https://github.com/user-attachments/assets/bad7d8b4-c603-470f-8068-2679ba347026)
 
@@ -12,7 +12,7 @@ Each contains options and toggles. Many of our old Apps now live only within the
  
 This section will be updated more over the coming days.
 
-## **Boxart Scraper**
+## ![scraper](https://github.com/user-attachments/assets/8bcdfde0-27ff-4e93-b6c0-1ae801284ce0) **Boxart Scraper**
 
 Toggle this Apps visibility in the App menu using **Advanced Settings**.
 
@@ -22,7 +22,7 @@ You need to be connected to WiFi in order for this App to work.
 
 **Currently supported ROM folders:** AMIGA, ATARI, ARCADE, ARDUBOY, CHAI, COLECO, COMMODORE, CPC, DC, DOOM, DOS, FAIRCHILD, FBNEO, FC, FDS, FIFTYTWOHUNDRED, GB, GBA, GBC, GG, INTELLIVISION, LYNX, MD, MS, MSU1, MSUMD, MSX, N64, NDS, NEOCD, NEOGEO, NGP, NGPC, ODYSSEY, PCE, PCECD, POKE, PS, PSP, QUAKE, SATELLAVIEW, SCUMMVM, SEGACD, SEGASGONE, SEVENTYEIGHTHUNDRED, SFC, SGB, SGFX, SUFAMI, SUPERVISION, THIRTYTWOX, TIC, VB, VECTREX, VIC20, VIDEOPAC, WOLF, WS, WSC, X68000, ZXS
 
-## **Boot Logo**
+## ![bootlogo](https://github.com/user-attachments/assets/2dbaef4c-8df1-47c1-bcfd-36233e389032) **Boot Logo**
 
 Toggle this Apps visibility in the App menu using **Advanced Settings**.
 
@@ -36,13 +36,13 @@ Please use with **EXTREME CAUTION** if you are using [your own custom made boot 
 
 Thanks Shaun Inman for providing this app!
 
-## **File Management**
+## ![file](https://github.com/user-attachments/assets/a1c47e01-28f6-4e3f-9059-34516fa19487) **File Management**
 
 Toggle this Apps visibility in the App menu using **Advanced Settings**.
 
 This program (AKA Dingux Commander) can be used to navigate, view, edit, move, copy and delete files directly using the A30.
 
-## **Firmware Updater**
+## ![firmwareupdate](https://github.com/user-attachments/assets/bf67e873-a19d-4f66-b6f7-e39df5ff65a3) **Firmware Updater**
 
 This App will automatically appear in your Apps section if your A30 is using an old Firmware version. It will walk you though the process step by step and you will be off to the races! The Firmware version it installs fixes the WiFi functionality and is very important. Please update your Firmware!
 
@@ -55,7 +55,7 @@ This feature allows you to switch between games quickly and easily! Simply press
 This section will be updated more over the coming days.
 
 
-## **LED Control**
+## ![led](https://github.com/user-attachments/assets/b2e00c8a-62cb-4d19-8b70-6e71ffa1e79e) **LED Control**
 
 Toggle this functionality using **Advanced Settings**.
 
@@ -64,7 +64,7 @@ This App has three modes: LED - On, LED - Off and LED - On In Menu Only.
 This controls the behavior of the LED, spruce comes standard with LED - OFF (thanks Cinethezs!).
 
 
-## **Miyoo Gamelist**
+## ![gamelist](https://github.com/user-attachments/assets/83e01f77-7a42-4458-8f4f-28d952400e2d) **Miyoo Gamelist**
 
 Toggle this Apps visibility in the App menu using **Advanced Settings**.
 
@@ -75,7 +75,7 @@ It cleans up and shortens game names.
 It cleans up game names removing ( )'s and [ ]'s from appearing.
 
 
-## **Random Game**
+## ![random](https://github.com/user-attachments/assets/e7e24112-3e5c-40d2-8fbf-3dcfb44e8a63) **Random Game**
 
 Toggle this Apps visibility in the App menu using **Advanced Settings**.
 
@@ -86,27 +86,27 @@ For the App version simply press A on it and it will boot a random game directly
 For the X Menu version press X while you are in the Game List (like you are changing core or CPU speed) and select Random Game. This will bring you to a random spot in the list giving you the option to boot the game or not.
 
 
-## **Recents**
+## ![recents](https://github.com/user-attachments/assets/aadf4b84-0717-4a2e-a619-dae17f43e2a9) **Recents**
 
 Toggle this functionality using **Advanced Settings**.
 
 This is a switch that turns On/Off the Recents Tab on the main spruce menu.
 
 
-## **Retroarch**
+## ![retroarch](https://github.com/user-attachments/assets/b6045b89-d1e9-4b83-86ac-966224364a02) **Retroarch**
 
 Toggle this Apps visibility in the App menu using **Advanced Settings**.
 
 This gives you access to Retroarch and lets you change settings etc. If you are not familiar with Retroarch you should not use this at all.
 
 
-## **Real-Time-Clock (RTC)**
+## ![rtc](https://github.com/user-attachments/assets/7d88cf6e-b2e9-4a33-9501-f4cf4269450b) **Real-Time-Clock (RTC)**
 
 Toggle this Apps visibility in the App menu using **Advanced Settings**.
 
 RTC is supported on the A30! Using this App will let you set the date and time. This is useful for certain games, including some versions of Pokemon.
 
-## **Samba**
+## ![icons8-micro-sd-70](https://github.com/user-attachments/assets/72a8a3d2-34d0-435f-935b-975190dad1d0) **Samba**
 
 Toggle this functionality using **Advanced Settings**
 
@@ -143,7 +143,7 @@ Here's the Mac equivalent:
 
 Note: On some Linux systems a additional package might be required, this is outside our scope but please be beware of this possibility.
 
-## **SSH**
+## ![SSH](https://github.com/user-attachments/assets/54fea59a-08f2-4f2d-9e04-29fbccacad16) **SSH**
 
 Toggle this functionality using **Advanced Settings**.
 
@@ -166,13 +166,13 @@ Setup Instructions (Windows):
 ![Screenshot 2024-10-03 101301](https://github.com/user-attachments/assets/2e06debb-13be-46ac-a633-4b0f03184542)
 
 
-## **Syncthing**
+## ![syncthing](https://github.com/user-attachments/assets/8fbcf03b-3a3f-4eb1-a5c6-2fa58bdba16a) **Syncthing**
 
 Toggle this functionality using **Advanced Settings**.
 
 Retro Game Corps has made an awesome guide for Syncthing! Find it [here](https://retrogamecorps.com/2024/08/11/guide-using-syncthing-with-retro-handhelds/#spruceOS).
 
-## WiFi File Transfer
+## ![sftpgo](https://github.com/user-attachments/assets/b93c611a-0c5e-45c6-b478-57bc6b256f3a) **WiFi File Transfer**
 
 Toggle this functionality using **Advanced Settings**.
 
@@ -211,7 +211,7 @@ In your browser, you will see a screen like this:
 If you’ve found yourself struggling with one of these apps: **update your friggin’ spruce!**
 
 
-## **Emu Fresh**
+## ![emufresh](https://github.com/user-attachments/assets/de7c8d36-827a-4dd2-bd52-5d9fee33ff62) **Emu Fresh**
 **Obsolete as of v3.0.0**
 
 This scans your Roms folders for content and loads each system with games present into the Games menu.
@@ -221,17 +221,20 @@ Emu Fresh also refreshes your roms list at the same time!
 After you add games or videos to your Miyoo A30 go to Apps and select Emu Fresh, that's it! Your games will now show, easy right?
 
 
-## **Expert Apps Toggle**
+## ![expertappswitch](https://github.com/user-attachments/assets/a6e6dfb0-8f06-4516-b1c9-a876a3b01fad) **Expert Apps Toggle**
+
 **Obsolete as of v3.0.0**
 
 Shows or hides many of the more technically-oriented apps. It is off by default.
 
-## **Icon Fresh** 
+## ![iconfresh](https://github.com/user-attachments/assets/3f994c77-6362-40d3-a74e-aba889b89690) **Icon Fresh** 
+
 **Obsolete as of v2.3.0.**
 
 This sets the icons from the current theme as the default icons for any theme you choose. To use the App, first change the theme (Settings>Themes) to the one that has the icons you want, then run Icon Fresh. You can now change to any Theme and the new icons will still be applied.
 
-## **PICO-8**
+## ![pico8](https://github.com/user-attachments/assets/abeebd09-06b7-41ea-a51f-02e61e7dc55f) **PICO-8**
+
 **Obsolete as of v3.0.0**
 
 **PICO8 HAS BEEN MOVED TO THE ``Emu`` FOLDER. PLACE DAT/DYN FILES IN ``Emu/PICO8/bin/``**
@@ -240,7 +243,8 @@ Use this app to launch into **Splore**, Pico-8's native browser, downloader, and
 
 **Please note that you must provide your own copy of Pico-8.** Pico-8 games are all free, but you must first [purchase the license to download the fantasy console itself](https://www.lexaloffle.com/games.php?page=updates).
 
-## **Retroarch Expert Mode**
+## ![retroexpert](https://github.com/user-attachments/assets/37d7a327-f55e-4161-8019-360c68e808a0) **Retroarch Expert Mode**
+
 **Obsolete as of v3.0.0**
 
 This toggles ON/OFF Retroarch Expert Mode (REM), removing Miyoo's in-game menu and making spruce more Retroarch-centric. It also adds additional default hotkeys.
