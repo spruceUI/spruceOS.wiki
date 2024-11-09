@@ -14,6 +14,8 @@
 
 [A30 reference model STL file](https://archive.org/download/spruce-logo-a-30-pocket-cover-with-holes-by-andrewe-1/Miyoo%2Ba30%2BGrip_stls.zip)
 
+[Dildesigns3D Faceplate STL (not free)](https://www.printables.com/model/959122-miyoo-a30-front-plate-mod/files)
+
 ## Hardware Modifications
 
 A nifty trick i have found for reassembling the front of the A30 (Dpad, ABXY) is to lay the membranes down on the board itself being careful to align them properly and put the Dpad on top of its membrane. 
