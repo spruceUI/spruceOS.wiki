@@ -110,7 +110,7 @@ RTC is supported on the A30! Using this App will let you set the date and time. 
 
 Toggle this functionality using **Advanced Settings**
 
-### Windows:
+#### Windows:
 1. Connect your A30 to WiFi.
 2. In the network tab of the **Advanced Settings** App, turn on Samba, then press B to save your changes.
 3. On your computer, click on the search bar by your menu icon (usually bottom of your screen). 
@@ -119,7 +119,7 @@ Toggle this functionality using **Advanced Settings**
 6. A login window may pop up; log in with name `root` and password `tina`. You can check a box to have your computer remember these credentials so you don’t have to log in next time.
 7. Now a window should appear that allows you to access your SD card contents.
 
-### Mac:
+#### Mac:
 Here's the Mac equivalent:
 1. Connect your A30 to WiFi.
 2. In the network tab of the **Advanced Settings** App, turn on Samba, then press B to save your changes.
@@ -164,7 +164,7 @@ This allows you to manage your files wirelessly. You can upload, download, move 
 
 **IMPORTANT**: For stable WiFi, [update your firmware first!](https://github.com/spruceUI/spruceOS/wiki/Updating-Firmware-and-Unbricking-an-A30)
 
-### Browser
+#### Browser
 
 
 1. Select WIFI FILE TRANSFER in the App menu. It should now say "WIFI FILE TRANSFER - ON".
@@ -181,7 +181,7 @@ In your browser, you will see a screen like this:
 
 ![Screenshot 2024-08-27 164017](https://github.com/user-attachments/assets/842b457a-daa5-45be-9824-c90014dc3e84)
 
-### FTP Client
+#### FTP Client
 
 1. Download and install your favorite FTP client.  For example: [FileZilla](https://filezilla-project.org/)
 2. Connect to the IP address of your device on port 21.  The username name and password is the same for both Browser and FTP (see above).  
