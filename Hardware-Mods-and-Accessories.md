@@ -12,11 +12,15 @@
 
 [Grip STL file](https://archive.org/download/spruce-logo-a-30-pocket-cover-with-holes-by-andrewe-1/Miyoo%2Ba30%2BGrip_stls.zip)
 
+[Case by darkshooter116](https://www.thingiverse.com/thing:6806481)
+
 [A30 reference model STL file]-broken link, sorry will update soon
 
 [Faceplate and Button STL files](https://makerworld.com/en/models/585622)
 
 [Faceplate STL files wtih button logos](https://makerworld.com/en/models/587519#profileId-508725)
+
+[Lanyard loop LED mod by Dildesigns3D](https://www.printables.com/model/979935-miyoo-a30-lanyard-loop-mod-led-shroud-cover)
 
 ## Hardware Modifications
 
