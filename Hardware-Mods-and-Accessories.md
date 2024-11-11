@@ -14,7 +14,7 @@
 
 [Case by darkshooter116](https://www.thingiverse.com/thing:6806481)
 
-[A30 reference model STL file]-broken link, sorry will update soon
+[A30 reference model STL file](https://archive.org/download/a-30-reference-model/a30_reference%20model.stl)
 
 [Faceplate and Button STL files](https://makerworld.com/en/models/585622)
 
