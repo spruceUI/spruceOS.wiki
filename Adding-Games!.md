@@ -8,7 +8,15 @@ Game files (ROMs) and video files have a very specific place they must be put in
 
 ***
 
-## **FAKE8**
+## ![pico8](https://github.com/user-attachments/assets/abeebd09-06b7-41ea-a51f-02e61e7dc55f) **PICO-8**
+
+**PICO8 HAS BEEN MOVED TO THE ``Emu`` FOLDER. PLACE DAT/DYN FILES IN ``Emu/PICO8/bin/``**
+
+Use this app to launch into **Splore**, Pico-8's native browser, downloader, and launcher for free games!
+
+**Please note that you must provide your own copy of Pico-8.** Pico-8 games are all free, but you must first [purchase the license to download the fantasy console itself](https://www.lexaloffle.com/games.php?page=updates).
+
+## ![pico8](https://github.com/user-attachments/assets/abeebd09-06b7-41ea-a51f-02e61e7dc55f) **FAKE8**
 
 Unfortunately MainUI is causing issues to launch Pico-8 games using the png extension with Fake08.
   
