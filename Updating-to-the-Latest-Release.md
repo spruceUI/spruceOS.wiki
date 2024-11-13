@@ -19,7 +19,7 @@ It will go through the update process automatically! After it runs and a success
 
 For more detailed information, error explanations, and FAQs you can check the `readme.txt` on the [AutoUpdater repository](https://github.com/spruceUI/AutoUpdater).
 
-# EZ Updater for spruce vversions 3.0.0 and above
+# EZ Updater for spruce versions 3.0.0 and above
 
 1. Download the "spruceVx.x.x.7z" from the [Latest Release](https://github.com/spruceUI/spruceOS/releases).
 2. Copy/paste this file directly onto your microSD card. **DO NOT EXTRACT THIS FILE**
