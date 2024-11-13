@@ -31,7 +31,7 @@ Unfortunately MainUI is causing issues to launch Pico-8 games using the png exte
 ***
 
 
-## **WHERE TO ADD ROM FILES**
+## **Where to add ROM files**
 
 ROM files should be placed directly into their respective folders. For example N64 ROMS must be placed in the “N64” folder within the “Roms” folder. Below is a table with the names of systems and their folder name.
 
