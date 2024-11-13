@@ -86,7 +86,7 @@ Fairchild Channel F **(FAIRCHILD)**
 
 Famicom Disk System **(FDS)**
 
-FFPlay, Video Player **(FFPLAY)**
+Video and Music Player **(MEDIA)**
 
 Game & Watch **(GW)**
 
