@@ -14,10 +14,14 @@
 
 
 **1. Why is my Games menu empty even though I already added games?**
-
-You need to run the App Emu Fresh, it will refresh your ROMs and auto populate your Games menu.
+Spruce Version 3.0.0 and above implements an automatic EmuFresh function. If you have added games and they system is not showing try these steps:
+- Launch a game or the Advanced Settings App and exit it back to the main menu.
+- If this does not work, open Advanced Settings and scroll down to the bottom of the first tab. Activate the `Reset Emufresh` toogle and press B.
+- If this does not work, download the latest `.7z` version of spruce from the [Releases](https://github.com/spruceUI/spruceOS/releases) page and put it, without unzipping, onto the root of the microSD card. Run the Updater App.
 
 **2. How do I add background music?**
+
+There is a known bug with 3.0.0 and above, BGM is not working. We are looking into it.
 
 In each theme folder there is a "sound" folder, select your and replace the "bgm.mp3" with your own. You must rename the new file to "bgm.mp3"
 
