@@ -18,7 +18,7 @@ Toggle this Apps visibility in the App menu using **Advanced Settings**.
 
 Scrape box art for your games! Please note that not every system is currently supported, but most are!
 
-You need to be connected to WiFi in order for this App to work. 
+You need to be connected to WiFi and have your RTC set correctly in order for this App to work. You can enable the "Sync Time/RTC with network" function in the **Network** tab of **Advanced Settings** to do this automatically.
 
 It will skip any existing games with boxart already; it will not overwrite your old boxart!
 
