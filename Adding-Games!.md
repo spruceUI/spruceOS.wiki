@@ -1,6 +1,10 @@
-Adding ROMs to your device is arguably the most important part of setting it up! There are different emulators, different folders, file types, zip types and it can all get very confusing very quickly. I know it is overwhelming for me. I still have to refer back to my own guide frequently to find what Roms folder belongs to what system.
+# Adding Games!
+Adding game files (ROMs) to your device is the most important part of setting it up! There are different emulators, different folders, file types, zip types and it can all get very confusing very quickly. I know it is overwhelming for me. I still have to refer back to my own guide frequently to find what Roms folder belongs to what system.
 
-Game files (ROMs) and video files have a very specific place they must be put in order for them to work. Spruce tries to make this as easy as possible but there are some legacy folder names that trip people up. For example, Super Nintendo games go into the folder called "SFC" (Super Famicom) when most people just refer to this system as SNES.
+ROMs and video files have a very specific place they must be put in order for them to work. Spruce tries to make this as easy as possible but there are some legacy folder names that trip people up. For example, Super Nintendo games go into the folder called "SFC" (Super Famicom) when most people just refer to this system as SNES.
+
+#### Subfolders
+It can be very useful to organize your games into sub-folders within a system. There is a slight quirk with how the A30 software displays these; you cannot have a sub-folder with `'` in it. This applies to all sub-folders; a great example of this is the EasyRPG game *Grimm's Hollow*, you must rename its folder to erase the `'` in order to get it to show up. There might be more special characters like the `'` that break sub-folders in a similar way, we will update this section with more information when/if we find it.
 
 ***
 
