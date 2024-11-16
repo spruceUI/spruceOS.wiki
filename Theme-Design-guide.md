@@ -92,6 +92,7 @@ In the root folder of your theme, you can have multiple fonts you link to in the
 -> skin
 -> skin_640_480
 -> icons
+-> sound
 ```
 ## Styling and customization
 
