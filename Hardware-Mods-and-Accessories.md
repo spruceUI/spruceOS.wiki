@@ -22,7 +22,7 @@
 
 [Faceplate with spruce tree speaker cutout STL](https://archive.org/download/miyoo-a-30-spruce-speaker/Miyoo%20A30%20Spruce%20Speaker.stl)
 
-- Inkd recommends printing this face down for a better surface finish and turning on randomize seam position for cleaner speaker cutouts.
+- Lnkd recommends printing this face down for a better surface finish and turning on randomize seam position for cleaner speaker cutouts.
 
 [Lanyard loop LED mod by Dildesigns3D](https://www.printables.com/model/979935-miyoo-a30-lanyard-loop-mod-led-shroud-cover)
 
