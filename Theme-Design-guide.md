@@ -1,18 +1,21 @@
 Making themes for SpruceOS is simplier than you think! 
 
 This guide will help you go through the theme making process in a step by step approach.
+<br><br>
 
 ## Setup
-Spruce themes are just folders.
+Spruce themes are simple folders located in `/SDCARD/themes/`.
 
-They're located in `/SDCARD/themes/`.
+To get started, you can either create your own folder or use the ready-made theme template as a starting point.<br>
+- [CLICK HERE TO DOWNLOAD THE TEMPLATE](https://github.com/spruceUI/Themes/raw/refs/heads/main/Template/template.7z)
 
-Go there and start by making a folder for your theme, name it however you like.
+<br>
 
-> If you need a template, you can use the default miyoo theme files, or the Avocado one. But it's not recommended. The default miyoo theme has too many files which are never shown in Spruce, this is something we're currently working on and a spruce template may be coming soon!
+If you prefer to create one manually, navigate to `/SDCARD/themes/` and make a new folder. You can name it whatever you like.
 
+***
 ### `config.json` Configuration file
-Inside your theme folder, create a `config.json` file.
+Inside your theme folder, create a `config.json` file or edit the template one.
 
 This file will store some metadata and information to customize your theme. 
 
@@ -94,14 +97,15 @@ In the root folder of your theme, you can have multiple fonts you link to in the
 -> icons
 -> sound
 ```
+***
 ## Styling and customization
 
-### `/skin/` folder
+### `/skin/` FOLDER
 Now it's time to change spruce's skin. The `/skin/` folder is the one that has the most impact on how the UI looks. If you get creative you can really do a lot here. I'll do my best to explain what all the files do:
 
 ***
 
-#### GENERAL UI files
+#### GENERAL UI FILES
 - `background.png` is the background you see everywhere. MainUI, GamesUI, SettingsUI and AppsUI. If you don't see this in apps/settings it's beacuse you have a background for unselected list elements!
 - `bg-list-l.png` is the background you see on selected list items with a bigger height, like in the apps list. `bg-list-s.png` is the one you see on items with a smaller height, like in settings, pop-ups, or in the games list.
 - from `bg-pop-menu-1.png` to `bg-pop-menu-4.png` are the background of the pop-up you get when you click the home button in the menu. The number in the file name represents the number of elements in the pop-up list. You can see `bg-pop-menu-2.png` on the pop-up in main menu, `bg-pop-menu-4.png` when you click the home button in a game list and `bg-pop-menu-3.png` when you do it in the favorites list. Spruce does not use number 1 these files.
@@ -184,7 +188,7 @@ These 6 files are for the loading animation when you run a game:
 - `sound-icon.png` is the icon for `volume` and `bgm volume`
 
 ***
-### `/skin_640_480/` folder
+### `/skin_640_480/` FOLDER
 The `/skin_640_480/` folder is where you'll need to put the files that modify the in-game menu UI.
 
 #### IN-GAME MENU
@@ -198,17 +202,20 @@ The `/skin_640_480/` folder is where you'll need to put the files that modify th
 - `statbg.png` is the bottom bar (where you see A and B buttons)
 ***
 
-### `/icons/` folder
+### `/icons/` FOLDER
 This is pretty easy, in this folder you have a list of all consoles supported by Spruce, these files represent unselected icons in the `games` menu. Here you can also find 2 additional folders:
 - in `/icons/sel/` you have the same list of consoles, but this time they represent selected icons.
 - in `/icons/app/` you have a list of icons of all the apps in spruce (you can find them in the apps menu)
 
 ***
 
-### `/sound/` folder
+### `/sound/` FOLDER
 In this folder you only have 2 files:
 - `change.wav` is the short sound you hear when you move around the UI
 - `bgm.mp3` is music that plays in the background, currently not working in spruce. Best practice at this point is to include a blank bgm file for when we fix it, or have it in already so you won't need to update in the future.
+***
+
+
 
 ## Releasing your theme
 When it comes to releasing your themes to users you can release it as a contained zip/7z/rar as you would like and direct them to extract it into their themes folder.
