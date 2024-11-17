@@ -11,7 +11,7 @@ To get started, you can either create your own folder or use the ready-made them
 
 <br>
 
-If you prefer to create one manually, navigate to `/SDCARD/themes/` and make a new folder. You can name it whatever you like.
+If you prefer to create one manually, navigate to `/SDCARD/themes/` and make a new folder named however you want. <br><br>
 
 ***
 ### `config.json` Configuration file
