@@ -7,7 +7,7 @@ This guide will help you go through the theme making process in a step by step a
 Spruce themes are simple folders located in `/SDCARD/themes/`.
 
 To get started, you can either create your own folder or use the ready-made theme template as a starting point.<br>
-- [CLICK HERE TO DOWNLOAD THE SPRUCE THEME TEMPLATE](https://github.com/spruceUI/Themes/raw/refs/heads/main/Template/template.7z)
+- [CLICK HERE TO DOWNLOAD TEMPLATE](https://github.com/spruceUI/Themes/raw/refs/heads/main/Template/template.7z)
 
 <br>
 
