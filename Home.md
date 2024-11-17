@@ -11,6 +11,7 @@ Most importantly, I am writing this as somebody that is new to retro-handhelds, 
 
 -SundownerSport
 
+## **What is spruce?**
 Spruce is not truly an operating system (OS). It is a modified version of the stock Miyoo OS that cleans up bloat, optimizes performance, focuses on aesthetics and ease of use. It is intended to be sleek, intuitive and efficient. Spruce is a community built software that is constantly evolving, if you would like to help out with development or have an idea that would make it better please let us know.
 
 ## **You will need:**
