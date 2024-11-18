@@ -12,8 +12,9 @@
 
 - After [adding games](https://github.com/spruceUI/spruceOS/wiki/Adding-Games!), go to Apps and run "Emu Fresh". Its a one stop shop and will auto populate your systems as well as refresh roms.
 
+## System Issues
 
-## **Why is my Games menu empty even though I already added games?**
+### **Why is my Games menu empty even though I already added games?**
 Spruce Version 3.0.0 and above implements an automatic EmuFresh function. If you have added games and they system is not showing try these steps:
 - Launch a game or the Advanced Settings App and exit it back to the main menu.
 - If this does not work, open Advanced Settings and scroll down to the bottom of the first tab. Activate the `Reset Emufresh` toogle and press B.
