@@ -30,6 +30,10 @@ No, as of this time we have not given permission to sell pre-loaded Spruce cards
 
 ## Hardware Topics
 
+### **Why can't I map my L3 key from the thumbstick?**
+
+For some reason this isn't actually wired up on the A30. This doesn't provide an input to the device at all. It's only function is as a fidget clicker.
+
 ### **Why does my A30 perform better/worse than other A30's?**
 
 For reasons only Miyoo may know there is a noticeable disparity between A30's in terms of performance. Some devices will be able to run in overclock and do well with higher end systems like DC and PSP. While others will crash or freeze up just from trying to run in overclock mode. There really isn't much we can do as a software/UI modification about this. Some A30's will win or loose the 'chip lottery' and it's beyond our teams control unfortunately.
