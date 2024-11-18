@@ -13,28 +13,28 @@
 - After [adding games](https://github.com/spruceUI/spruceOS/wiki/Adding-Games!), go to Apps and run "Emu Fresh". Its a one stop shop and will auto populate your systems as well as refresh roms.
 
 
-**1. Why is my Games menu empty even though I already added games?**
+## **Why is my Games menu empty even though I already added games?**
 Spruce Version 3.0.0 and above implements an automatic EmuFresh function. If you have added games and they system is not showing try these steps:
 - Launch a game or the Advanced Settings App and exit it back to the main menu.
 - If this does not work, open Advanced Settings and scroll down to the bottom of the first tab. Activate the `Reset Emufresh` toogle and press B.
 - If this does not work, download the latest `.7z` version of spruce from the [Releases](https://github.com/spruceUI/spruceOS/releases) page and put it, without unzipping, onto the root of the microSD card. Run the Updater App.
 
-**2. How do I add background music?**
+## **How do I add background music?**
 
 There is a known bug with 3.0.0 and above, BGM is not working. We are looking into it.
 
 In each theme folder there is a "sound" folder, select your and replace the "bgm.mp3" with your own. You must rename the new file to "bgm.mp3"
 
-**3. How do I add new themes?**
+## **How do I add new themes?**
 
 You can easily copy+paste in themes from the stock MiyooOS or Onion into the "Themes" folder on the root of the microSD card. Onion themes are not 100% compatible with spruce.
 
 tenlevels got his start as a Thememaker, we are always interested in people contributing with new themes!
 
-**4. I am having issues with my microSD card and I cant figure it out. How do I fix it?**
+## **I am having issues with my microSD card and I cant figure it out. How do I fix it?**
 
 Try [this](https://www.sdcard.org/downloads/formatter/) Formatting tool on "Quick" mode, then format to FAT32 and install spruce normally. Its working like MAGIC getting seemingly dead SD cards working again on the A30.
 
-**5. PPSSPP Retro Achievements login not working! I can't get a virtual keyboard up to login with my info.**
+## **PPSSPP Retro Achievements login not working! I can't get a virtual keyboard up to login with my info.**
 
 This seems to be a common issue with PPSSPP across multiple devices. [This Reddit post and comment talks about a workaround for it.](https://www.reddit.com/r/RetroAchievements/comments/16lil4u/comment/k6tnv7c/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button)
