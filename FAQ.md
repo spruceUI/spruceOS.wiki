@@ -1,10 +1,10 @@
-**I try to help as many people as I can to get spruce working for them. I have seen a lot of the same problems again and again and I want to share these with you all.**
+**I try to help as many people as I can to get spruce working for them. I have seen a lot of the same problems again and again and I want to share these with you all. -SundownerSport**
 
 ***
 
 - Please make sure you have the latest spruce release installed. [Here](https://github.com/spruceUI/spruceOS/wiki/Updating-to-the-Latest-Release) is how to update.
 
-- There is a new firmware available that fixes WiFi! [Please update your firmware!](https://github.com/spruceUI/spruceOS/wiki/Updating-Firmware-and-Unbricking-an-A30)
+- There is a firmware available that fixes WiFi! [Please update your firmware!](https://github.com/spruceUI/spruceOS/wiki/Updating-Firmware-and-Unbricking-an-A30)
 
 - Please make sure you have shown Hidden Files during the install, the ".config" and ".tmp_update" are essential for spruce to function. 
 
@@ -21,6 +21,14 @@ Spruce Version 3.0.0 and above implements an automatic EmuFresh function. If you
 - If this does not work, download the latest `.7z` version of spruce from the [Releases](https://github.com/spruceUI/spruceOS/releases) page and put it, without unzipping, onto the root of the microSD card. Run the Updater App.
 
 ## Hardware Topics
+
+### **Why does my A30 perform better/worse than other A30's?**
+
+For reasons only Miyoo may know there is a noticeable disparity between A30's in terms of performance. Some devices will be able to run in overclock and do well with higher end systems like DC and PSP. While others will crash or freeze up just from trying to run in overclock mode. There really isn't much we can do as a software/UI modification about this. Some A30's will win or loose the 'chip lottery' and it's beyond our teams control unfortunately.
+
+### **My A30 gets hot, why? How can I make it not?**
+
+This seems to vary device to device. Most likely doing with the 'chip lottery' mentioned above. So your particular A30 may just run hotter. But for one thing Spruce does it's best to manage CPU performance and only ramps up on demand when in smart mode. So we recommend running your emulators in "Smart" CPU mode so you aren't possibly running the CPu at a higher clock than you need. The big thing we've seen affect this though is Wifi use. Having wifi on increases CPU and battery usage to a noticeable degree. (MinUI users will say their A30 runs cooler on MinUI than Spruce, MinUI not supporting wifi is largely why). So if heat/battery is your concern we recommend turning off wifi. In Spruce v3.0.0 we also introduced a "Turn off wifi in game" option to help manage that.
 
 ### **I am having issues with my microSD card and I cant figure it out. How do I fix it?**
 
