@@ -20,6 +20,14 @@ Spruce Version 3.0.0 and above implements an automatic EmuFresh function. If you
 - If this does not work, open Advanced Settings and scroll down to the bottom of the first tab. Activate the `Reset Emufresh` toogle and press B.
 - If this does not work, download the latest `.7z` version of spruce from the [Releases](https://github.com/spruceUI/spruceOS/releases) page and put it, without unzipping, onto the root of the microSD card. Run the Updater App.
 
+### **I love spruce, how can I support you? Can I donate?**
+
+Support and kind words are always appreciated. At this time though the spruce team doesn't accept donations. We highly recommend donating to your local shelters instead!
+
+### **I found a website selling A30's with Spruce pre-installed, is this approved by you?**
+
+No, as of this time we have not given permission to sell pre-loaded Spruce cards to anyone.
+
 ## Hardware Topics
 
 ### **Why does my A30 perform better/worse than other A30's?**
