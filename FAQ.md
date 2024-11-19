@@ -46,7 +46,11 @@ This seems to vary device to device. Most likely doing with the 'chip lottery' m
 
 Try [this](https://www.sdcard.org/downloads/formatter/) Formatting tool on "Quick" mode, then format to FAT32 and install spruce normally. Its working like MAGIC getting seemingly dead SD cards working again on the A30.
 
-## Emulator Topics
+## Emulation Topics
+
+### **Is there some sort of compatibility sheet for what games work well/play?**
+
+Right now, no. We would support any sort of community based one if one came up! It would be linked here. But as it is the performance differences from one A30 to another makes it a bit of a "fool's errand."
 
 ### **PPSSPP Retro Achievements login not working! I can't get a virtual keyboard up to login with my info.**
 
