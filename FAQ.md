@@ -24,7 +24,7 @@ Spruce Version 3.0.0 and above implements an automatic EmuFresh function. If you
 
 Support and kind words are always appreciated. At this time though the spruce team doesn't accept donations. We highly recommend donating to your local shelters instead!
 
-### **I found a website selling A30's with Spruce pre-installed, is this sold by you?**
+### **I found a website/store selling A30s/SDCards with Spruce pre-installed, is this sold by you?**
 
 No, we have do not sell pre-loaded Spruce cards to anyone. Any retailer selling them does not have our endorsement to do so. Currently spruce has no license but we are working on adding one for the release of 3.1.0 that will cover fair-use and the sale of spruce software. 
 
