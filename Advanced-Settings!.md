@@ -5,7 +5,7 @@ This page will be updated and added to. I just wanted to get a start on it and a
 
 ## ![system](https://github.com/user-attachments/assets/fec78186-7aeb-4f98-b776-3a1b7d268ced) System
 #### Shutdown when idle in menu
-####Shutdown when idle in game
+#### Shutdown when idle in game
 #### Skip shutdown confirmation
 #### Blue LED mode
 #### Show battery npercentage
