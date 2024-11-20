@@ -3,7 +3,7 @@
 This page will be updated and added to. I just wanted to get a start on it and at least list out the current available option in spruceV3.0.1.
 - SundownerSport
 
-## System
+## ![system](https://github.com/user-attachments/assets/fec78186-7aeb-4f98-b776-3a1b7d268ced) System
 ### Shutdown when idle in menu
 ### Shutdown when idle in game
 ### Skip shutdown confirmation
@@ -13,7 +13,7 @@ This page will be updated and added to. I just wanted to get a start on it and a
 ### Use hotkeys in RetroArch
 ### Reset RetroArch to spruce defaults
 
-## Network
+## ![network](https://github.com/user-attachments/assets/0be16736-bccd-4af8-ace3-096776d4b2d4) Network
 ### IP address: xx.x.x.xx
 ### MAC address: xx:xx:xx:xx:xx:xx
 ### Sync Time/RTC with network
@@ -25,7 +25,7 @@ This page will be updated and added to. I just wanted to get a start on it and a
 ### Disable WiFi in game
 ### Forget all WiFi networks
 
-## Game Switcher
+## ![GS](https://github.com/user-attachments/assets/1856bf96-2cf5-4842-b6cd-42db6c2b7fff) Game Switcher
 ### Boot into Game Switcher
 ### Run GS when you exit a game
 ### Launch GS with Tap of Home button
@@ -39,7 +39,7 @@ This page will be updated and added to. I just wanted to get a start on it and a
 ### Image scrolling speed
 ### Title scrolling speed
 
-## Visible Apps
+## ![apps](https://github.com/user-attachments/assets/14c0eaff-2f39-4915-b490-47aedd8fbb43) Visible Apps
 ### Boot Logo App
 ### Boxart Scraper
 ### File Management
