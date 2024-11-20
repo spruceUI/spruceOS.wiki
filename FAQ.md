@@ -10,8 +10,6 @@
 
 - Try a different microSD card! This often fixes peoples problems. There are counterfeits and just generally bad cards out there. You can try the SD card fix on the [Unbricking/Firmware page](https://github.com/spruceUI/spruceOS/wiki/Updating-Firmware-and-Unbricking-an-A30) but if this doesn't solve it I cannot really help you.
 
-- After [adding games](https://github.com/spruceUI/spruceOS/wiki/Adding-Games!), go to Apps and run "Emu Fresh". Its a one stop shop and will auto populate your systems as well as refresh roms.
-
 ## SpruceUI Topics
 
 ### **Why is my Games menu empty even though I already added games?**
