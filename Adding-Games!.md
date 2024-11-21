@@ -16,7 +16,9 @@ It can be very useful to organize your games into sub-folders within a system. T
 
 **PICO8 HAS BEEN MOVED TO THE ``Emu`` FOLDER. PLACE DAT/DYN FILES IN ``Emu/PICO8/bin/``**
 
-Use this app to launch into **Splore**, Pico-8's native browser, downloader, and launcher for free games!
+Use **Splore**, Pico-8's native browser, downloader, and launcher for free games!
+
+You need to download the Rasberri Pi version of Pico8. Copy and past the `pico8.dat` and `pico8_dyn` file into `mnt/SDCARD/Emu/PICO8/bin/` on your spruce install.
 
 **Please note that you must provide your own copy of Pico-8.** Pico-8 games are all free, but you must first [purchase the license to download the fantasy console itself](https://www.lexaloffle.com/games.php?page=updates).
 
