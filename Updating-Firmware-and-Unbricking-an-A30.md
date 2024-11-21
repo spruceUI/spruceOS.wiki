@@ -43,9 +43,13 @@ Running this will setup the firmware so it's available for the A30 to use on nex
 
 3. Eject your card and insert it into your A30.
 
-4. Plug your A30 into a charger, it will turn on by itself; wait for it to finish. The Miyoo boot logo will appear and then get fuzzy side to side. It is totally normal, DO NOT POWER IT OFF AT ANY POINT DURING THIS. It will eventually turn itself off. 
+4. Plug your A30 into a charger and power it on. The Miyoo boot logo will appear and then get fuzzy side to side slowly covering the entire screen. It is totally normal, it looks scary. DO NOT POWER IT OFF AT ANY POINT DURING THIS PROCESS. It will eventually turn itself off. 
 
-5. Update Firmware.
+![Screenshot 2024-11-20 175821](https://github.com/user-attachments/assets/66211e1a-372e-49cc-974c-94d51dbf0e29)
+
+5. Power on the A30.
+
+6. Install spruce (or reinsert your old spruce card) and update the Firmware (version 3.0.0 and above have a built in firmware updater app).
 
 ***
 
