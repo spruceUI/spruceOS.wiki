@@ -2,6 +2,10 @@
 
 **INSTRUCTIONS FOR UNBRICKING AND UPDATING FIRMWARE ON AN A30**
 
+_We have taken great care to ensure that the Firmware Updater App is safe to use, please use caution when using it and follow all written instructions._
+
+_We are not responsible for damage to your device. You must use spruce and its features at your own risk._
+
 ***
 
 ## **Updating Firmware**
