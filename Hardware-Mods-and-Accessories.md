@@ -1,5 +1,7 @@
 ## DIY 3D Printables
 
+- Snap cover design by Andrewe1
+
 [Snap Cover STL file, no logo](https://archive.org/download/a-30-cover-with-spruce-logo-by-andrewe-1/A30%20cover%20without%20logo%20%28by%20Andrewe1%29.stl)
 
 [Snap Cover STL file, spruce logo](https://archive.org/download/a-30-cover-with-spruce-logo-by-andrewe-1/A30%20cover%20with%20spruce%20logo%20%28by%20Andrewe1%29.stl)
