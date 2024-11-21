@@ -10,11 +10,11 @@ _We are not responsible for damage to your device. You must use spruce and its f
 
 ## **Updating Firmware**
 
-*NOTE FOR 3.0.0 AND HIGHER*
+- Note for 3.0.0 and higher:
 
 There is an automatic App for updating your firmware. If you see this in your App list it means you need to update it. Follow the prompts and you will be done before you know it!
 
-## Manual Firmware Updating
+### Manual Firmware Updating
 
 1. [Download](https://github.com/spruceUI/spruceOS/releases/download/MiyooFWfixesWiFi/miyoo282_fw.img) the Firmware.
 
@@ -33,9 +33,9 @@ There is an automatic App for updating your firmware. If you see this in your Ap
 ## **Firmware Updater App**
 ### Requires Spruce v3.0.0 & Above
 
-Starting with spruce v3.0.0 we are now including a firmware updater app that will detect if you aren't on the latest firmware. You'll know this is you if in the app section you see `A Firmware Update Available` alongside your other apps.
+Starting with spruce v3.0.0 we are now include a firmware updater app that will detect if you aren't on the latest firmware. You'll know you should update your firmware you see `A Firmware Update Available` alongside your other apps in the Apps section.
 
-Running this will setup the firmware so it's available for the A30 to use on next boot and should give you instructions to prepare for the firmware update. One of the most important being your device needs to be plugged in for the Miyoo A30 to run the firmware update.
+Running this will give you instructions to prepare for the firmware update and automatically begin the process for you. It is VERY important that your device needs to be plugged in for the Miyoo A30 to run the firmware update. Failure to follow the firmware updating instructions can lead to a bricked device.
 
 ***
 
