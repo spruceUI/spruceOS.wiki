@@ -1,8 +1,7 @@
 
+# Updating firmware and unbricking your A30
 
-**INSTRUCTIONS FOR UNBRICKING AND UPDATING FIRMWARE ON AN A30**
-
-_We have taken great care to ensure that the Firmware Updater App is safe to use, please use caution when using it and follow all written instructions._
+_We have taken great care to ensure that the Firmware Updater App is safe to use, please use caution when using it and follow all written instructions carefully._
 
 _We are not responsible for damage to your device. You must use spruce and its features at your own risk._
 
@@ -13,6 +12,15 @@ _We are not responsible for damage to your device. You must use spruce and its f
 - Note for 3.0.0 and higher:
 
 There is an automatic App for updating your firmware. If you see this in your App list it means you need to update it. Follow the prompts and you will be done before you know it!
+
+## **Firmware Updater App**
+### Requires Spruce v3.0.0 & Above
+
+Starting with spruce v3.0.0 we are now include a firmware updater app that will detect if you aren't on the latest firmware. You'll know you should update your firmware you see `A Firmware Update Available` alongside your other apps in the Apps section.
+
+Running this will give you instructions to prepare for the firmware update and automatically begin the process for you. It is VERY important that your device needs to be plugged in for the Miyoo A30 to run the firmware update. Failure to follow the firmware updating instructions can lead to a bricked device.
+
+********
 
 ### Manual Firmware Updating
 
@@ -30,13 +38,8 @@ There is an automatic App for updating your firmware. If you see this in your Ap
 
 7. Eject and set aside the firmware microSD card and reinsert your spruce card into your A30.
 
-## **Firmware Updater App**
-### Requires Spruce v3.0.0 & Above
-
-Starting with spruce v3.0.0 we are now include a firmware updater app that will detect if you aren't on the latest firmware. You'll know you should update your firmware you see `A Firmware Update Available` alongside your other apps in the Apps section.
-
-Running this will give you instructions to prepare for the firmware update and automatically begin the process for you. It is VERY important that your device needs to be plugged in for the Miyoo A30 to run the firmware update. Failure to follow the firmware updating instructions can lead to a bricked device.
-
+***
+***
 ***
 
 ## **Unbricking an A30**
