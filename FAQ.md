@@ -82,6 +82,6 @@ tenlevels got his start as a Thememaker, we are always interested in people cont
 
 ### **How can I mix and match themes and icon sets?**
 
-Right now spruce doesn't have this built in, and it was requested by many of our theme creators not to add it. So at this time spruce team has no plans to add such a feature out of respect for their work. That said themes are just a collection of images in your `/Themes` folder, you can easily edit and combine themes as you wish.
+Right now spruce doesn't have this built in, and it was requested by many of our theme creators not to add it. So at this time spruce team has no plans to add such a feature out of respect for their work. That said themes are just a collection of images in your `/Themes` folder, you can easily edit and combine themes as you wish locally.
 
 
