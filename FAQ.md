@@ -37,7 +37,7 @@ For some reason this isn't actually wired up on the A30. This doesn't provide an
 
 For reasons only Miyoo may know there is a noticeable disparity between A30's in terms of performance. Some devices will be able to run in overclock and do well with higher end systems like DC and PSP. While others will crash or freeze up just from trying to run in overclock mode. There really isn't much we can do as a software/UI modification about this. Some A30's will win or loose the 'chip lottery' and it's beyond our teams control unfortunately.
 
-### **My A30 gets hot, why? How can I make it not?**
+### **My A30 gets hot, why? How can I fix it?**
 
 This seems to vary device to device. Most likely doing with the 'chip lottery' mentioned above. So your particular A30 may just run hotter. But for one thing Spruce does it's best to manage CPU performance and only ramps up on demand when in smart mode. So we recommend running your emulators in "Smart" CPU mode so you aren't possibly running the CPu at a higher clock than you need. The big thing we've seen affect this though is Wifi use. Having wifi on increases CPU and battery usage to a noticeable degree. (MinUI users will say their A30 runs cooler on MinUI than Spruce, MinUI not supporting wifi is largely why). So if heat/battery is your concern we recommend turning off wifi. In Spruce v3.0.0 we also introduced a "Turn off wifi in game" option to help manage that.
 
