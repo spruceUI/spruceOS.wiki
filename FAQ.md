@@ -1,7 +1,3 @@
-**I try to help as many people as I can to get spruce working for them. I have seen a lot of the same problems again and again and I want to share these with you all. -SundownerSport**
-
-***
-
 - Please make sure you have the latest spruce release installed. [Here](https://github.com/spruceUI/spruceOS/wiki/Updating-to-the-Latest-Release) is how to update.
 
 - There is a firmware available that fixes WiFi! [Please update your firmware!](https://github.com/spruceUI/spruceOS/wiki/Updating-Firmware-and-Unbricking-an-A30)
