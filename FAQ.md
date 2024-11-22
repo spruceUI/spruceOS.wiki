@@ -29,7 +29,7 @@ Some supported types:
  - Video: `MP4`, `MKV`, `AVI`, `MOV`, `FLV`, and more
  - Audio: `MP3`, `WAV`, `AAC`, `FLAC`, `OGG`, and more
 
-Files can be within folders and subfolders. TV Show format of Show/Season/Episode is supported.
+Files can be within folders and subfolders. The common TV Show folder format of Show/Season/EpisodeFile is supported.
 
 ## Hardware Topics
 
