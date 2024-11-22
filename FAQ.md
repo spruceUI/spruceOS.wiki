@@ -24,13 +24,12 @@ No, we have do not sell pre-loaded Spruce cards to anyone. Any retailer selling 
 
 ### **Does spruce support videos and music?**
 
-Yes! We have FFPlay installed for such a thing. Place your music and videos in the `Roms/Media` folder.
-Supported types:
- - Video: MP4, MKV, AVI, MOV, FLV, and more
- - Audio: MP3, WAV, AAC, FLAC, OGG, and more
+Yes! We have FFPlay installed for such a thing. Place your music and videos in the `Roms/MEDIA` folder.
+Some supported types:
+ - Video: `MP4`, `MKV`, `AVI`, `MOV`, `FLV`, and more
+ - Audio: `MP3`, `WAV`, `AAC`, `FLAC`, `OGG`, and more
 
-Files can be within folders and subfolders.
-TV Show format of Show/Season/Episode is supported.
+Files can be within folders and subfolders. TV Show format of Show/Season/Episode is supported.
 
 ## Hardware Topics
 
