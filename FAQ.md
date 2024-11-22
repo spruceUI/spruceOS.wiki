@@ -12,12 +12,6 @@
 
 ## SpruceUI Topics
 
-### **Why is my Games menu empty even though I already added games?**
-Spruce Version 3.0.0 and above implements an automatic EmuFresh function. If you have added games and they system is not showing try these steps:
-- Launch a game or the Advanced Settings App and exit it back to the main menu.
-- If this does not work, open Advanced Settings and scroll down to the bottom of the first tab. Activate the `Reset Emufresh` toogle and press B.
-- If this does not work, download the latest `.7z` version of spruce from the [Releases](https://github.com/spruceUI/spruceOS/releases) page and put it, without unzipping, onto the root of the microSD card. Run the Updater App.
-
 ### **I love spruce, how can I support you? Can I donate?**
 
 Support and kind words are always appreciated. At this time though the spruce team doesn't accept donations. We highly recommend donating to your local shelters instead!
@@ -61,6 +55,12 @@ Try [this](https://www.sdcard.org/downloads/formatter/) Formatting tool on "Quic
 Unfortunately no, this is determine by the A30's hardware/firmware. Believe us, it drives us crazy too. It's possible Miyoo could shorten this with a firmware update and if they do we'll be sure to shout it from the mountain tops. Until then we are all suffering from it.
 
 ## Emulation Topics
+
+### **Why is my Games menu empty even though I already added games?**
+Spruce Version 3.0.0 and above implements an automatic EmuFresh function. If you have added games and they system is not showing try these steps:
+- Launch a game or the Advanced Settings App and exit it back to the main menu.
+- If this does not work, open Advanced Settings and scroll down to the bottom of the first tab. Activate the `Reset Emufresh` toogle and press B.
+- If this does not work, download the latest `.7z` version of spruce from the [Releases](https://github.com/spruceUI/spruceOS/releases) page and put it, without unzipping, onto the root of the microSD card. Run the Updater App.
 
 ### **Is there some sort of compatibility sheet for what games work well/play?**
 
