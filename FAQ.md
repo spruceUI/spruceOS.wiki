@@ -53,6 +53,10 @@ Try [this](https://www.sdcard.org/downloads/formatter/) Formatting tool on "Quic
 
 Unfortunately no, this is determine by the A30's hardware/firmware. Believe us, it drives us crazy too. It's possible Miyoo could shorten this with a firmware update and if they do we'll be sure to shout it from the mountain tops. Until then we are all suffering from it.
 
+### **Can I upgrade my A30 with a Hal/Gullikit or similar joystick?**
+
+No, for some reason the A30 motherboard hates it. If you replace your stick with an 'upgraded' stick like a Hal sensor stick we've seen reports of the connection fusing, sparking, and/or melting. We say DO NOT DO THIS! It may have to do with how Miyoo wired the stick since this causes issues and it does things like [not send an L3 input](https://github.com/spruceUI/spruceOS/wiki/FAQ#why-cant-i-map-my-l3-key-from-the-thumbstick). All that said, if you took the risk and successfully upgrade your stick let us know. Perhaps there's a specific kind. We do believe replacing it with a straight up Joycon replacement thumbstick should be fine though.
+
 ## Emulation Topics
 
 ### **Why is my Games menu empty even though I already added games?**
