@@ -26,6 +26,18 @@ Support and kind words are always appreciated. At this time though the spruce te
 
 No, we have do not sell pre-loaded Spruce cards to anyone. Any retailer selling them does not have our endorsement to do so. Currently spruce has no license but we are working on adding one for the release of 3.1.0 that will cover fair-use and the sale of spruce software. 
 
+## Features Topics
+
+### **Does spruce support videos and music?**
+
+Yes! We have FFPlay installed for such a thing. Place your music and videos in the `Roms/Media` folder.
+Supported types:
+ - Video: MP4, MKV, AVI, MOV, FLV, and more
+ - Audio: MP3, WAV, AAC, FLAC, OGG, and more
+
+Files can be within folders and subfolders.
+TV Show format of Show/Season/Episode is supported.
+
 ## Hardware Topics
 
 ### **Why can't I map my L3 key from the thumbstick?**
