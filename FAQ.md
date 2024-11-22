@@ -56,6 +56,10 @@ This seems to vary device to device. Most likely doing with the 'chip lottery' m
 
 Try [this](https://www.sdcard.org/downloads/formatter/) Formatting tool on "Quick" mode, then format to FAT32 and install spruce normally. Its working like MAGIC getting seemingly dead SD cards working again on the A30.
 
+### **I have to hold the power button way too long to turn on my A30, can you shorten it?**
+
+Unfortunately no, this is determine by the A30's hardware/firmware. Believe us, it drives us crazy too. It's possible Miyoo could shorten this with a firmware update and if they do we'll be sure to shout it from the mountain tops. Until then we are all suffering from it.
+
 ## Emulation Topics
 
 ### **Is there some sort of compatibility sheet for what games work well/play?**
