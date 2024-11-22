@@ -14,7 +14,7 @@
 
 ### **I love spruce, how can I support you? Can I donate?**
 
-Support and kind words are always appreciated. At this time though the spruce team doesn't accept donations. We highly recommend donating to your local shelters instead!
+Emotional support and kind words are always appreciated! At this time though the spruce team doesn't accept donations. We highly recommend donating to your local shelters instead!
 
 ### **I found a website/store selling A30s/SDCards with Spruce pre-installed, is this sold by you?**
 
