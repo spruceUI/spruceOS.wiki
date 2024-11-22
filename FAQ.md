@@ -60,8 +60,8 @@ Unfortunately no, this is determine by the A30's hardware/firmware. Believe us, 
 Spruce Version 3.0.0 and above implements an automatic EmuFresh function. If you have added games and they system is not showing try these steps:
 - Launch a game or the Advanced Settings App and exit it back to the main menu.
 - If this does not work, open Advanced Settings and scroll down to the bottom of the first tab. Activate the `Reset Emufresh` toogle and press B.
-- If that doesn't work or you're on 2.3.0 or lower, update please!, hit the home key in the main menu and there should be a "Refresh Roms" option
-- If this does not work, download the latest `.7z` version of spruce from the [Releases](https://github.com/spruceUI/spruceOS/releases) page and put it, without unzipping, onto the root of the microSD card. Run the Updater App.
+- If _that_ doesn't work or you're on 2.3.0 or lower, update please!, hit the home key in the main menu and there should be a "Refresh Roms" option
+- If _all that_ does not work, download the latest `.7z` version of spruce from the [Releases](https://github.com/spruceUI/spruceOS/releases) page and put it, without unzipping, onto the root of the microSD card. Run the Updater App (Updater app on 3.0.0 or above).
 
 ### **Is there some sort of compatibility sheet for what games work well/play?**
 
