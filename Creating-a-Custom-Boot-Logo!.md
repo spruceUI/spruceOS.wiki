@@ -78,7 +78,7 @@ You now have a Custom Boot Logo! you can now add it to App>BootLogo> and run the
 
 **1.** Open GIMP Create 480 wide x 640 tall image.
 
-**2.** Depending on Image you need to be conservative with the amount of colors to use.
+**2.** Depending on image you need to be conservative with the amount of colors to use.
 
    Less Colors == Less Memory
 
@@ -92,11 +92,11 @@ You now have a Custom Boot Logo! you can now add it to App>BootLogo> and run the
 
 **7.** Open PixelFormer.
 
-**8.** Import Image You Exported from GIMP.
+**8.** Import Image you Exported from GIMP.
 
 **9.** Export Image as BMP and select ARGB Again.
 
-**10.** Your final Gzip filesize for the BMP must be smaller than 64kb. If your boot logo fails to install because of size, reduce color count or complexity of image.
+**10.** Your final Gzip filesize for the BMP must be smaller than 62kb. If your boot logo fails to install because of size, reduce color count or complexity of image.
 
 ***
 
