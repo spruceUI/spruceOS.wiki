@@ -10,7 +10,7 @@
 
 ### **I love spruce, how can I support you? Can I donate?**
 
-Emotional support and kind words are always appreciated! At this time though the spruce team doesn't accept donations. We highly recommend donating to your local shelters instead!
+Emotional support and kind words are always appreciated! At this time though the spruce team doesn't accept donations. We highly recommend donating to your local women's shelter instead!
 
 ### **I found a website/store selling A30s/SDCards with Spruce pre-installed, is this sold by you?**
 
@@ -25,8 +25,6 @@ Some supported types:
  - Video: `MP4`, `MKV`, `AVI`, `MOV`, `FLV`, and more
  - Audio: `MP3`, `WAV`, `AAC`, `FLAC`, `OGG`, and more
 
-Files can be within folders and subfolders. The common TV Show folder format of Show/Season/EpisodeFile is supported.
-
 ## Hardware Topics
 
 ### **Why can't I map my L3 key from the thumbstick?**
@@ -39,7 +37,7 @@ For reasons only Miyoo may know there is a noticeable disparity between A30's in
 
 ### **My A30 gets hot, why? How can I fix it?**
 
-This seems to vary device to device. Most likely doing with the 'chip lottery' mentioned above. So your particular A30 may just run hotter. But for one thing Spruce does it's best to manage CPU performance and only ramps up on demand when in smart mode. So we recommend running your emulators in "Smart" CPU mode so you aren't possibly running the CPu at a higher clock than you need. The big thing we've seen affect this though is Wifi use. Having wifi on increases CPU and battery usage to a noticeable degree. (MinUI users will say their A30 runs cooler on MinUI than Spruce, MinUI not supporting wifi is largely why). So if heat/battery is your concern we recommend turning off wifi. In Spruce v3.0.0 we also introduced a "Turn off wifi in game" option to help manage that.
+This seems to vary device to device. Most likely doing with the 'chip lottery' mentioned above. So your particular A30 may just run hotter. But for one thing Spruce does it's best to manage CPU performance and only ramps up on demand when in smart mode. So we recommend running your emulators in "Smart" CPU mode so you aren't possibly running the CPU at a higher clock than you need. The big thing we've seen affect this though is WiFi use. Having WiFi on increases CPU and battery usage to a noticeable degree. (MinUI users will say their A30 runs cooler on MinUI than Spruce, MinUI not supporting WiFi is largely why). So if heat/battery is your concern we recommend turning off WiFi. In Spruce v3.0.0 we also introduced a "Turn off WiFi in game" option to help manage that.
 
 ### **I am having issues with my microSD card and I cant figure it out. How do I fix it?**
 
