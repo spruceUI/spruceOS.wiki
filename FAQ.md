@@ -64,6 +64,9 @@ Spruce Version 3.0.0 and above implements an automatic EmuFresh function. If you
 
 Yes there is. There's a community effort [in the MiyooA30 sub reddit](https://www.reddit.com/r/miyooa30/comments/1gut97z/miyoo_a30_high_end_games_compatibility_list_psp/) to track play ability of higher end systems. ([Direct link to sheet](https://docs.google.com/spreadsheets/d/1kdJxr8tpulTY2q0bfA5Zubd2yQng8cp5Sn51E6bLtjs/edit?gid=0#gid=0)) Just as a warning though performance differences from one A30 to another can make it difficult to say the results posted will be your personal experience. ([See question above for more details](https://github.com/spruceUI/spruceOS/wiki/FAQ#why-does-my-a30-perform-betterworse-than-other-a30s)) As a real world example, one person may report Burnout Legends perfectly playable on PPSSPP no tweaking. For another PPSSPP performance might be a slideshow with the same settings. So just keep that in mind.
 
+### **How do I use Netplay?**
+Netplay works on spruce! You need to turn off auto load and auto save states in the Retroarch menu. You also want to make sure you have updated the firmware to fix the wifi issues with the original firmware. 
+
 ### **PPSSPP Retro Achievements login not working! I can't get a virtual keyboard up to login with my info.**
 
 This seems to be a common issue with PPSSPP across multiple devices. [This Reddit post and comment talks about a workaround for it.](https://www.reddit.com/r/RetroAchievements/comments/16lil4u/comment/k6tnv7c/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button)
