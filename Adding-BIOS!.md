@@ -11,6 +11,9 @@ The BIOS folder is located on the root of the microSD card. It is called “BIOS
   - `exec.bin` (required)
   - `grom.bin` (required)
 - LYNX: `lynxboot.img` (required)
+- NEOGEO: `neogeo.zip` (required)
+
+NeoGeo BIOS goes in the `Roms/NEOGEO/` folder
 - SEGACD:
   - `bios_CD_E.bin` (req. for PAL games)
   - `bios_CD_J.bin` (req. for JP games)
