@@ -13,6 +13,9 @@ To get started, you can either create your own folder or use the ready-made them
 
 If you prefer to create one manually, navigate to `/SDCARD/themes/` and make a new folder named however you want. <br><br>
 
+## Designer Mode
+In 3.1.0 or above Spruce has a secret designer mode. In your `SDCARD/spruce/flags` folder create an extensionless file named `designer_mode`. Next time you boot Spruce will set it so all consoles are shown and you have access to our ThemePacker app to automatically pack themes compatible with our ThemeUnpacker system.
+
 ***
 ### `config.json` Configuration file
 Inside your theme folder, create a `config.json` file or edit the template one.
