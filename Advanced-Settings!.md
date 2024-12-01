@@ -6,12 +6,29 @@ This page will be updated and added to. I just wanted to get a start on it and a
 ## ![system](https://github.com/user-attachments/assets/fec78186-7aeb-4f98-b776-3a1b7d268ced) System
 - Shutdown when idle in menu
 - Shutdown when idle in game
+- Shutdown after sleep
+- Low power warning percent
 - Skip shutdown confirmation
 - Blue LED mode
-- Show battery npercentage
+- Blue light filter
+- Show battery percentage
 - Enable Recents in main menu
-- Use hotkeys in RetroArch
+- Rumble intensity
+- Disable joystick
+- Automatically check for updates
+- Skip version check on next update
+
+## Emulators
+- Tap home key action
+- Hold home key action
+- Home opens RA
+- RetroArch hotkey enable key
+- Pico-8 control profile
+- Stretch Pico-8 to fullscreen
+- Enable Fake08 to play PNGs
+- Reset RetroArch hotkeys
 - Reset RetroArch to spruce defaults
+- Reset Emufresh
 
 ## ![network](https://github.com/user-attachments/assets/0be16736-bccd-4af8-ace3-096776d4b2d4) Network
 - IP address: xx.x.x.xx
@@ -28,7 +45,6 @@ This page will be updated and added to. I just wanted to get a start on it and a
 ## ![GS](https://github.com/user-attachments/assets/1856bf96-2cf5-4842-b6cd-42db6c2b7fff) Game Switcher
 - Boot into Game Switcher
 - Run GS when you exit a game
-- Launch GS with Tap of Home button
 - Use boxart instead of screenshots
 - Maximum number of games
 - Swap left/right buttons
@@ -46,6 +62,7 @@ This page will be updated and added to. I just wanted to get a start on it and a
 - Miyoo GameList Generator
 - Random Game Launcher
 - Real Time Clock
+- Spruce Update App
 - Spruce Backup
 - Spruce Restore
 
