@@ -6,7 +6,7 @@ Here you will find all the apps that spruce currently contains, in alphabetical 
 
 This App allows you to change how spruce is configured, what Apps are visible and toggle on/off Network services such as Syncthing, Wifi File Transfer and SSH.
 
-There are four tabs: **System, Network, Game Switcher, and Visible Apps.**
+There are five tabs: **System,Emulators, Network, Game Switcher, and Visible Apps.**
 
 Each contains options and toggles. Many of our old Apps now live only within the Advanced Settings App (Syncthing, WiFi File Transfer, Recents Switch etc).
  
