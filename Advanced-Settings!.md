@@ -1,7 +1,8 @@
 # ![menuswitch](https://github.com/user-attachments/assets/d6eac79f-0f59-4dea-8eec-c168b89c7277) Advanced Settings
 
-This page will be updated and added to. I just wanted to get a start on it and at least list out the current available option in spruceV3.0.1.
-- SundownerSport
+_This page will be updated and added to. I just wanted to get a start on it and at least list out the current available option in spruceV3.1.0_
+
+_-SundownerSport_
 
 ## ![system](https://github.com/user-attachments/assets/fec78186-7aeb-4f98-b776-3a1b7d268ced) System
 - Shutdown when idle in menu
@@ -18,7 +19,7 @@ This page will be updated and added to. I just wanted to get a start on it and a
 - Automatically check for updates
 - Skip version check on next update
 
-## Emulators
+## ![Emulators](https://github.com/user-attachments/assets/0e9c3d42-3498-4db8-b59f-56516b3d3f23) Emulators
 - Tap home key action
 - Hold home key action
 - Home opens RA
