@@ -28,7 +28,7 @@ It will skip any existing games with boxart already; it will not overwrite your 
 
 Toggle this Apps visibility in the App menu using **Advanced Settings**.
 
-Place your selected bootlogo.bmp file into the "BootLogo" folder: `App/BootLogo/bootlogo.bmp`. Then, run this app to change your current boot logo to your newly selected one.
+Place your selected bootlogo.bmp file into the ‘BootLogo’ folder: `App/BootLogo/bootlogo.bmp`. Then, run this app to change your current boot logo to your newly selected one.
 
 The logos included have been tested and will not brick your A30. The app will recognize a logo that does not meet the strict requirements needed to keep the A30 firmware happy, and prohibit you from running the app and bricking your A30. 
 
