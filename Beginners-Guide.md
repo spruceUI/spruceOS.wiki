@@ -5,6 +5,17 @@
 ## ![icons8-confused-100](https://github.com/user-attachments/assets/007a016d-2076-4c42-afab-1a77454ede66) Where to start?
 This page will be updated, in the mean time please look at the other wiki pages for info, please stay tuned!
 
+### SD Card and Reader
+### Download the Latest Release
+### Format to FAT32
+### Installation
+### First Boot
+### Add Games
+### Add BIOS
+### Videos and Media
+### Advanced Settings
+### Native Pico8
+
 Feel free to message me on Discord or Reddit with questions or for help.
 
 -SundownerSport
