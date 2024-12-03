@@ -13,7 +13,6 @@
 ### SD Card and Reader
 You will need a high quality microSD card and reader from a reputable source. There are a surprising number of counterfeit cards on the market. The cards that come with the A30 are total garbage and should never be used for spruce. Cards of very high capacity (over 128gb) do not always work with the A30. 
 
-SundownerSport uses PNY brand cards and a Ugreen brand reader. Other common reliable brands are Samsung and SanDisk.
   
 ### Download the Latest Release
 Find the latest release of spruce [here](https://github.com/spruceUI/spruceOS/releases) and download the version for a fresh install.
