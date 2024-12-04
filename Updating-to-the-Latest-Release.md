@@ -22,7 +22,7 @@ For more detailed information, error explanations, and FAQs you can check the `r
 # EZ Updater for spruce versions 3.0.0 and above
 
 1. Download the "spruceVx.x.x.7z" from the [Latest Release](https://github.com/spruceUI/spruceOS/releases).
-2. Copy/paste this file directly onto your microSD card. **DO NOT EXTRACT THIS FILE**
+2. Copy/paste this file directly onto the root of your microSD card. **DO NOT EXTRACT THIS FILE**
 3. Turn on your A30.
 4. Go to the "Apps" section and find the "spruce Updater" app and click on it.
 
