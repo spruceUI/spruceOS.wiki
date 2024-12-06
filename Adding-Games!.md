@@ -62,7 +62,7 @@ Arduboy **(ARDUBOY)**
 
 Atari 2600 **(ATARI)**
 
-Atari 800 **(EIGHTHUNDRED)**
+Atari 8-bit Family **(EIGHTHUNDRED)**
 
 Atari 5200 **(FIFTYTWOHUNDRED)**
 
@@ -72,13 +72,15 @@ Atari Lynx **(LYNX)**
 
 Bandai Sufami Turbo **(SUFAMI)**
 
-Bandai WonderSwan & Color **(WS)**
+Bandai WonderSwan **(WS)**
 
-Capcom Play System 1 **(CPS1)**
+Bandai WonderSwan Color **(WSC)**
 
-Capcom Play System 2 **(CPS2)**
+Capcom CP System **(CPS1)**
 
-Capcom Play System 3 **(CPS3)**
+Capcom CP System II **(CPS2)**
+
+Capcom CP System III **(CPS3)**
 
 ColecoVision **(COLECO)**
 
@@ -90,7 +92,7 @@ Doom **(DOOM)**
 
 Fairchild Channel F **(FAIRCHILD)**
 
-Famicom Disk System **(FDS)**
+Family Computer Disk System **(FDS)**
 
 Video and Music Player **(MEDIA)**
 
@@ -108,7 +110,7 @@ Mega Duck **(MEGADUCK)**
 
 MS-DOS **(DOS)**
 
-MSX - MSX2 **(MSX)**
+MSX/MSX2 **(MSX)**
 
 NEC SuperGrafx **(SGFX)**
 
@@ -128,7 +130,7 @@ Nintendo Game Boy Color **(GBC)**
 
 Nintendo Game Boy **(GB)**
 
-Nintendo Pokemini **(POKE)**
+Nintendo Pokemon Mini **(POKE)**
 
 Nintendo Satellaview **(SATELLAVIEW)**
 
@@ -140,13 +142,13 @@ Nintendo Virtual Boy **(VB)**
 
 OpenBOR **(OPENBOR)**
 
-PICO-8 “Fake 8” **(FAKE08)**
+PICO-8 “Fake08” **(FAKE08)**
 
 PICO-8 “Native” **(PICO8)**
 
-Play Station Portable **(PSP)**
+PlayStation Portable **(PSP)**
 
-Quake, Tyrquake **(QUAKE**
+Quake "TyrQuake" **(QUAKE)**
 
 Ports collection **(PORTS)**
 
@@ -176,11 +178,13 @@ SNES MSU1 **(MSU1)**
 
 SNK NeoGeo CD **(NEOCD)**
 
-SNK NeoGeo Pocket & Color **(NGP)**
+SNK NeoGeo Pocket **(NGP)**
+
+SNK NeoGeo Pocket Color **(NGPC)**
 
 SNK NeoGeo **(NEOGEO)**
 
-Sony Playstation **(PS)**
+Sony PlayStation **(PS)**
 
 TIC-80 **(TIC)**
 
