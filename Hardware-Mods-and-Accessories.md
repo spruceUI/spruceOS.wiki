@@ -39,6 +39,5 @@ Careful to wiggle the joystick through its hole, put the face on top and snap it
 [A30 Disassembly Video by Dildesigns3D (Etsy)](https://www.youtube.com/watch?v=wnoMBmogU8k)
 
 ## Stick Delete Mod
-
-[Here is a patch for spruce 3.0.0 and 3.0.1 to remove the joystick](https://github.com/spruceUI/spruceOS/releases/download/spruceV3.0.1/3.0.1.Stick.Delete.Patch.zip)
+There is an option in the Advanced Settings app to disable joystick. 
 
