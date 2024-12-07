@@ -2,7 +2,7 @@
 
 - There is a firmware available that fixes WiFi! [Please update your firmware!](https://github.com/spruceUI/spruceOS/wiki/Updating-Firmware-and-Unbricking-an-A30)
 
-- Please make sure you have shown Hidden Files during the install, the ".config" and ".tmp_update" are essential for spruce to function. 
+- Please make sure you have shown Hidden Files during the install the `.tmp_update` is essential for spruce to function. 
 
 - Try a different microSD card! This often fixes peoples problems. There are counterfeits and just generally bad cards out there. You can try the SD card fix on the [Unbricking/Firmware page](https://github.com/spruceUI/spruceOS/wiki/Updating-Firmware-and-Unbricking-an-A30) but if this doesn't solve it I cannot really help you.
 
@@ -14,7 +14,7 @@ Emotional support and kind words are always appreciated! At this time though the
 
 ### **I found a website/store selling A30s/SDCards with Spruce pre-installed, is this sold by you?**
 
-No, we have do not sell pre-loaded Spruce cards to anyone. Any retailer selling them does not have our endorsement to do so. Currently spruce has no license but we are working on adding one for the release of 3.1.0 that will cover fair-use and the sale of spruce software. 
+No, we have do not sell pre-loaded spruce cards to anyone. Commercial use of spruce is prohibited without explicit written permission. To get permission email us at thespruceosteam@gmail.com.
 
 ## Features Topics
 
@@ -24,6 +24,8 @@ Yes! We have FFPlay installed for such a thing. Place your music and videos in t
 Some supported types:
  - Video: `MP4`, `MKV`, `AVI`, `MOV`, `FLV`, and more
  - Audio: `MP3`, `WAV`, `AAC`, `FLAC`, `OGG`, and more
+
+Spruce has the same limitations as Onion for file sizes and resolutions. [Here is a video explaining how to properly compress files.](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.youtube.com/watch%3Fv%3DUU3P36x-aIo%26pp%3DygUII2ZmcGxheWU%253D&ved=2ahUKEwikqMmWw5aKAxWgNzQIHXQ-AX8QtwJ6BAgWEAI&usg=AOvVaw3FbGXs4kaU2VKkM5o9vwNL)
 
 ## Hardware Topics
 
@@ -75,15 +77,13 @@ This seems to be a common issue with PPSSPP across multiple devices. [This Reddi
 
 ### **How do I add background music?**
 
-There is a known bug with 3.0.0 and above, BGM is not working. We are looking into it.
-
 In each theme folder there is a "sound" folder, select your and replace the "bgm.mp3" with your own. You must rename the new file to "bgm.mp3"
 
 ### **How do I add new themes?**
 
 You can easily copy+paste in themes from the stock MiyooOS or Onion into the "Themes" folder on the root of the microSD card. Onion themes are not 100% compatible with spruce.
 
-tenlevels got his start as a Thememaker, we are always interested in people contributing with new themes!
+Tenlevels got his start as a Thememaker, we are always interested in people contributing with new themes!
 
 ### **How can I mix and match themes and icon sets?**
 
