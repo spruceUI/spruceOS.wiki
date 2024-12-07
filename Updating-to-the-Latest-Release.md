@@ -13,7 +13,7 @@ We now have an auto updater package available with the 3.0.0 release. This will 
 1. Download the "EZ.Updater.spruceVx.x.x.zip" from the [Latest Release](https://github.com/spruceUI/spruceOS/releases).
 2. Place files onto the card:
 - Windows users should extract the `.zip` directly onto your microSD card allowing files to overwrite when prompted.
-- Mac users should copy the contents of the `.zip` onto the root of the microSD card and merge files when prompted.
+- Mac users should copy the contents of the `.zip` onto the root of the microSD card and **merge** files when prompted.
 3. Turn on your A30.
 4. Go to the `"Apps" section and find the "EZ Updater" app and click on it.
 
