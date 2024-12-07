@@ -2,7 +2,7 @@
 
 - There is a firmware available that fixes WiFi! [Please update your firmware!](https://github.com/spruceUI/spruceOS/wiki/Updating-Firmware-and-Unbricking-an-A30)
 
-- Please make sure you have shown Hidden Files during the install the `.tmp_update` is essential for spruce to function. 
+- Please make sure you have shown Hidden Files during the install the `.tmp_update` folder is essential for spruce to function. 
 
 - Try a different microSD card! This often fixes peoples problems. There are counterfeits and just generally bad cards out there. You can try the SD card fix on the [Unbricking/Firmware page](https://github.com/spruceUI/spruceOS/wiki/Updating-Firmware-and-Unbricking-an-A30) but if this doesn't solve it I cannot really help you.
 
