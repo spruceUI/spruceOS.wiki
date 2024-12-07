@@ -29,7 +29,7 @@ Some supported types:
 
 ### **Why can't I map my L3 key from the thumbstick?**
 
-For some reason this isn't actually wired up on the A30. This doesn't provide an input to the device at all. It's only function is as a fidget clicker.
+For some reason this isn't actually wired up on the A30. This doesn't provide an input to the device at all. It is only a fidget clicker.
 
 ### **Why does my A30 perform better/worse than other A30's?**
 
