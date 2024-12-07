@@ -14,7 +14,7 @@ Emotional support and kind words are always appreciated! At this time though the
 
 ### **I found a website/store selling A30s/SDCards with Spruce pre-installed, is this sold by you?**
 
-No, we have do not sell pre-loaded spruce cards to anyone. Commercial use of spruce is prohibited without explicit written permission. To get permission email us at thespruceosteam@gmail.com.
+No, we do not sell pre-loaded spruce cards to anyone. Commercial use of spruce is prohibited without explicit written permission. To get permission email us at thespruceosteam@gmail.com.
 
 ## Features Topics
 
