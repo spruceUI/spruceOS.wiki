@@ -118,5 +118,6 @@ The .tmp_update folder is very important and without it spruce just isn't going 
 
 ## **Your microSD card root should look like this after copying files onto it:**
 
-**this will be updated**
+![Screenshot 2024-12-15 110243](https://github.com/user-attachments/assets/1f05f4a3-8bc3-47a8-b2ac-b74ec80ca54c)
+
 
