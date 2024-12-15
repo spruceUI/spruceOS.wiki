@@ -93,4 +93,18 @@ Tenlevels got his start as a Thememaker, we are always interested in people cont
 
 Right now spruce doesn't have this built in, and it was requested by many of our theme creators not to add it. So at this time spruce team has no plans to add such a feature out of respect for their work. That said themes are just a collection of images in your `/Themes` folder, you can easily edit and combine themes as you wish locally.
 
+## Debugging Topics
 
+### **How can I backup/restore my spruce install?**
+
+Spruce includes a suite of apps to manage updates and your files. Two of those are the Spruce Backup app and the Spruce Restore app. These are hidden by default but are used by the update process. So you may have some backups already! Go to Advanced Settings > App Visibility and look for their respective names and hit show. Both apps are a one click run. Spruce Backup will create a backup of all your important spruce related configs and settings and place that on your SD Card in `/Saves/spruce/backups`. The back up app will keep the last 7 backups in there. To restore just be sure to have a compatible backup file in `/Saves/spruce/backups` and Restore will restore the most recent backup file, based on the date written in the files name. 
+
+### **Are there any logs I could read/send if I'm experiencing issues?**
+
+There are many! Most of them are saved to `/Saves/spruce/` though. We use a rotating log system, so each boot cycle a new log is made and existing logs are incremented, ie `spruce2.log` was from when you had your device on two reboots ago. Backup and restore apps also have their own separate logs in the `spruceBackup.log` and `spruceRestore.log` so if there was an issue with those processes that's the place to check
+
+### **Is there an easy way to reinstall spruce if I'm having issues?**
+
+We have two main ways. The easiest is to use the update downloader app to do it for you. Normally the updater app will only download a newer version. But you can tell it to reinstall. Go to our Advanced Settings app. Then make sure the "show expert settings" option is on, if not turn that on, save & exit, then re-open Advanced Settings. with expert settings shown, look for an option on the System tab called "Allow a reinstall" set that to "run" and save & exit. Now you should have the "Check for Update" option in apps if you didn't before. Run this and it will offer you to download and install the current version you have installed. Ez-pz, pretty hands off.
+
+Alternatively you can update manually using the EZ Updater spruce comes packaged with. The steps are pretty much the same as updating manually with EZ Updater. Go to [our latest releases](https://github.com/spruceUI/spruceOS/releases/latest) and download the packed `.7z` release file, named in the pattern `spruceVxx.xx.xx.7z`, and place this on the root of your SDCard, do not extract it. If it's the right file and in the right location on boot you should have the EZUpdater app available, don't run it yet. Use the steps above to run the "Allow a reinstall" task so EZUpdater allows you to get past the "Already up to date" message. After running that task, run the EZUpdater app. It'll take it from there. 
