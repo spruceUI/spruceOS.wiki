@@ -1,6 +1,6 @@
 # ![menuswitch](https://github.com/user-attachments/assets/d6eac79f-0f59-4dea-8eec-c168b89c7277) Advanced Settings
 
-_This page will be updated and added to. I just wanted to get a start on it and at least list out the current available option in spruceV3.1.0_
+_This page will be updated and added to. I just wanted to get a start on it and at least list out the current available option in spruceV3.2.0_
 
 _-SundownerSport_
 
