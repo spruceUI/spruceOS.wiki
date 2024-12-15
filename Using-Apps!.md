@@ -48,6 +48,10 @@ This program (AKA Dingux Commander) can be used to navigate, view, edit, move, c
 
 This App will automatically appear in your Apps section if your A30 is using an old Firmware version. It will walk you though the process step by step and you will be off to the races! The Firmware version it installs fixes the WiFi functionality and is very important. Please update your Firmware!
 
+## ![iconfresh](https://github.com/user-attachments/assets/3f994c77-6362-40d3-a74e-aba889b89690) **Game Nursery**
+
+Download and install free games and ports over WiFi directly!
+
 ## ![icons8-data-transfer-70](https://github.com/user-attachments/assets/5c7d7a4e-8a68-4152-8ff6-b1c91cb80e61) **GameSwitcher**
 
 This feature allows you to switch between games quickly and easily! Simply press and hold the Home button while in a game to open GameSwitcher. It is possible to switch this control in Advanced Settings so that tapping Home brings up GameSwitcher and holding Home brings up the In-Game Menu.
@@ -145,6 +149,10 @@ Here's the Mac equivalent:
 
 Note: On some Linux systems a additional package might be required, this is outside our scope but please be beware of this possibility.
 
+## ![expertappswitch](https://github.com/user-attachments/assets/a6e6dfb0-8f06-4516-b1c9-a876a3b01fad) **Sapling Guide**
+
+A basic slideshow to highlight some basic features of spruce.
+
 ## ![SSH](https://github.com/user-attachments/assets/54fea59a-08f2-4f2d-9e04-29fbccacad16) **SSH**
 
 Toggle this functionality using **Advanced Settings**.
@@ -166,7 +174,6 @@ Setup Instructions (Windows):
 5. Click Open. A command line pops up, and you log in using username `root` and password `tina`. *clackity hacker key noises* “I’m in!”
 
 ![Screenshot 2024-10-03 101301](https://github.com/user-attachments/assets/2e06debb-13be-46ac-a633-4b0f03184542)
-
 
 ## ![syncthing](https://github.com/user-attachments/assets/8fbcf03b-3a3f-4eb1-a5c6-2fa58bdba16a) **Syncthing**
 
@@ -223,13 +230,13 @@ Emu Fresh also refreshes your roms list at the same time!
 After you add games or videos to your Miyoo A30 go to Apps and select Emu Fresh, that's it! Your games will now show, easy right?
 
 
-## ![expertappswitch](https://github.com/user-attachments/assets/a6e6dfb0-8f06-4516-b1c9-a876a3b01fad) **Expert Apps Toggle**
+## **Expert Apps Toggle**
 
 **Obsolete as of v3.0.0**
 
 Shows or hides many of the more technically-oriented apps. It is off by default.
 
-## ![iconfresh](https://github.com/user-attachments/assets/3f994c77-6362-40d3-a74e-aba889b89690) **Icon Fresh** 
+## **Icon Fresh** 
 
 **Obsolete as of v2.3.0.**
 
