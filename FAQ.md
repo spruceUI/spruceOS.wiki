@@ -27,6 +27,10 @@ Some supported types:
 
 Spruce has the same limitations as Onion for file sizes and resolutions. [Here is a video explaining how to properly compress files.](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.youtube.com/watch%3Fv%3DUU3P36x-aIo%26pp%3DygUII2ZmcGxheWU%253D&ved=2ahUKEwikqMmWw5aKAxWgNzQIHXQ-AX8QtwJ6BAgWEAI&usg=AOvVaw3FbGXs4kaU2VKkM5o9vwNL)
 
+### **Does spruce offer a way to download updates?**
+
+Yes, starting in v3.1.0 spruce now comes packaged with an OTA update app. (OTA = Over the air, aka download). This app is hidden by default so it doesn't get in your way in the day to day, but spruce will periodically check for updates automatically. If one is found it'll show the updater app with a message saying update available. You can control if the updater app is shown/hidden in the App Visibility section. You can also turn off the check for updates in Advanced Settings as well.
+
 ## Hardware Topics
 
 ### **Why can't I map my L3 key from the thumbstick?**
