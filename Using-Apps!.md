@@ -52,6 +52,11 @@ This App will automatically appear in your Apps section if your A30 is using an 
 
 Download and install free games and ports over WiFi directly!
 
+
+https://github.com/user-attachments/assets/7b03859c-af24-4653-968c-04babf109d71
+
+
+
 ## ![icons8-data-transfer-70](https://github.com/user-attachments/assets/5c7d7a4e-8a68-4152-8ff6-b1c91cb80e61) **GameSwitcher**
 
 This feature allows you to switch between games quickly and easily! Simply press and hold the Home button while in a game to open GameSwitcher. It is possible to switch this control in Advanced Settings so that tapping Home brings up GameSwitcher and holding Home brings up the In-Game Menu.
