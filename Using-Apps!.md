@@ -28,15 +28,15 @@ It will skip any existing games with boxart already; it will not overwrite your 
 
 Toggle this Apps visibility in the App menu using **Advanced Settings**.
 
-Place your selected bootlogo.bmp file into the `App/BootLogo/` folder: `App/BootLogo/bootlogo.bmp`. Then, run this app to change your current boot logo to your newly selected one.
+Place your selected bootlogo.bmp (or .png) file into the `App/BootLogo/` folder: `App/BootLogo/bootlogo.bmp`. Then, run this app to change your current boot logo to your newly selected one.
 
-The logos included have been tested and will not brick your A30. The app will recognize a logo that does not meet the strict requirements needed to keep the A30 firmware happy, and prohibit you from running the app and bricking your A30. 
+The logos included have been tested and work fine. The app will recognize a logo that does not meet the strict requirements needed to keep the A30 firmware happy, and prohibit you from running it and bricking your A30. 
 
 **NOTE:** Using this app with logos other than the ones provided _should_ be safe, but do so only at your own risk! 
 
-Please use with **EXTREME CAUTION** if you are using [your own custom made boot logo.](https://github.com/spruceUI/spruceOS/wiki/Creating-a-Custom-Boot-Logo!)
+- [How to make your own custom made boot logo.](https://github.com/spruceUI/spruceOS/wiki/Creating-a-Custom-Boot-Logo!)
 
-Thanks Shaun Inman for providing this app!
+Thanks Shaun Inman for providing this app and 369px for enhancing it!
 
 ## ![file](https://github.com/user-attachments/assets/a1c47e01-28f6-4e3f-9059-34516fa19487) **File Management**
 
