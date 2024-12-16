@@ -34,7 +34,7 @@ The logos included have been tested and work fine. The app will recognize a logo
 
 **NOTE:** Using this app with logos other than the ones provided _should_ be safe, but do so only at your own risk! 
 
-- [How to make your own custom made boot logo.](https://github.com/spruceUI/spruceOS/wiki/Creating-a-Custom-Boot-Logo!)
+- [MAKING YOUR OWN CUSTOM BOOTLOGO](https://github.com/spruceUI/spruceOS/wiki/Creating-a-Custom-Boot-Logo!)
 
 Thanks Shaun Inman for providing this app and 369px for enhancing it!
 
