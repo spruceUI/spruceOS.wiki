@@ -48,7 +48,7 @@ The new app hasn't been widely tested yet so it's still in experimental stage un
 
 Remember that bootlogos should be simple images containing just a simple logo on a black background. Anything else may work if the image has been properly simplified, but a picture of your pet probably won't. Stick to doing simple logos on a black background for now.
 
-Logo images should work automatically, just put the one you choose in `/App/Bootlogo/` and change its file name to `bootlogo.png`. 
+Logo images should work automatically, just put the one you choose in `/App/Bootlogo/` and rename it to `bootlogo.png`. 
 if you want to use more complex images or just be sure that things don't go terribly wrong, please, follow these instructions to simplify your image. We found 2 working methods:
 
 ### Method 1
