@@ -50,8 +50,8 @@ Remember that bootlogos should be simple images containing just a simple logo on
 
 Logo images should work automatically, just put the one you choose in `/App/Bootlogo/` and rename it to `bootlogo.png`. 
 if you want to use more complex images or just be sure that things don't go terribly wrong, please, follow these instructions to simplify your image. We found 2 working methods:
-
-### Method 1
+***
+### Method 1: using Paint or Preview
 
 **1.** Find or make an image you want.
 
