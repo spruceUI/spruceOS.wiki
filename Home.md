@@ -47,4 +47,7 @@ Themes come pre-7z'd and can just be placed into your `/Themes` folder on your S
 
 We are always looking for new themes, if you're interested in making one check out our [Theme Design Guide wiki entry](https://github.com/spruceUI/spruceOS/wiki/09.-Theme-Design-guide).
 
+## Stock A30
 
+We also have a backup of the Miyoo stock SD card for the A30. (With the roms and Bios removed)
+https://github.com/spruceUI/Miyoo-A30-StockCard
