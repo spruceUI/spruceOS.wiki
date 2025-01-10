@@ -29,3 +29,22 @@ Spruce is not truly an operating system (OS). It is a modified version of the st
 
 ***
 
+## Ports and Free Games
+
+Check out our repository for Ports and Free Games
+https://github.com/spruceUI/Ports-and-Free-Games
+Here you can find ports for the A30 we've found or created.
+Files can be downloaded from the [Individual Releases section.](https://github.com/spruceUI/Ports-and-Free-Games/releases/tag/Singles)
+Some games are ready to run and others require you to supply files from your legally obtained PC versions of the game.
+
+Ports can also be downloaded and found on the A30 itself using the Game Nursery app!
+
+## Themes
+
+Spruce includes a few starter themes by default but more can be found on our Themes repo:
+https://github.com/spruceUI/Themes
+Themes come pre-7z'd and can just be placed into your `/Themes` folder on your SD card and Spruce will install it and make it available on start up.
+
+We are always looking for new themes, if you're interested in making one check out our [Theme Design Guide wiki entry](https://github.com/spruceUI/spruceOS/wiki/09.-Theme-Design-guide).
+
+
