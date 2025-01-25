@@ -72,10 +72,10 @@ https://github.com/spruceUI/Miyoo-A30-StockCard
    - Wifi file transfer added
 - **v2.2.1** - _Released Sep 08, 2024_
 - **v2.2.2** - _Released Sep 12, 2024_
-- **v2.3.0** - _Released Sep 25, 2024_
+- **v2.3.0** - Arbor - _Released Sep 25, 2024_
    - Backup/Restore created
    - Spruce codebase overhaul
-- **v3.0.0** - _Released Nov 6, 2024_
+- **v3.0.0** - Bark - _Released Nov 6, 2024_
    - Game switcher added
    - Advanced Settings added
    - Samba added
@@ -86,14 +86,14 @@ https://github.com/spruceUI/Miyoo-A30-StockCard
    - Keymon replaced, home and power now under spruce control
    - Shutdown when idle mastered
    - Spruce codebase overhaul finished
-- **v3.0.1** - _Released Nov 12, 2024_
-- **v3.1.0** - _Released Nov 30, 2024_
+- **v3.0.1** - Arid Bark - _Released Nov 12, 2024_
+- **v3.1.0** - Chloroplast - _Released Nov 30, 2024_
    - OTA's added
-- **v3.2.0** - _Released Dec 15, 2024_
+- **v3.2.0** - Dripline - _Released Dec 15, 2024_
    - Game Nursery added
    - Simple mode added
    - Onboard help guide added
-- **v3.3.0** - _Released Jan 12, 2025_
+- **v3.3.0** - Evergreen - _Released Jan 12, 2025_
    - Perfect overlays
    - Network services page
-- **v3.3.1** - _Released Jan 15, 2025_
+- **v3.3.1** - Absolute Evergreen - _Released Jan 15, 2025_
