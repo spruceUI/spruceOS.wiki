@@ -25,7 +25,7 @@ Spruce is not truly an operating system (OS). It is a modified version of the st
 
 **THROW AWAY THAT STOCK CARD!**
 
-**ITS JUNK, THE GAMES ON IT ARE JUNK AND THE BIOS ARE JUNK!**
+**IT'S JUNK, THE GAMES ON IT ARE JUNK AND THE BIOS ARE JUNK!**
 
 ***
 
@@ -70,6 +70,8 @@ https://github.com/spruceUI/Miyoo-A30-StockCard
 - **v2.1.0** - _Released Aug 25, 2024_
    - Boxart Scraper added
    - Wifi file transfer added
+- **v2.2.0** - _Released Sep 08, 2024_
+   - Per-game launch settings added
 - **v2.2.1** - _Released Sep 08, 2024_
 - **v2.2.2** - _Released Sep 12, 2024_
 - **v2.3.0** - Arbor - _Released Sep 25, 2024_
