@@ -51,3 +51,44 @@ We are always looking for new themes, if you're interested in making one check o
 
 We also have a backup of the Miyoo stock SD card for the A30. (With the roms and Bios removed)
 https://github.com/spruceUI/Miyoo-A30-StockCard
+
+
+## Version History
+- v1.4.0 - Released July 26, 2024
+   - Quick resume game added
+- v1.4.1 - Released July 27, 2024
+- v1.4.2 - Released July 28, 2024
+- v1.4.3 - Released Aug 04, 2024
+- v2.0.0 - Released Aug 06, 2024
+   - Spruce Team created!
+   - Syncthing added
+- v2.1.0 - Released Aug 25, 2024
+   - Boxart Scraper added
+   - Wifi file transfer added
+- v2.2.1 - Released Sep 08, 2024
+- v2.2.2 - Released Sep 12, 2024
+- v2.3.0 - Released Sep 25, 2024
+   - Backup/Restore created
+   - Spruce codebase overhaul
+- v3.0.0 - Released Nov 6, 2024
+   - Game switcher added
+   - Advanced Settings added
+   - Samba added
+   - Syncthing checker added
+   - Theme unpacker added
+   - EZ Updater added
+   - Firmware Updater added
+   - Keymon replaced, home and power now under spruce control
+   - Shutdown when idle mastered
+   - Spruce codebase overhaul finished
+- v3.0.1 - Released Nov 12, 2024
+- v3.1.0 - Released Nov 30, 2024
+   - OTA's added
+- V3.2.0 - Released Dec 15, 2024
+   - Game Nursery added
+   - Simple mode added
+   - Onboard help guide added
+- V3.3.0 - Released Jan 12, 2025
+   - Perfect overlays
+   - Network services page
+
