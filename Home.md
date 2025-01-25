@@ -54,6 +54,11 @@ https://github.com/spruceUI/Miyoo-A30-StockCard
 
 
 ## Version History
+- v1.0.0 - Released June 15, 2024
+- v1.0.1 - Released June 17, 2024
+- v1.2.2 - Released July 01, 2024
+- v1.3.0 - Released July 10, 2024
+- v1.3.5 - Released July 17, 2024
 - v1.4.0 - Released July 26, 2024
    - Quick resume game added
 - v1.4.1 - Released July 27, 2024
