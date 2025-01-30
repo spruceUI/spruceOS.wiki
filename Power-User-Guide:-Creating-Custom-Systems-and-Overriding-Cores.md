@@ -4,6 +4,8 @@ In the `Emu/` folder of your spruce SD card is a folder labeled `-CUSTOM-SYSTEM-
 
 **NOTE: Please back up any custom systems you configure for spruce, as the spruceBackup and spruceRestore apps cannot and will not handle these files for you. The spruce team is not responsible for lost custom system configurations resulting from your failure to back up your custom system's Emu folder.**
 
+# Naming your system
+
 **The first step** to creating your own system in spruce is to **rename (a copy of) `-CUSTOM-SYSTEM-/` to (an abbreviated version of) the name of your target system**. It is recommended to follow the example of the existing platforms in `Emu/`: all capital letters, with no spaces. The files themselves inside this folder should not be renamed.
 
 # Adding Libretro cores
