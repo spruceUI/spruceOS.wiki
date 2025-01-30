@@ -23,7 +23,7 @@ This file tells the A30's MainUI everything it needs to know about an emulated s
  - `rompath` - this is the filepath to the associated `Roms/` folder for your system. **It needs to be `../../Roms/` followed by the same exact name as the `Emu/` subfolder you are working in.** For example, if your custom system lives in `/Emu/NAOMI`, then this field should be `../../Roms/NAOMI`. **You will need to also manually create this subfolder of `Roms/` yourself.**
  - `imgpath` - this is the filepath to the folder you wish to keep your box art in for your custom system.
  - `gamelist` - this is the filepath to a `miyoogamelist.xml` should you wish to use one.
- - `extlist` - this very important field tells MainUI to only show files ending in the file extensions you list here. You can use a pipe `|` to separate multiple file extensions you wish to show. Do not include the `.` of the file extension. **If you wish for all files in your Roms folder to appear here, delete this entire line, so there is no `"extlist"` field whatsoever.
+ - `extlist` - this very important field tells MainUI to only show files ending in the file extensions you list here. You can use a pipe `|` to separate multiple file extensions you wish to show. Do not include the `.` of the file extension. **If you wish for all files in your Roms folder to appear here, delete this entire line, so there is no `"extlist"` field whatsoever.**
 
 # config.json.simple
 This file is optional, and will only go into effect if you have enabled Simple Mode from the Advanced Settings app. You can safely ignore it or delete it if you do not plan to use Simple Mode. Otherwise, you will want to set up the fields listed above in the exact same manner as you did for your primary `config.json`.
