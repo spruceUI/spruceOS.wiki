@@ -38,7 +38,7 @@ Unfortunately MainUI is causing issues to launch Pico-8 games using the png exte
 
 ROM files should be placed directly into their respective folders. For example N64 ROMS must be placed in the “N64” folder within the “Roms” folder. Below is a table with the names of systems and their folder name.
 
-Video files go into the “FFPLAY” folder.
+Video and music files go into the “MEDIA” folder.
 
 
 ![roms](https://github.com/user-attachments/assets/270aaf1c-054e-41aa-a006-e2c1663e70ab)
