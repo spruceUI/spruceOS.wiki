@@ -19,7 +19,7 @@ You need to download the Rasberri Pi version of Pico8. Copy and paste the `pico8
 
 **Please note that you must provide your own copy of Pico-8.** Pico-8 games are all free, but you must first [purchase the license to download the fantasy console itself](https://www.lexaloffle.com/games.php?page=updates).
 
-## ![pico8](https://github.com/user-attachments/assets/abeebd09-06b7-41ea-a51f-02e61e7dc55f) **FAKE08**
+## ![pico8 (https://github.com/user-attachments/assets/abeebd09-06b7-41ea-a51f-02e61e7dc55f) **FAKE08**
 
 Unfortunately MainUI is causing issues to launch Pico-8 games using the png extension with Fake08.
   
