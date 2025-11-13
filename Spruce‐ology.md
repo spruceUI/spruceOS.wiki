@@ -44,3 +44,4 @@
    - Perfect overlays
    - Network services page
 - **v3.3.1** - Absolute Evergreen - _Released Jan 15, 2025_
+- **v3.3.2** - Billowing Evergreen - _Released Feb 3, 2025_
