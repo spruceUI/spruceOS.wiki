@@ -8,23 +8,23 @@ Link - https://wiki.scummvm.org/
 
 You will also need to create a special text file for each game you are going to play. This file will also be copied to the ROMS/SCUMMVM folder.  
 
-## Step 1. 
+-Step 1. 
 
 Look up the SCUMMVM ID for the game you want to play.  This can be found on the SCUMMVM Wiki here https://scummvm.org/compatibility/
 
-## Step 2. 
+-Step 2. 
 
 Use a text editor (such as Notepad on Windows) to create a new text file.  In this file, put the second half of the SCUMMVM ID on the first line.  So for example, the game Out of This World (Another World) has a SCUMMVM ID of awe:anotherworld.  So you would type in anotherworld into your text file and then save it.  You can name it anything you want.
 
-## Step 3.  
+-Step 3.  
 
 Rename the text file you just created to [Game Name].scummvm.  [Game Name] can be anything you want.  It is how the game will appear in Spruce.  It is very important that you remove the .txt and replace it with .scummvm.  If using Windows, you may need to change some settings to see the file extension.  
 
-## Step 4.  
+-Step 4.  
 
 Copy the .scummvm file you just created over to ROMS/SCUMMVM on your Flip along with the game files.
 
-## Step 5.  
+-Step 5.  
 
 Reboot your Flip
 
