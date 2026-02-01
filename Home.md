@@ -2,9 +2,7 @@
 
 I'll be slowly adding and editing things please be patient as we get ready for the upcoming release of spruceOSV4.0
 
-You can find the latest Nightly releases here https://github.com/spruceUI/spruceOSNightlies
-
-Devices supported by the Nightly are: Miyoo A30, Miyoo Flip, Miyoo Mini Flip, TrimUI Brick (and Hammer), TrimUI Smart Pro and the TrimUI Smart Pro S.
+Devices supported by the 4.0.0 are: Miyoo A30, Miyoo Flip, Miyoo Mini Flip, TrimUI Brick (and Hammer), TrimUI Smart Pro and the TrimUI Smart Pro S.
 
 They all use the same microSD card and you can switch the card freely between them!
 
