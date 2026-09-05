@@ -1,12 +1,7 @@
-# SpruceOS 4.0.0 updates are coming to the wiki!
+# UNDER CONSTRUCTION
 
-I'll be slowly adding and editing things please be patient as we get ready for the upcoming release of spruceOSV4.0
+This "publication" is volunteer-maintained and some of the information contained in here may be outdated - please bear with us if something is missing, and feel free to join our Discord for live assistance. We also welcome wiki contributions if you are interested!
 
-Devices supported by the 4.0.0 are: Miyoo A30, Miyoo Flip, Miyoo Mini Flip, TrimUI Brick (and Hammer), TrimUI Smart Pro and the TrimUI Smart Pro S.
-
-They all use the same microSD card and you can switch the card freely between them!
-
--Sun
 
 
 # Welcome to the spruce Wiki!
@@ -18,7 +13,7 @@ _Most importantly, I am writing this as somebody that is new to retro-handhelds,
 -SundownerSport
 
 ## **What is spruce?**
-Spruce is not truly an operating system (OS). It is custom python based front end runs on top of the stock OS on our supported devices. It cleans up bloat, optimizes performance, focuses on aesthetics and ease of use. It is intended to be sleek, intuitive and efficient. Spruce is a community built software that is constantly evolving, if you would like to help out with development or have an idea that would make it better please let us know.
+Spruce is not truly an operating system (OS). It is custom python based front end runs on top of the stock OS on our supported devices. It cleans up bloat, optimizes performance, focuses on aesthetics and ease of use. It is intended to be sleek, intuitive and efficient. Spruce is a community built software that is constantly evolving. If you would like to help out with development or have an idea that would make it better please let us know.
 
 ## **You will need:**
 1. A new, branded microSD card, purchased from a reputable source.
@@ -28,9 +23,9 @@ Spruce is not truly an operating system (OS). It is custom python based front en
 
 ## **IMPORTANT NOTE FOR PEOPLE NEW TO THE HOBBY**
 
-**THROW AWAY THAT STOCK CARD!**
+**DO NOT USE THAT STOCK SD CARD!**
 
-**IT'S JUNK, THE GAMES ON IT ARE JUNK AND THE BIOS ARE JUNK!**
+**IT'S JUNK, THE GAMES ON IT ARE JUNK, AND THE BIOS ARE JUNK!**
 
 ***
 
@@ -46,9 +41,11 @@ Ports can also be downloaded and found on the A30 itself using the Game Nursery 
 
 ## Themes
 
-Spruce includes a few starter themes by default but more can be found on our Themes repo: https://github.com/spruceUI/PyUI-Themes
+Spruce includes a few starter themes by default, but more can be found on our [Themes repo](https://github.com/spruceUI/PyUI-Themes).
 Themes come pre-7z'd and can just be placed into your `/Themes` folder on your SD card and Spruce will install it and make it available on start up.
 
-We are always looking for new themes, if you're interested in making one check out our [Theme Design Guide wiki entry](https://github.com/spruceUI/spruceOS/wiki/09.-Theme-Design-guide).
+If your spruce device has a Wi-Fi connection, you can also download and install themes directly on the device using our Theme Garden app!
+
+We are always looking for new themes; if you're interested in making one check out our [Theme Design Guide wiki entry](https://github.com/spruceUI/spruceOS/wiki/09.-Theme-Design-guide).
 
 
