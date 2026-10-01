@@ -21,6 +21,7 @@
 | Anbernic RG CubeXX | Stable | Yes, BaseOS |
 | Anbernic RG SP | Stable | Yes, BaseOS |
 | Powkiddy RGB30 | In development | Yes, dArkMoss |
+| Powkiddy RGB20SX | In development | Yes, dArkMoss |
 | Miniloong Pocket 1 | In development | Yes, dArkMoss |
 | MagicX Zero 28 | In development | Yes, oakMOSS |
 | MagicX Zero 40 | In development | Yes, oakMOSS |
