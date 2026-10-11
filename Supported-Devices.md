@@ -1,3 +1,4 @@
+
 | Device | Support | TF1 image required |
 |---|---|---|
 | Miyoo A30 | Stable | No |
@@ -20,11 +21,9 @@
 | Anbernic RG40XX V | Stable | Yes, BaseOS |
 | Anbernic RG CubeXX | Stable | Yes, BaseOS |
 | Anbernic RG SP | Stable | Yes, BaseOS |
-| Powkiddy RGB30 | In development | Yes, dArkMoss |
-| Powkiddy RGB20SX | In development | Yes, dArkMoss |
-| Miniloong Pocket 1 | In development | Yes, dArkMoss |
+| Powkiddy RGB30 | Stable | Yes, dArkMoss |
+| Powkiddy RGB20SX | Stable | Yes, dArkMoss |
+| Miniloong Pocket 1 | Stable | Yes, dArkMoss |
 | MagicX Zero 28 | In development | Yes, oakMOSS |
 | MagicX Zero 40 | In development | Yes, oakMOSS |
 | MagicX XU20 | In development | Yes, oakMOSS |
-
-Devices marked **TF1 image required** need a base system on their first card before spruce will boot. The **TF1 Image** tab in the [spruce installer](https://github.com/spruceUI/spruceOS-Installer/releases/latest) writes it for you; pick your device from the list. spruceOS itself then goes on the second card as a normal install, and that card stays freely swappable between supported devices.
