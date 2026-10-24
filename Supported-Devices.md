@@ -24,6 +24,10 @@
 | Powkiddy RGB30 | Stable | Yes, dArkMoss |
 | Powkiddy RGB20SX | Stable | Yes, dArkMoss |
 | Miniloong Pocket 1 | Stable | Yes, dArkMoss |
+| A10 Mini v1-4 | In development | Yes, dArkMoss |
+| BatleXP G350 | In development | Yes, dArkMoss |
+| MagicX XU Mini M | In development | Yes, dArkMoss |
+| Powkiddy V10 | In development | Yes, dArkMoss |
 | MagicX Zero 28 | In development | Yes, oakMOSS |
 | MagicX Zero 40 | In development | Yes, oakMOSS |
 | MagicX XU20 | In development | Yes, oakMOSS |
