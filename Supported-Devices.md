@@ -31,3 +31,4 @@
 | MagicX Zero 28 | In development | Yes, oakMOSS | Latest Release |
 | MagicX Zero 40 | In development | Yes, oakMOSS | Latest Release |
 | MagicX XU20 | In development | Yes, oakMOSS | Latest Release |
+| AISLPC Pocket AIS | In development | No | Nightly |
